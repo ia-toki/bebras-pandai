@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-AT-02",
+    "title": "Pulau Harta Karun",
+    "country": "AT",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bajak Laut Piratus hidup di pulau nomor 1 yang ditunjukkan pada gambar. Dia menerima sebuah kode rahasia B-A-C-A-A-B. Kode ini memberitahukan jembatan mana untuk menuju harta karun tersembunyi, yaitu pulau di mana ia berhenti menelusuri dengan kode yang diberikan.</p>\n<p><img style=\"max-width: 100%\" width=\"280\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-AT-02_fig-39-1.svg\"></p>\n<p>Kadang-kadang, kode mengandung sebuah huruf yang tak dapat dicapai dari pulau di mana Piratus sedang berada. Pada kasus ini, ia harus mengabaikan huruf tersebut, dan menuju huruf berikutnya. Misalnya jika kodenya A-B-A, Piratus akan menyeberangi jembatan A, dari Pulau 1 ke Pulau 2. Karena di Pulau 2 tidak ada jembatan B maka dia melewati jembatan A untuk kembali ke Pulau 1.</p>"
+    },
+    "question": {
+        "content": "<p>Dengan kode B-A-C-A-A-B, Piratus mencapai pulau manakah? Di Pulau itulah harta karun tersembunyi.</p>",
+        "options": [
+            {
+                "id": "2020-AT-02-choice-1",
+                "content": "4"
+            },
+            {
+                "id": "2020-AT-02-choice-2",
+                "content": "2"
+            },
+            {
+                "id": "2020-AT-02-choice-3",
+                "content": "3"
+            },
+            {
+                "id": "2020-AT-02-choice-4",
+                "content": "1"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-AT-02-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>A</p>\n<p><img style=\"max-width: 100%\" width=\"262\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-AT-02_fig-39-2.svg\"></p>\n<p>Dimulai dari Pulau 1:</p>\n<p>• B … Piratus menyebrangi Jembatan B untuk pergi dari Pulau 1 ke Pulau 3</p>\n<p>• A … Ia tetap di Pulau 3 karena tidak ada Jembatan A</p>\n<p>• C … Ia menyeberangi Jembatan C untuk pergi dari Pulau 3 ke Pulau 4</p>\n<p>• A … Ia menyeberangi Jembatan A untuk pergi dari Pulau 4 ke Pulau 5</p>\n<p>• A … Ia menyeberangi Jembatan A untuk pergi dari Pulau 5 ke Pulau 4</p>\n<p>• B … Ia tetap di Pulau 4 karena tidak ada Jembatan B</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-AT-02",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 39,
+        "last_page": 40,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

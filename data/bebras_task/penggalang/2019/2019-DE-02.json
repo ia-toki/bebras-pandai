@@ -1,0 +1,73 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-DE-02",
+    "title": "Parkir Mobil",
+    "country": "DE",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Pada sebuah tempat parkir, mobil dapat diparkir pada ruang yang disediakan, atau di depannya seperti ditunjukkan pada gambar berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"552\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-DE-02_fig-13-1.svg\"></p>\n<p>Mobil yang diparkir di depan ruang parkir dapat didorong maju atau mundur agar mobil yang terhalang dapat keluar. Misalnya, pada gambar di atas, mobil A tidak terhalang sehingga dapat keluar. Mobil C terhalang mobil P. Mobil M harus didorong sebelum L atau K dapat keluar.</p>"
+    },
+    "question": {
+        "content": "<p>Mobil apa yang membutuhkan dua mobil lainnya didorong sebelum bisa keluar?</p>",
+        "options": [
+            {
+                "id": "2019-DE-02-choice-1",
+                "content": "Mobil B"
+            },
+            {
+                "id": "2019-DE-02-choice-2",
+                "content": "Mobil C"
+            },
+            {
+                "id": "2019-DE-02-choice-3",
+                "content": "Mobil F"
+            },
+            {
+                "id": "2019-DE-02-choice-4",
+                "content": "Mobil G"
+            },
+            {
+                "id": "2019-DE-02-choice-5",
+                "content": "Mobil H"
+            },
+            {
+                "id": "2019-DE-02-choice-6",
+                "content": "Mobil I"
+            },
+            {
+                "id": "2019-DE-02-choice-7",
+                "content": "Mobil K"
+            },
+            {
+                "id": "2019-DE-02-choice-8",
+                "content": "Mobil L"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-DE-02-choice-6"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang benar adalah</strong>: f) Mobil I. Mobil I terhalang oleh mobil N. Kita tidak dapat mendorong mobil N supaya mobil I dapat meninggalkan tempat parkirnya. Maka, mobil O harus didorong ke kiri atau mobil M harus didorong ke kanan agar mobil N dapat keluar dari tempat parkirnya. Tak ada mobil lain yang untuk meninggalkan tempatnya harus mendorong 2 mobil: mobil A, D, E, J dan Q dapat langsung meninggalkan tempat parkit. Mobil B, C, F, G, H, K dan L dapat meninggalkan tempat parkir jika mobil P, O, N, atau M didorong.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Soal ini berkaitan dengan dua aspek penting informatika:</p>\n<p>1. Pencarian menyeluruh, satu per satu mobil, dengan algoritma “brute-force” untuk mengecek setiap mobil apakah memenuhi kriteria, i.e. “mobil mana yang dapat keluar setelah 2 mobil lainnya didorong” https://en.wikipedia.org/wiki/Brute-force_search</p>\n<p>2. Algoritma parkir mobil tanpa awak, yang makin banyak dibuat saat ini: https://en.wikipedia.org/wiki/Automatic_parking</p>\n<p>Banyak penelitian dilakukan dalam bidang transportasi publik dan sistem perparkiran mobil, yang melayani mobil tanpa awak. Salah satu keuntungannya adalah membuat sistem menjadi sangat efisien.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2019-DE-02",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 13,
+        "last_page": 14,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

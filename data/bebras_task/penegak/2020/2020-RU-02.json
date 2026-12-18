@@ -1,0 +1,73 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-RU-02",
+    "title": "Hamming Lemmings",
+    "country": "RU",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Raja Hamming ingin mengirimkan pesan kepada Ratu, yang tinggal di kastil lain. Dia memilih empat lemming (serdadunya) untuk menyampaikan pesannya dan memberi bendera merah atau kuning ke masing-masing lemming, sesuai dengan pesan yang ingin dia kirimkan. Tapi Raja kuatir ada yang salah selama perjalanan, sehingga dia memilih tiga lemming pembantu lagi dan memberi mereka bendera sesuai dengan aturan berikut:</p>\n<p>• Lemming #5 membantu Lemmings #1, #2, dan #3: Jika banyaknya bendera merah yang mereka bawa ganjil, maka lemming #5 akan membawa bendera merah, jika tidak, ia membawa bendera kuning.</p>\n<p>• Lemming #6 membantu lemmings #1, #2, dan #4: Jika banyaknya bendera merah yang mereka bawa ganjil, maka lemming #6 akan membawa bendera merah, jika tidak, ia membawa bendera kuning.</p>\n<p>• Lemming #7 membantu lemmings #2, #3, dan #4: Jika banyaknya bendera merah yang mereka bawa ganjil, maka lemming #7 akan membawa bendera merah, jika tidak, ia membawa bendera kuning.</p>\n<p>Dalam perjalanan, salah satu lemming kehilangan benderanya. Ia membuat bendera pengganti. Malangnya, dia tidak ingat warna bendera yang dibawanya sehingga dia tidak bisa mengatakan apakah bendera barunya benar.</p>\n<p>Saat para lemming tiba di kastil sang Ratu, Ratu melihat lemming sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"700\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-RU-02_fig-24-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Hanya ada 1 pernyataan yang benar, dari pernyataan-pernyataan berikut ini. Yang mana?</p>",
+        "options": [
+            {
+                "id": "2020-RU-02-choice-1",
+                "content": "Bendera baru warnanya benar."
+            },
+            {
+                "id": "2020-RU-02-choice-2",
+                "content": "Lemming #1 kehilangan benderanya, dan bendera barunya salah warnanya."
+            },
+            {
+                "id": "2020-RU-02-choice-3",
+                "content": "Lemming #2 kehilangan benderanya, dan bendera barunya salah warnanya."
+            },
+            {
+                "id": "2020-RU-02-choice-4",
+                "content": "Lemming #3 kehilangan benderanya, dan bendera barunya salah warnanya."
+            },
+            {
+                "id": "2020-RU-02-choice-5",
+                "content": "Lemming #4 kehilangan benderanya, dan bendera barunya salah warnanya."
+            },
+            {
+                "id": "2020-RU-02-choice-6",
+                "content": "Lemming #5 kehilangan benderanya, dan bendera barunya salah warnanya."
+            },
+            {
+                "id": "2020-RU-02-choice-7",
+                "content": "Lemming #6 kehilangan benderanya, dan bendera barunya salah warnanya."
+            },
+            {
+                "id": "2020-RU-02-choice-8",
+                "content": "Lemming #7 kehilangan benderanya, dan bendera barunya salah warnanya."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-RU-02-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>D</p>\n<p>Lemming pembantu dan lemming yang dibantunya akan disebut sebagai grup lemming dan kita beri label grup tersebut dengan nomor lemming pembantu. Sebagai contoh grup #5 adalah grup yang berisi lemming pembantu #5 dan lemming yang dibantunya yaitu lemming #1, #2, dan #3.</p>\n<p>Dari aturan yang digunakan Raja untuk memberikan bendera kepada lemming pembantu, kita dapat memperhatikan hal berikut: sebelum perjalanan dimulai, jumlah bendera merah yang dibawa oleh satu kelompok harus genap. Memang, menurut aturan, jika jumlah bendera merah lemming #1, #2, dan #3 adalah ganjil, maka lemming #5 harus membawa bendera merah, yang membuat jumlah bendera merah genap. Jika jumlah bendera merah di antara lemming #1, #2, dan #3 genap, maka lemming #5 membawa bendera kuning, sehingga jumlah total bendera merah tetap genap. Hal yang sama berlaku untuk grup #6 dan grup #7.</p>\n<p>Sekarang mari kita periksa apakah properti itu dapat menampung semua kelompok setelah lemming tiba di istana Ratu.</p>\n<p><img style=\"max-width: 100%\" width=\"442\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-RU-02_fig-25-2.svg\"></p>\n<p>Pertama-tama, kita melihat bahwa properti tidak berlaku untuk semua grup. Ini berarti lemming yang kehilangan benderanya membuat bendera dengan warna yang salah, tidak sesuai dengan yang diberikan di awal.</p>\n<p>Kedua, kita dapat melihat, bahwa jika bendera yang salah dibawa oleh seorang pembantu, hanya satu kelompok yang akan melanggar properti tersebut, yaitu kelompok tempat pembantu itu berada. Karena kita memiliki lebih dari satu kelompok yang melanggar properti tersebut, kita dapat menyimpulkan bahwa satu dari lemming #1, #2, #3, atau #4 telah kehilangan benderanya. Kita sudah tahu bahwa lemming yang kehilangan benderanya mengganti bendera aslinya dengan yang salah. Setiap kelompok yang mengandung lemming ini akan melanggar properti. Kita perlu mencari lemming yang termasuk dalam kelompok yang melanggar sifat (yaitu kelompok #5 dan #7) dan tidak termasuk dalam kelompok yang tidak melanggar sifat (yaitu kelompok #6). Lemming #3 adalah satu-satunya lemming yang memenuhi (berada di kelompok #5 dan #7 namun tidak di kelompok #6).</p>\n<p><strong>Kata Penting dan Istilah </strong> Bendera: kuning atau merah. Pesan berisi bendera Serdadu pembantu: serdadu yang tidak membawa bendera pesan tetapi membawa bendera bantuan</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-RU-02",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 24,
+        "last_page": 26,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

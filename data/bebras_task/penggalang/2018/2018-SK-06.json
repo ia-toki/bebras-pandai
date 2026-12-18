@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-SK-06",
+    "title": "Jalan-jalan di Taman",
+    "country": "SK",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Berikut ini adalah peta untuk berjalan-jalan di taman Bebras:</p>\n<p><img style=\"max-width: 100%\" width=\"310\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-SK-06_fig-21-1.svg\"></p>\n<p>Lingkaran hijau melambangkan pohon dan garis coklat melambangkan jalan. Perhatikan bahwa huruf yang sama dapat dipakai melambangkan pohon. Trayek dari pohon F ke pohon B dapat dituliskan sebagai F D E C A B. Pada suatu hari minggu, ada dua keluarga jalan-jalan di taman bebras.</p>\n<p>Trayek keluarga Amir adalah B A A A C E D E E D A. Trayek keluarga Badu adalah F D C D A E A D E D A.</p>"
+    },
+    "question": {
+        "content": "<p>Asumsikan bahwa kedua keluarga tersebut berangkat bersamaan dan berjalan dari satu pohon ke pohon berikutnya. Waktu tempuh dari satu pohon ke pohon berikutnya selalu sama. Berapa kali kedua keluarga tersebut bertemu pada pohon yang sama?</p>",
+        "options": [
+            {
+                "id": "2018-SK-06-choice-1",
+                "content": "Dua kali"
+            },
+            {
+                "id": "2018-SK-06-choice-2",
+                "content": "Satu kali"
+            },
+            {
+                "id": "2018-SK-06-choice-3",
+                "content": "Tiga kali"
+            },
+            {
+                "id": "2018-SK-06-choice-4",
+                "content": "Mereka tidak pernah bertemu"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-SK-06-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah  D. Mereka tidak pernah bertemu.</p>\n<p>Kita tidak bisa hanya menemukan huruf yang sama di posisi yang sama (misalnya Waktu yang sama) selama perjalanan, karena huruf yang sama dapat menunjukkan pohon yang berbeda dari jenis yang sama. Misalnya kedua keluarga mengakhiri perjalanan mereka di pohon berlabel A, tetapi jika kita mengikuti langkah demi langkah mereka, kita akan mengetahui bahwa sebenarnya mereka berakhir pada pohon yang berbeda. Perhatikan bahwa kita dapat mengikuti setiap langkah dari setiap keluarga dengan cukup mudah karena tetangga dari setiap pohon (pohon yang terhubung dengannya melalui jalur) selalu diberi label dengan huruf yang berbeda. Tetapi untuk mengikuti dua jalan secara paralel tidak mudah (walaupun bisa dilakukan). Jadi mari kita lukis awalnya jalan-jalan keluarga Amir (mulai dari B, dengan warna biru) dan beri nomor pohon yang dikunjungi pada saat mereka mengunjunginya (angka biru 1 hingga 11). Lalu mari kita melukis dengan cara yang sama dengan keluarga Badu yang berjalan dengan warna merah dan angka merah.</p>\n<p><img style=\"max-width: 100%\" width=\"340\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-SK-06_fig-22-2.svg\"></p>\n<p>Kedua keluarga akan bertemu di beberapa pohon yang diberi nomor dengan warna merah dan biru. Tetapi kita tidak bisa melihat pohon seperti itu dalam gambar. Perhatikan bahwa hanya ada dua pohon yang dikunjungi oleh kedua keluarga ini, jadi kita hanya bisa fokus pada keduanya. Pohon D (yang paling kiri di taman) dikunjungi oleh keluarga Amir hanya pada waktu 7 dan oleh keluarga Badu pada waktu 2, 4, 8 dan 10. Pohon E (tetangga paling kiri pohon D) dikunjungi oleh keluarga Amir pada waktu 6 dan 8, tetapi oleh keluarga Badu hanya pada waktu 9.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Ilmuwan dan pemrogram komputer sering menggunakan graf (dan kemudian mereka berbicara tentang simpul dan jalur) bukannya pohon dan jalur yang menghubungkannya). Teori Graf adalah bagian yang penting dan menarik baik dalam matematika maupun informatika. Kedua ilmu ini menggunakannya dengan cara mereka sendiri untuk tujuan yang sedikit berbeda. Hal lain yang menarik tentang tugas ini adalah representasi dari jalan-jalan di taman. Meskipun fakta bahwa beberapa pohon (simpul) ditandai dengan huruf yang sama, jalan yang dimulai dari B atau F dapat secara jelas dijelaskan oleh urutan huruf di sepanjang jalan. Ini berarti bahwa satu urutan huruf hanya menjelaskan satu langkah. Itu karena tetangga masing - masing pohon (tetangga pohon X adalah pohon yang terhubung langsung ke X melalui jalur) selalu dilabeli dengan huruf yang berbeda. Jadi kalau kita tahu di mana kita berada pada saat berjalan dan kita melihat surat berikutnya dalam representasi jalan itu tidak ada keraguan pohon mana yang harus kita kunjungi selanjutnya.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-SK-06",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 21,
+        "last_page": 22,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

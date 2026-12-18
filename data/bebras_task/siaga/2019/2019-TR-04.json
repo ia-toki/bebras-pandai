@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-TR-04",
+    "title": "Pemain Golf",
+    "country": "TR",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Uno si berang-berang pemain golf, ingin berjalan dari posisinya, mengunjungi semua lubang bola golf yang diberi nomor: 1, 2, 3, 4 secara berurutan. Dia ingin berjalan sesingkat mungkin, menghindari semak tanaman, air dan pasir. Setiap kotak membutuhkan 100 langkah.</p>\n<p><img style=\"max-width: 100%\" width=\"379\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-TR-04_fig-13-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Jika pemain golf hanya dapat berjalan sepanjang garis putih, berapa langkah yang dibutuhkannya?</p>",
+        "options": [
+            {
+                "id": "2019-TR-04-choice-1",
+                "content": "1200"
+            },
+            {
+                "id": "2019-TR-04-choice-2",
+                "content": "1000"
+            },
+            {
+                "id": "2019-TR-04-choice-3",
+                "content": "800"
+            },
+            {
+                "id": "2019-TR-04-choice-4",
+                "content": "600"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-TR-04-choice-1"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang benar adalah</strong>: a) 1200. Berikut ini adalah beberapa pilihan rute dengan jumlah langkah minimum yang dapat diikuti oleh berang-berang. Semuanya membutuhkan total 1200 langkah.</p>\n<p><img style=\"max-width: 100%\" width=\"233\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-TR-04_fig-13-2.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"233\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-TR-04_fig-13-3.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"246\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-TR-04_fig-14-4.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Di soal ini, ada mekanisme keputusan karena ada urutan dan beberapa kendala saat berjalan. Kita harus mempertimbangkan kendala, baru kemudian memutuskan rute. Inilah mekanisme keputusannya:</p>\n<p>1. Identifikasi jalur paling langsung ke bendera berikutnya.</p>\n<p>2. Jika memungkinkan, jalan 100 langkah ke arah itu. Jika tidak, buka salah satu dari dua arah yang saling tegak lurus.</p>\n<p>3. Kembali ke langkah 1</p>\n<p>Merancang mekanisme keputusan seperti ini adalah umum dalam ilmu komputer. Ini disebut algoritma, yang menggambarkan langkah-langkah untuk mencapai solusi dari suatu masalah atau <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-TR-04_fig-14-5.svg\" height=\"23\" style=\"vertical-align: middle\"> masalah secara umum. Algoritma adalah dasar dari program komputer.</p>\n<p><strong>Comments</strong></p>\n<p>● 2019-05-14 Emil Kelevedjiev, Bulgaria, keleved@gmail.com: Small improvements.</p>\n<p>● 2019-05-15 Victor Schmidt (the Netherlands), victor@beverwedstrijd.nl: Added Wording section. Did some textual modifications. Added some lines in the It’s informatics section.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-TR-04",
+        "pdf": "app/assets/pdfs/siaga/2019/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "first_page": 13,
+        "last_page": 14,
+        "sha256": "e45c701eec743d0be75b12d16b920d91bb66c89d893d100c082336f5a0e15637",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

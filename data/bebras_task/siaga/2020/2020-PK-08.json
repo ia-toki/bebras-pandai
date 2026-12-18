@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-PK-08",
+    "title": "Berbisik",
+    "country": "PK",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"389\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-PK-08_fig-26-1.svg\"></p>\n<p>Informasi harga balok kayu yang terkini hanya disampaikan ke Bapak Walikota yaitu Mayor A.  Ia perlu membagikan informasi tersebut ke 4 anak buahnya, tapi karena alasan keamanan, harus mengikuti beberapa aturan:</p>\n<p>● Bebras C harus tahu SEBELUM bebras D</p>\n<p>● Bebras B harus tahu SETELAH bebras C.</p>\n<p>● Bebras D harus tahu SETELAH bebras B.</p>\n<p>● Bebras E harus tahu SETELAH bebras D.</p>\n<p>SEBELUM artinya waktu sebelumnya, tidak harus yang urutannya persis sebelumnya.</p>"
+    },
+    "question": {
+        "content": "<p>Mana urutan informasi yang akan sampai ke anak buah tanpa menyalahi aturan tersebut?</p>",
+        "options": [
+            {
+                "id": "2020-PK-08-choice-1",
+                "content": "C, D, E, B"
+            },
+            {
+                "id": "2020-PK-08-choice-2",
+                "content": "C, D, B, E"
+            },
+            {
+                "id": "2020-PK-08-choice-3",
+                "content": "C, B, D, E"
+            },
+            {
+                "id": "2020-PK-08-choice-4",
+                "content": "B, C, D, E"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-PK-08-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Jawaban yang benar adalah C, B, D, E.</p>\n<p>Jawaban A melanggar aturan Bebras D harus tahu SETELAH bebras B. Jawaban B melanggar aturan Bebras D harus tahu SETELAH bebras B. Jawaban D melanggar aturan Bebras B harus tahu SETELAH bebras C.</p>\n<p>Pada aturan pembagian informasi terdapat dua kata kunci, yaitu SEBELUM dan SETELAH. Pada setiap aturan, terdapat dua nama bebras, yaitu bebras1 dan bebras2. Sebagai contoh: pada aturan “Bebras C harus tahu sebelum bebras D”, artinya bebras1 adalah bebras C, bebras2 adalah bebras D. Kita dapat menyelesaikan persoalan ini dengan:</p>\n<p>1. Jika kalimat aturan menggunakan kata SEBELUM, yaitu bebras1 SEBELUM bebras2, maka kita akan meletakan bebras1 di sebelah kiri bebras 2.</p>\n<p>2. Jika kalimat aturan menggunakan kata SETELAH, yaitu bebras1 SETELAH bebras2, maka kita akan meletakan bebras1 di sebelah kanan bebras 2.</p>\n<p>Berdasarkan cara tersebut, berikut adalah penjelasan urutan penyampaian informasi untuk bebras B, C, D, dan E.</p>\n<p><img style=\"max-width: 100%\" width=\"696\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-PK-08_fig-27-2.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-PK-08",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 26,
+        "last_page": 27,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

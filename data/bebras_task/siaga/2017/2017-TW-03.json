@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-TW-03",
+    "title": "Mengemas Apel",
+    "country": "TW",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"370\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-TW-03_fig-23-1.svg\"></p>\n<p>Keluarga Bebras mempunyai kebun apel. Setelah panen, mereka ingin mengemas sebaik-baiknya untuk dijual.</p>\n<p>Mereka mengemas sesuai aturan sebagai berikut:</p>\n<p>1. Apel ditaruh di kantong. Setiap kantong diisi dengan 8 apel. Jika tersisa kurang dari 8 apel, apel dibiarkan tidak dikemas.</p>\n<p>2. Kantong akan dimasukkan ke kardus, Setiap kardus berisi 8 kantong. Jika tersisa kurang dari 8 kantong, kantong yang tersisa tidak dimasukkan ke kardus.</p>"
+    },
+    "question": {
+        "content": "<p>Hari ini, mereka panen 275 apel. Ada berapa banyak apel yang tidak dimasukkan ke kantong?</p>",
+        "options": [
+            {
+                "id": "2017-TW-03-choice-1",
+                "content": "6"
+            },
+            {
+                "id": "2017-TW-03-choice-2",
+                "content": "1"
+            },
+            {
+                "id": "2017-TW-03-choice-3",
+                "content": "7"
+            },
+            {
+                "id": "2017-TW-03-choice-4",
+                "content": "3"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-TW-03-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah d) 3.</p>\n<p>Ada 64 apel di setiap kardus (8 kantong, 8 apel di setiap kantong). Berang-berang memetik 275 apel yang memerlukan 4 kardus (275/64=4.296875). 4 kardus tersebut diisi oleh total 64*4=256 apel. Karena setiap kantong bisa diisi oleh 8 apel, sisa 275-256=19 apel bisa dimasukkan ke 2 kantong (19/8=2.375). 2 kantong ini berisi 16 apel, jadi sisanya adalah 3 apel.</p>\n<p>Untuk menganalisis pilihan jawaban yang lain:</p>\n<p>◦ Jawaban a) jumlah total apel adalah 4*64 + 1*8 +6 = 270 apel.</p>\n<p>◦ Jawaban b) jumlah total apel adalah 3*64 +5*8 +1 = 233 apel.</p>\n<p>◦ Jawaban c) jumlah total apel adalah 3*64 +7*8 +7 = 255 apel.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Sistem angka biner adalah sistem kode komputer atau informasi yang paling sederhana. Sistem ini dilambangkan seluruhnya oleh dua simbol angka, yaitu urutan angka nol dan satu.</p>\n<p>Sedangkan sistem Oktal menggunakan 8 simbol angka, dari 0 sampai 7. Jika ada nilai yang membutuhkan lebih dari 7, kita bisa menambahkan kolom di sebelah kiri. Nilai di kolom ini adalah 8 kali lebih besar dari nilai yang berada di kolom yang persis disebelah kanannya. Sistem Oktal bisa menunjukkan informasi yang sama dengan hanya menggunakan 1/3 digit karena setiap digit oktal mewakili 3 digit biner. Ini sangat ideal untuk sistem komputer kuno karena mereka bisa mempertunjukkan kode mesin dengan lebih akurat.</p>\n<p>Di tantangan Mengemas Apel ini, kardus apel melambangkan angka 8^2 apel, kantong menggambarkan 8^1 apel dan sisa apel melambangkan 8^1 (unit). Oleh karena itu, angka desimal 275 bisa ditulis sebagai 423 di dalam sistem bilangan Oktal.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2017-TW-03",
+        "pdf": "app/assets/pdfs/siaga/2017/BukuBebras2017_SD.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SD.pdf",
+        "first_page": 23,
+        "last_page": 23,
+        "sha256": "f97a11290974c822636a662d8d707e1d5b71253f60bb5a87df8ea1af9e295267",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

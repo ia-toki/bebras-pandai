@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-CA-05",
+    "title": "Menari Sesuai Sorakan Penonton",
+    "country": "CA",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Dua berang-berang bernama Justin dan Selena, mempunyai gerakan tarian yang menyesuaikan jenis sorakan penonton. Mereka melakukan gerakan secara bersamaan pada satu kotak, pada setiap saat sesuai arah anak panah di bawah ini. Gambar berikut ini menunjukkan bagaimana kedua berang-berang akan bergerak:</p>\n<p><img style=\"max-width: 100%\" width=\"431\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-CA-05_fig-24-1.svg\"></p>\n<p>Sebagai contoh, jika penonton bersorak &quot;Roar!&quot; Justin akan bergerak satu kotak ke kanan kemudian satu kotak mundur ke belakang. Pada saat yang sama, Selena akan maju satu kotak ke depan dan satu kotak ke kiri. Mereka mulai dengan posisi di lantai dansa sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"586\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-CA-05_fig-24-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Manakah dari urutan sorakan berikut yang menyebabkan keduanya berhenti pada kotak yang sama?</p>",
+        "options": [
+            {
+                "id": "2017-CA-05-choice-1",
+                "content": "Clap! Roar!"
+            },
+            {
+                "id": "2017-CA-05-choice-2",
+                "content": "Roar! Roar!"
+            },
+            {
+                "id": "2017-CA-05-choice-3",
+                "content": "Wow! Roar!"
+            },
+            {
+                "id": "2017-CA-05-choice-4",
+                "content": "Boo! Roar!"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-CA-05-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah a) Clap! Roar!</p>\n<p><img style=\"max-width: 100%\" width=\"404\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-CA-05_fig-25-3.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"198\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-CA-05_fig-25-4.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Persoalan ini memberikan suatu contoh tentang <i>parallel processing</i> atau <i>parallel computing</i>.</p>\n<p>Dalam hal ini, setiap penari beraksi masing-masing secara independen. Ketika dua prosesor bertabrakan (yang dimaksud: mereka mencoba mengakses lokasi yang sama dalam kode atau memori), maka diperlukan kesepakatan prosesor mana yang mempunyai akses pertama terhadap bagian kode tersebut. Hal ini dapat dilakukan memakai misalnya <i>semaphore</i>. Dengan cara ini satu prosesor mempunyai kunci (<i>lock)</i> pada kode atau variabel yang sedang dipakai dan prosesor lainnya harus menunggu sampai prosesor pertama selesai menggunakan kode tersebut.</p>\n<p>Ketika melakukan gerakan tari pada kertas, anda sebenarnya melakukan simulasi dari kedua penari. Simulasi penting dalam banyak situasi di dunia nyata. Misalnya, pada saat membuat suatu video game online, seringkali sulit untuk memperoleh akses ke sejuta pemain untuk menguji kode anda. Pemrogram biasanya akan mensimulasikan permainan dengan satu juta instan untuk melihat apakah permainan itu stabil atau akan menemui tabrakan.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2017-CA-05",
+        "pdf": "app/assets/pdfs/siaga/2017/BukuBebras2017_SD.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SD.pdf",
+        "first_page": 24,
+        "last_page": 25,
+        "sha256": "f97a11290974c822636a662d8d707e1d5b71253f60bb5a87df8ea1af9e295267",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

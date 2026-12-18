@@ -1,0 +1,66 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-BE-04",
+    "title": "Jadwal Gladi Resik",
+    "country": "BE",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Sekolah Bebras akan mengadakan pertunjukan menari, dengan penari berpasangan. Ada 6 penari yaitu : Ana, Budi, Cinta, Dori, Evi, Fani.</p>\n<p>Mereka akan menari berpasangan :</p>\n<p>1. Ana - Budi</p>\n<p>2. Evi - Dori</p>\n<p>3. Ana - Evi</p>\n<p>4. Budi - Cinta</p>\n<p>5. Dori - Ana</p>\n<p>6. Fani - Budi</p>\n<p>7. Cinta - Evi</p>\n<p>8. Budi – Dori</p>\n<p>9. Dori - Fani</p>\n<p>10. Fani - Evi</p>\n<p>Pelatih ingin menjadwalkan gladi resik untuk suatu tarian berantai. Dalam sebuah tarian berantai, urutan tarian ditentukan sedemikian rupa sehingga dari satu tarian ke tarian berikutnya, salah satu dari pasangan penari akan tetap tinggal di panggung untuk pertunjukan berikutnya. Selain itu, ada aturan bahwa seorang penari tak boleh dijdwal menari 3 kali berturut-turut, sebab akan kelelahan. Contoh: saat Ana dan Evi menari, salah satu alternatif berikutnya adalah Cinta dan Evi. Setelah itu, Evi tidak dapat menari lagi.</p>"
+    },
+    "question": {
+        "content": "<p>Penari mana yang tak boleh dijadwalkan pada tarian pertama karena akan menyebabkan tidak mungkin membuat pertunjukan tarian berantai?</p>",
+        "options": [
+            {
+                "id": "2018-BE-04-choice-1",
+                "content": "Ana"
+            },
+            {
+                "id": "2018-BE-04-choice-2",
+                "content": "Cinta"
+            },
+            {
+                "id": "2018-BE-04-choice-3",
+                "content": "Evi"
+            },
+            {
+                "id": "2018-BE-04-choice-4",
+                "content": "Dori"
+            },
+            {
+                "id": "2018-BE-04-choice-5",
+                "content": "Budi"
+            },
+            {
+                "id": "2018-BE-04-choice-6",
+                "content": "Fani"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-BE-04-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah B. Cinta.</p>\n<p><img style=\"max-width: 100%\" width=\"156\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2018/2018-BE-04_fig-12-1.svg\"></p>\n<p>Perhatikan diagram di samping. Dalam diagram ini penari diwakili oleh lingkaran. Dua lingkaran terhubung oleh sebuah garis ketika dua penari harus menari berpasangan. Aturan jadwal latihan digambarkan oleh garis di diagram ini. Perhatikan mulai dari sebuah lingkaran, kita dapat mengikuti garis dari lingkaran tersebut ke lingkaran lain sampai kita melacak setiap garis penghubung tepat satu kali.</p>\n<p>Karena saat melacak garis ini kita harus meninggalkan setiap lingkaran yang kita lewati, ini berarti bahwa setiap lingkaran harus memiliki garis penghubung dengan jumlah genap, kecuali yang pertama dan yang terakhir di jalur. Jadi, lingkaran pertama di jalan harus A atau F. Dengan kata lain, jadwal apa pun yang dipilih, pasangan penari pertama harus Ana atau Fani. Cinta adalah satu-satunya penari yang tidak memiliki pasangan dengan keduanya. Jadi dia tidak akan pernah bisa menjadi bagian dari pasangan pertama. Kalau kita perhatikan setiap garis, kita harus mengambil arah dari penari yang sudah ada di latihan sebelumnya ke penari yang akan berada di latihan berikutnya. Karena satu penari tidak akan menari tiga kali berturut-turut, setiap langkah di sebuah garis akan menuju ke suatu lingkaran yang berbeda dalam diagram. Garis penghubung dalam diagram berkorespondensi dengan satu pasang penari.</p>\n<p><strong>Inilah Informatika!   </strong> Diagram penjelasan jawaban di atas adalah graf. Jalurnya (digambarkan sebagai garis) adalah jalur Euler. Graf adalah sebuah cara untuk membuat model dari suatu situasi yang terdiri dari titik atau simpul. Dalam soal ini simpul adalah para penari. Setiap garis menghubungkan dua penari. Garis dalam graf ini mewakili pasangan penari. Dalam soal ini anda akan menggunakan semua pasangan, sedemikian rupa sehingga setiap garis hanya digunakan satu kali. Euler membuktikan bahwa hal ini hanya mungkin jika anda memulai dan berhenti di sebuah simpul dengan jumlah hubungan ganjil. Mewakili informasi menggunakan graf dapat sangat membantu untuk melihat struktur di balik suatu masalah. Perencanaan rute dan penjadwalan adalah contoh lain aplikasi penggunaan graf.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-BE-04",
+        "pdf": "app/assets/pdfs/penegak/2018/BukuBebras2018 SMA v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+        "first_page": 12,
+        "last_page": 13,
+        "sha256": "a458acb21ac5f65dfa25a17701bd25bf3a47903615f730e709055332391d4ea2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

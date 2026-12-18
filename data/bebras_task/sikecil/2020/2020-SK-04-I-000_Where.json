@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-SK-04",
+    "title": "Terbang ke Mana Saja?",
+    "country": "SK",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Seekor Lebah hanya dapat terbang satu petak secara horizontal atau vertikal. Horizontal artinya bergerak lurus ke kanan atau ke kiri sedangkan vertical artinya bergerak lurus ke atas atau ke bawah. Ia hanya mampu terbang paling jauh 3 petak dari sarangnya.</p>\n<p><img style=\"max-width: 100%\" width=\"341\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-SK-04_fig-27-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Berapa bunga yang dapat dicapai oleh sang lebah dari posisinya?</p>",
+        "options": [
+            {
+                "id": "2020-SK-04-choice-1",
+                "content": "5"
+            },
+            {
+                "id": "2020-SK-04-choice-2",
+                "content": "6"
+            },
+            {
+                "id": "2020-SK-04-choice-3",
+                "content": "7"
+            },
+            {
+                "id": "2020-SK-04-choice-4",
+                "content": "8"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-SK-04-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Tujuh bunga yang ditandai dengan ✅ pada gambar di bawah ini, adalah bunga-bunga yang jaraknya kurang dari atau sama dengan 3 petak dari sarang lebah.</p>\n<p><img style=\"max-width: 100%\" width=\"341\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-SK-04_fig-27-2.svg\"></p>\n<p>Ada 2 alternatif cara untuk menentukan bunga mana saja yang dapat dicapai lebah.</p>\n<p><strong>Alternatif 1: </strong> Untuk menentukan bunga mana saja yang dapat dicapai oleh lebah, kita dapat menghitung jarak masing-masing bunga ke lebah. Berikut ini merupakan jarak dari masing-masing bunga ke lebah:</p>\n<p><img style=\"max-width: 100%\" width=\"333\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-SK-04_fig-28-3.svg\"></p>\n<p>Setelah menghitung jarak dari masing-masing bunga ke lebah, hitung bunga yang jaraknya lebih kecil atau sama dengan 3, seperti yang diberi tanda merah pada gambar di bawah ini:</p>\n<p><img style=\"max-width: 100%\" width=\"333\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-SK-04_fig-28-4.svg\"></p>\n<p>Dengan demikian, ada 7 bunga yang dapat dicapai oleh lebah.</p>\n<p><strong>Alternatif 2: </strong> Secara umum, kita dapat menemukan semua petak yang jaraknya tidak lebih dari tiga petak dari sangkar dengan pertama-tama mencari petak-petak terjauh yang bisa dicapai oleh lebah. Pada penjelasan ini, hanya dijelaskan bagaimana mendapat petak-petak terjauh di sisi kiri lebah. Setelah mengetahui cara mendapat petak-petak terjauh di sisi kiri lebah, kemudian kita dapat menggunakan cara yang sama untuk mendapat petak-petak terjauh di sisi kanan lebah. Jika lebah terbang tiga petak ke kiri, maka ia akan sampai di petak bernomor 1. Lebah juga dapat terbang dua petak ke kiri dan satu petak ke bawah (petak nomor 2) atau ke atas (petak nomor 3). Lebah dapat juga bergerak satu petak ke kiri dan dua petak ke bawah (nomor 4) atau ke atas (petak nomor 5, namun petak ini sudah melebihi batas). Pada gambar di bawah ini, petak-petak terjauh yang di sisi kiri lebah ditunjukkan dengan warna hijau yang lebih gelap. Cara yang sama dapat kita gunakan untuk arah kanan, atas dan bawah untuk mendapatkan petak-petak terjauh yang dapat dicapai. Petak-petak yang dapat dicapai lebah ditandai dengan warna kuning.</p>\n<p><img style=\"max-width: 100%\" width=\"344\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-SK-04_fig-28-5.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-SK-04",
+        "pdf": "app/assets/pdfs/sikecil/2020/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+        "first_page": 27,
+        "last_page": 29,
+        "sha256": "09e433b94bedae192df96cb786a88cf503d170621454fc65de9c9f13facaa280",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

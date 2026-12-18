@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-KR-05",
+    "title": "Mesin Bordir",
+    "country": "KR",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Upik si berang-berang mencoba untuk menyulam menggunakan pola dan sebuah mesin bordir. Mesin bordir diperintah dengan perintah: <strong>OUT(cc)</strong> - <strong>IN (dd)</strong> di mana<strong> cc </strong>dan <strong>dd</strong> adalah posisi jarum pada grid. Misalnya <strong>OUT(B2)</strong>-<strong>IN(A3)</strong> adalah perintah untuk mengeluarkan jarum dari posisi B2, dan memasukkan jarum di posisi A3. Hasil dari dua perintah <strong>OUT(E6)-IN(G8);OUT(E2)-IN(E4) </strong>adalah sulaman sebagai berikut.</p>\n<p><img style=\"max-width: 100%\" width=\"311\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-KR-05_fig-20-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Perintah apa yang harus dituliskan untuk menghasilkan sulaman sebagai berikut?</p>\n<p><img style=\"max-width: 100%\" width=\"311\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-KR-05_fig-20-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2019-KR-05-choice-1",
+                "content": "OUT(H2)-IN(C2);OUT(H9)-IN(C9);OUT(C9)-IN(C2);OUT(H9)-IN(C2)"
+            },
+            {
+                "id": "2019-KR-05-choice-2",
+                "content": "OUT(C2)-IN(H9);OUT(H2)-IN(C9);OUT(C2)-IN(H2);OUT(C9)-IN(H9)"
+            },
+            {
+                "id": "2019-KR-05-choice-3",
+                "content": "OUT(H9)-IN(C9);OUT(H9)-IN(H2);OUT(C2)-IN(H2);OUT(C9)-IN(H2)"
+            },
+            {
+                "id": "2019-KR-05-choice-4",
+                "content": "OUT(C2)-IN(C9);OUT(H2)-IN(H9);OUT(C2)-IN(H2);OUT(C9)-IN(H9)"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-KR-05-choice-2"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang tepat adalah: b) </strong>OUT(C2)-IN(H9);OUT(H2)-IN(C9);OUT(C2)-IN(H2);OUT(C9)-IN(H9)</p>\n<p>Untuk menghasilkan pola seperti gambar, kita perlu untuk menjalankan 4 perintah, satu perintah untuk setiap garis, secara random. Perintahnya adalah:</p>\n<p>● OUT(C2)-IN(H9) or OUT(H9)-IN(C2)</p>\n<p>● OUT(H2)-IN(C9) or OUT(C9)-IN(H2)</p>\n<p>● OUT(C2)-IN(H2) or OUT(H2)-IN(C2)</p>\n<p>● OUT(C9)-IN(H9) or OUT(H9)-IN(C9)</p>\n<p>Pilihan yang mengandung 4 perintah tersebut adalah B.</p>\n<p>Pilihan A salah sebab mengandung perintah OUT(C9)-IN(C2) yang membuat garis yang tidak perlu. Perintah OUT(H2)-IN(C9) atau OUT(C9)-IN(H2) juga tidak ada. Pilihan B benar. Pilihan C salah sebab mengandung perintah OUT(H9)-IN(H2) yang membuat garis yang tidak diperlukan. Demikian juga dengan perintah OUT(C9)-IN(H9) atau OUT(H9)-IN(C9) sebab meleset. Pilihan D salah sebab mengandung perintah OUT(C2)-IN(C9) dan OUT(H2)-IN(H9) yang membuat garis yang tidak diperlukan. Perintah OUT(C2)-IN(H9) atau OUT(H9)-IN(C2) dan OUT(H2)-IN(C9) atau OUT(C9)-IN(H2) juga meleset.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Algoritma menjelaskan langkah-langkah untuk menyelesaikan sebuah tugas. Selain untuk dijalankan komputer, algoritma yang ditulis juga dapat menyelesaikan persoalan sehari-hari. Soal pada tantangan ini menunjukkan bagaimana algoritma dapat dipakai untuk membuat pola sebuah mesin bordir.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2019-KR-05",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 20,
+        "last_page": 21,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

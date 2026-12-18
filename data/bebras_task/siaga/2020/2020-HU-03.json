@@ -1,0 +1,68 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-HU-03",
+    "title": "Binatang Peliharaan Polly",
+    "country": "HU",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"523\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-HU-03_fig-24-1.svg\"></p>\n<p>Kevin bertanya ke Polly “Gummy adalah kucing dan Puffy adalah anjing, benar kan?” Polly menjawab: Tidak, itu tidak benar.</p>"
+    },
+    "question": {
+        "content": "<p>Pernyataan mana yang pasti benar?</p>",
+        "options": [
+            {
+                "id": "2020-HU-03-choice-1",
+                "content": "Gummy bukan kucing dan Puffy bukan anjing."
+            },
+            {
+                "id": "2020-HU-03-choice-2",
+                "content": "Antara Gummy bukan kucing atau Puffy bukan anjing."
+            },
+            {
+                "id": "2020-HU-03-choice-3",
+                "content": "Gummy bukan kucing atau Puffy bukan anjing."
+            },
+            {
+                "id": "2020-HU-03-choice-4",
+                "content": "Gummy bukan kucing, tetapi Puffy adalah anjing."
+            },
+            {
+                "id": "2020-HU-03-choice-5",
+                "content": "Gummy adalah kucing, tetapi Puffy bukan anjing."
+            },
+            {
+                "id": "2020-HU-03-choice-6",
+                "content": "Kita tak dapat mengatakan apapun tentang Gummy atau Puffy."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-HU-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C Kalimat “Gummy adalah kucing dan Puffy adalah anjing” terdiri dari dua kalimat, yaitu (1) “Gummy adalah kucing” dan (2) “Puffy adalah anjing”. Kedua kalimat tersebut digabung dengan kata hubung “dan”. Jika kalimat “Gummy adalah kucing dan Puffy adalah anjing” salah, maka minimal satu dari dua kalimat (1) dan (2) salah. Dengan demikian, terdapat kemungkinan:</p>\n<p>a) kalimat yang salah adalah kalimat (1), artinya Gummy bukan kucing</p>\n<p>b) kalimat yang salah adalah kalimat (2) artinya: Puffy bukan anjing</p>\n<p>c) kalimat (1) dan (2) salah semua, artinya: Gummy bukan kucing dan Puffy bukan anjing.</p>\n<p>Berikut pembahasan untuk masing-masing jawaban A-F</p>\n<p><img style=\"max-width: 100%\" width=\"714\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-HU-03_fig-24-2.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"714\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-HU-03_fig-25-3.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-HU-03",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 24,
+        "last_page": 25,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CZ-05",
+    "title": "Enkripsi",
+    "country": "CZ",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"711\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CZ-05_fig-18-1.svg\"></p>\n<p>Tahukah kamu bagaimana caranya melakukan penjumlahan dua huruf?  Gampang sekali! Semua huruf dijadikan angka sesuai urutan alphabetnya, hasil penjumlahan adalah angka yang menunjukkan urutannya.</p>\n<p>Misalnya, A+A=B, A+B=C, C+E=H. Jika hasil penjumlahan melebihi dari banyaknya huruf alphabet, kita dapat mulai lagi dari awal, misalnya: Z+A=A, Y+C=B.</p>\n<p>Lenka menggunakan prinsip penjumlahan huruf tersebut untuk bermain enkripsi kata. Begini caranya: mula-mula, dia memikirkan sebuah bilangan, yang dinamakannya sebagai “geser”. Dia menulis sebuah kata, kemudian menulis sebuah kata lain dengan menggesernya ke kanan sebesar bilangan yang dipikirkannya sebagai “geser” tersebut. Lalu menjumlahkan kata semula dengan kata hasil pergeseran pada setiap posisi hurufnya.</p>\n<p>Misalnya, jika geser=1 maka kata akan digeser 1 posisi ke kanan.</p>\n<p><img style=\"max-width: 100%\" width=\"282\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CZ-05_fig-18-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Lenka mengenkripsi kata COMPUTER menjadi kata COMSJGUMTER. Bilangan berapa yang dipakai menggeser kata semula?</p>",
+        "options": [
+            {
+                "id": "2020-CZ-05-choice-1",
+                "content": "1"
+            },
+            {
+                "id": "2020-CZ-05-choice-2",
+                "content": "2"
+            },
+            {
+                "id": "2020-CZ-05-choice-3",
+                "content": "3"
+            },
+            {
+                "id": "2020-CZ-05-choice-4",
+                "content": "4"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CZ-05-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Cara mendapatkan solusi yang tepat dengan mudah:</p>\n<p>1. Kata terenkripsi lebih panjang 3 huruf dari kata aslinya.</p>\n<p>2. Tiga huruf pertama sama pada kedua kata, asli dan terenkripsi.</p>\n<p><img style=\"max-width: 100%\" width=\"340\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CZ-05_fig-18-3.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-CZ-05",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 18,
+        "last_page": 19,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

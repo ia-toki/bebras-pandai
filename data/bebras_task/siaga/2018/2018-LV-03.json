@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-LV-03",
+    "title": "Trio Robot",
+    "country": "LV",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Ada 3 robot yaitu Lea, Moe dan Bob.</p>\n<p><img style=\"max-width: 100%\" width=\"311\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-LV-03_fig-23-1.svg\"></p>\n<p>Lima pernyataan berikut mendeskripsikan ketiga robot tersebut:</p>\n<p>1. Bob dan Moe tersenyum.</p>\n<p>2. Bob, Moe dan Lea masing-masing mempunyai dua kaki.</p>\n<p>3. Moe mempunyai kepala bulat dan Lea mempunyai dua kaki.</p>\n<p>4. Masing-masing robot mempunyai 5 jari tangan.</p>\n<p>5. Lea atau Bob (salah satu dari mereka) mengangkat tangan.</p>"
+    },
+    "question": {
+        "content": "<p>Pernyataan mana yang benar?</p>",
+        "options": [
+            {
+                "id": "2018-LV-03-choice-1",
+                "content": "2 dan 3"
+            },
+            {
+                "id": "2018-LV-03-choice-2",
+                "content": "1 dan 3"
+            },
+            {
+                "id": "2018-LV-03-choice-3",
+                "content": "1 dan 5"
+            },
+            {
+                "id": "2018-LV-03-choice-4",
+                "content": "Semua salah"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-LV-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah C.  1 dan 5. Langkah untuk menjawab tantangan ini adalah:</p>\n<p>1. Evaluasi semua pernyataan dan putuskan apakah itu benar atau salah, dengan mencermati dan mempertimbangkan arti kata-kata “dan” dan “atau”.</p>\n<p>2. Temukan jawaban yang benar.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Dalam informatika, tipe data Boolean adalah tipe data yang memiliki dua nilai (biasanya dilambangkan benar dan salah. Nilai boolean dimaksudkan untuk mewakili nilai kebenaran dari logika dan aljabar Boolean. Banyak keputusan dalam suatu program atau algoritma didasarkan pada penggunaan operator boolean AND (artinya <strong>dan</strong>) dan OR (artinya <strong>atau</strong>). Perhatikan bahwa kalimat “Bob <strong>dan</strong> Moe tersenyum” benar dalam kasus ini karena baik Moe maupun Bob tersenyum. Perhatikan juga bahwa ini pernyataan tidak tergantung pada Lea. Kemampuan untuk fokus pada informasi penting dari sebuah masalah adalah konsep kunci dalam pemikiran komputasi: proses ini disebut abstraksi, dimana rincian yang paling penting dijadikan fokus, dan rincian yang tidak relevan diabaikan agar penyelesaian masalah lebih mudah.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-LV-03",
+        "pdf": "app/assets/pdfs/siaga/2018/BukuBebras2018 SD v.5 rev-1.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SD%20v.5%20rev-1.pdf",
+        "first_page": 23,
+        "last_page": 24,
+        "sha256": "d3baa85b98cb1e11112fd76f0e478fe19486b9ff5f94ccafb5adf70eb0357b53",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

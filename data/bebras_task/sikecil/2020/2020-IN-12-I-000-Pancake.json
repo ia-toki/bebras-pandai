@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-IN-12",
+    "title": "Kue Dadar",
+    "country": "IN",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Sinta melihat ada 3 panekuk (kue dadar) yang dibuat Bunda, tertumpuk di sebuah piring. Sinta ingin kue dadar apel.  Bunda bilang, mengambil kue dadar hanya boleh yang paling atas.</p>\n<p><img style=\"max-width: 100%\" width=\"353\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-IN-12_fig-22-1.svg\"></p>\n<p>Setelah kue dadar pertama diambil Ali, Bunda menaruh 4 kue dadar lagi di atas yang sudah ada, yaitu 1 kue dadar apel kemudian 3 kue dadar lainnya. Susi mengambil 2 kue dadar. Bunda menaruh 4 kue dadar lagi yang kesemuanya bukan kue dadar apel.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa paling sedikit kue dadar yang harus diambil oleh anak lain supaya Sinta mendapatkan kue dadar apel yang diinginkannya?</p>",
+        "options": [
+            {
+                "id": "2020-IN-12-choice-1",
+                "content": "5"
+            },
+            {
+                "id": "2020-IN-12-choice-2",
+                "content": "6"
+            },
+            {
+                "id": "2020-IN-12-choice-3",
+                "content": "7"
+            },
+            {
+                "id": "2020-IN-12-choice-4",
+                "content": "8"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-IN-12-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>A</p>\n<p>Ada 4 perubahan posisi susunan kue dadar. Perubahan posisi kue dadar dapat dilihat pada gambar berikut ini:</p>\n<p><img style=\"max-width: 100%\" width=\"738\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-IN-12_fig-22-2.svg\"></p>\n<p>Posisi 0:  adalah posisi awal kue dadar. Kue dadar kuning menyatakan kue dadar apel, sedangkan kue</p>\n<p>dadar putih merupakan kue dadar bukan apel.</p>\n<p>Posisi 1:  dari tiga buah kue dadar pada posisi 0, Ali mengambil 1 sehingga susunan kue dadar menjadi</p>\n<p>seperti pada posisi 1. Posisi 2:  dari posisi 1, bunda menambahkan 4 buah kue dadar dengan kue dadar apel berada paling</p>\n<p>bawah dari 4 kue dadar tersebut. Posisi 3:  2 kue dadar paling atas di posisi 2 diambil oleh Susi, sehingga sekarang kue dadar apel berada</p>\n<p>di posisi kedua dan keempat dari atas. Posisi 4:  bunda menambahkan lagi 4 buah kue dadar ke tumpukan kue dadar di posisi 3.</p>\n<p>Agar kue dadar apel berada di posisi paling atas, maka perlu mengambil 5 kue dadar lainnya.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid",
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-IN-12",
+        "pdf": "app/assets/pdfs/sikecil/2020/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+        "first_page": 22,
+        "last_page": 23,
+        "sha256": "09e433b94bedae192df96cb786a88cf503d170621454fc65de9c9f13facaa280",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

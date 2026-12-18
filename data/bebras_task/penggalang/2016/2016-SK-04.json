@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2016-SK-04",
+    "title": "Warna-warni Bunga-bungaku",
+    "country": "SK",
+    "source": "Bebras Challenge 2016",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Jane sedang bermain suatu permainan komputer. Secara rahasia komputer memilih warna-warna untuk lima kuntum bunga. Warna pilihan yang tersedia adalah biru, oranye, dan pink. Pilihan warna-warna itu tidak berubah selama satu permainan. Jane harus menebak warna-warna itu. Lalu Jane menebaknya dan oleh komputer kuntum-kuntum yang warnanya berhasil ditebak segera ditampilkan mengembang, dan yang belum berhasil ditebak tetap ditampilkan sebagai kuntum, seperti terlihat pada gambar berikut.</p>\n<p><img style=\"max-width: 100%\" width=\"495\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-SK-04_fig-14-1.svg\"></p>\n<p>Itu adalah hasil tebakan pertama. Berikutnya, Jane mendapat kesempatan untuk menebak kedua kalinya, dan hasil tebakannya ditampilkan komputer sebagai pada gambar berikut.</p>\n<p><img style=\"max-width: 100%\" width=\"482\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-SK-04_fig-14-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Warna-warna apakah yang telah dipilih komputer untuk kuntum-kuntum bunga tersebut?</p>",
+        "options": [
+            {
+                "id": "2016-SK-04-choice-1",
+                "content": "pink, biru, biru, oranye, oranye"
+            },
+            {
+                "id": "2016-SK-04-choice-2",
+                "content": "pink, biru, biru, pink, oranye"
+            },
+            {
+                "id": "2016-SK-04-choice-3",
+                "content": "pink, pink, biru, pink, oranye"
+            },
+            {
+                "id": "2016-SK-04-choice-4",
+                "content": "biru, pink, biru, oranye, oranye"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2016-SK-04-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah B (pink, biru, biru, pink, oranye).</p>\n<p>Setelah tiga kali tebakan ada tiga warna kuntum bunga. Dengan demikian kita sudah melihat warna yang sudah dipilih oleh komputer untuk bunga yang pertama, ketiga dan kelima. Warna bunga yang pertama adalah merah muda, maka pilihan D tidak benar.</p>\n<p>Pada tebakan yang pertama, Jane menebak bunga yang kedua pink, dan bunga tidak mengembang. Selanjutnya dia menebak oranye dan bunga juga tidak mengembang. Karena hanya ada tiga pilihan warna bunga, maka warna bunga yang kedua pasti biru. Tebakan ini menyebabkan pilihan C dan D salah.</p>\n<p>Hal yang sama juga jika Jane menebak bunga ke empat berwarna oranye atau biru, dan bunga tetap tidak mengembang. Oleh karena itu, warna bunga ke empat pasti pink. Karena C salah, maka jawaban yang benar adalah B.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Memahami konsekuensi dari sebuah kejadian yang terjadi atau tidak adalah sangat penting untuk menyelesaikan masalah. Soal ini adalah contoh kasus sederhana dari permainan Mastermind. Setelah melakukan tebakan, pemain mendapatkan informasi yang lebih lengkap. Jika pada setiap tebakan pemain memilih warna yang berbeda untuk bunga yang belum mengembang, maka pada tebakan ketiga pemain pasti dapat menebak warna bunga dengan benar.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2016-SK-04",
+        "pdf": "app/assets/pdfs/penggalang/2016/Bebras-Challenge-2016_Penggalang.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/10/Bebras-Challenge-2016_Penggalang.pdf",
+        "first_page": 14,
+        "last_page": 15,
+        "sha256": "1c51573d237f40a737456bf84716a391954a891417ae3d8051fd18fd57020305",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+        ]
+    }
+}

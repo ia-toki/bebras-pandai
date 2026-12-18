@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-SI-02",
+    "title": "Pengantar Roti",
+    "country": "SI",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bori si berang-berang adalah pengantar roti dari Toko Roti “Bakery on Wheels”. Ia bertugas mengirimkan roti ke rumah-rumah di desa Bebras. Bori mempelajari peta rumah para langganan. Ia ingin mendapatkan urutan kunjungan yang akan membawanya <strong>hanya satu kali mengunjungi setiap </strong> <strong>rumah</strong>, dan <strong>hanya melewati sebuah jalan satu kali saja</strong> . Selain itu Bori harus berangkat dari lingkaran merah dan kembali ke lingkaran merah.</p>\n<p><img style=\"max-width: 100%\" width=\"290\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-SI-02_fig-41-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Urutan kunjungan manakah yang sesuai keinginan Bori?</p>",
+        "options": [
+            {
+                "id": "2020-SI-02-choice-1",
+                "content": "4-2-55-18-47-13-24-9-4"
+            },
+            {
+                "id": "2020-SI-02-choice-2",
+                "content": "4-9-33-2-55-18-47-13-9-4"
+            },
+            {
+                "id": "2020-SI-02-choice-3",
+                "content": "13-47-18-55-24-9-33-2-4"
+            },
+            {
+                "id": "2020-SI-02-choice-4",
+                "content": "13-9-24-47-18-55-2-33-4"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-SI-02-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Pada pilihan A (4-2-55-18-47-13-24-9-4), 4 diulang dua kali dan tidak ada 33. Pada pilihan B (4-9-33-2-55-18-47-13-9-4), tidak ada 24 dan 9 dan 4 diulang dua kali. Pada pilihan D (13-9-24-47-18-55- 2-33-4), tidak ada jalan antara 24 dan 47 atau 33 dan 4.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-SI-02",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 41,
+        "last_page": 41,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

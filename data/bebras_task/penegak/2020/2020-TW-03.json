@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-TW-03",
+    "title": "Lampu Lalu Lintas",
+    "country": "TW",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Ada lampu lalu lintas di setiap persimpangan jalan kota Bebras. Berikut ini adalah dua aturan lampu lalu lintas di kota tersebut:</p>\n<p><img style=\"max-width: 100%\" width=\"716\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-TW-03_fig-51-1.svg\"></p>\n<p>Peta berikut ini menunjukkan jalan yang menghubungkan rumah dan sekolah si Kecil. Saat si Kecil mulai berjalan dari rumahnya (di belakang garis merah), status penunjuk timer juga ditunjukkan pada</p>\n<p><img style=\"max-width: 100%\" width=\"472\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-TW-03_fig-51-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Rute mana yang harus ditempuh si Kecil, jika ia ingin berjalan ke sekolah tanpa berhenti di lampu merah, dan tanpa melewati sebuah persimpangan lebih dari satu kali?</p>",
+        "options": [
+            {
+                "id": "2020-TW-03-choice-1",
+                "content": "P→Q→S→R→T→Sekolah"
+            },
+            {
+                "id": "2020-TW-03-choice-2",
+                "content": "P→Q→S→Sekolah"
+            },
+            {
+                "id": "2020-TW-03-choice-3",
+                "content": "P→R→T→Sekolah"
+            },
+            {
+                "id": "2020-TW-03-choice-4",
+                "content": "P→R→S→Sekolah"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-TW-03-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>D</p>\n<p>Kita hanya perlu mempertimbangkan apakah lampunya hijau ketika si Kecil tiba di persimpangan. Pertama, “timer” di P menunjukkan 3 detik tersisa sebelum lampu merah barat-timur di awal. Ketika si Kecil tiba di P, ia telah menempuh 2 kotak dalam 2 detik. Oleh karena itu, lampu barat-timur masih hijau dan si Kecil dapat menyeberang jalan atau berbelok. Penghitung waktu pada titik ini terlihat</p>\n<p><img style=\"max-width: 100%\" width=\"477\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-TW-03_fig-52-3.svg\"></p>\n<p>Si Kecil dapat belok kanan untuk menuju Q, atau lurus untuk menuju R. Jika ia berbelok ke kanan, ia membutuhkan waktu 6 detik untuk sampai ke Q: 1 detik untuk berbelok di persimpangan P ditambah 5 detik untuk menempuh jarak antara P dan Q. Karena lampu utara-selatan di Q akan berubah menjadi merah dalam 4 detik, si Kecil tahu bahwa pergi ke Q bukanlah pilihan.</p>\n<p>Jika sebaliknya, si Kecil langsung menuju ke R. Dia membutuhkan waktu 7 detik untuk mencapainya dan “timer” akan terlihat seperti ini:</p>\n<p><img style=\"max-width: 100%\" width=\"477\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-TW-03_fig-52-4.svg\"></p>\n<p>Jadi si Kecil akan menemukan lampu hijau di R. Sekarang dia memiliki sekali lagi pilihan untuk langsung ke T atau belok kanan ke S. Karena “timer” di T adalah 5 dengan lampu merah barat-timur dan hanya dibutuhkan 4 detik untuk sampai ke persimpangan itu, si Kecil tahu “timer” di T akan menjadi 1 dengan lampu merah, jadi pergi ke T bukanlah pilihan. Di sisi lain, ia akan membutuhkan 6 detik untuk mencapai S, dan karena lampu utara-selatan berwarna hijau dan “timer” menunjukkan 8, ia masih akan menemukan lampu hijau pada saat ia mencapai S, dan ia akan dapat belok kiri untuk sampai ke sekolah.</p>\n<p>Oleh karena itu, jawabannya adalah D: P → R → S → sekolah.</p>\n<p><strong>Kata Penting dan Istilah </strong></p>\n<p>• Lampu Barat-Timur: Lampu yang ditemui Berang-berang Kecil saat bergerak dari kiri ke kanan di peta.</p>\n<p>• Lampu Utara-Selatan: Lampu yang ditemui Berang-berang Kecil saat bergerak dari atas ke bawah peta.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-TW-03",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 51,
+        "last_page": 53,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

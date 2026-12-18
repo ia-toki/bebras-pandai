@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-IE-07",
+    "title": "Pemeriksaan Darah",
+    "country": "IE",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Dokter Beverley tahu persis bahwa satu dari 16 pasiennya benar-benar terinveksi virus dan lainnya tidak, tapi tidak tahu siapakah dia. Sayangnya ia hanya punya 8 tabung darah yang dilabeli: A, B, C, D, E, F, G, dan H. Untuk mengidentifikasi siapa si sakit, ia perlu mendapatkan tabung yang darahnya terinfeksi. Ia mengambil sampel darah dari setiap pasien dan membagi ke dalam empat dari delapan tabung itu. Setiap pasien memiliki kombinasi tabung yang berbeda dan pembagian darah dilakukan dengan tanpa salah. Misalnya sampel darah pasien nomor 0 dibagi ke tabung-tabung A, C, E dan G dan pasien nomor 1 ke tabung-tabung A, C, E, dan H.</p>\n<p><img style=\"max-width: 100%\" width=\"671\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-IE-07_fig-48-1.svg\"></p>\n<p>Selengkapnya tabung-tabung pembagian sampel darah adalah sesuai dengan tabel berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"536\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-IE-07_fig-48-2.svg\"></p>\n<p>Setelah melakukan pembagian itu, setiap tabung diperiksa dan ternyata dr. Beverley sudah mengetes tabung A terinfeksi, C sehat, dan E sehat.</p>\n<p><img style=\"max-width: 100%\" width=\"267\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-IE-07_fig-48-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Ternyata Beverley hanya perlu mengetes satu kali lagi. Tabung mana yang dapat dipakai dokter Beverley untuk mengidentifikasi pasien yang sakit?</p>",
+        "options": [
+            {
+                "id": "2020-IE-07-choice-1",
+                "content": "Tabung B"
+            },
+            {
+                "id": "2020-IE-07-choice-2",
+                "content": "Tabung D"
+            },
+            {
+                "id": "2020-IE-07-choice-3",
+                "content": "Tabung F"
+            },
+            {
+                "id": "2020-IE-07-choice-4",
+                "content": "Tabung G"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-IE-07-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>D</p>\n<p><img style=\"max-width: 100%\" width=\"463\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-IE-07_fig-49-4.svg\"></p>\n<p>Pada tabel di gambar atas, untuk setiap pasien, empat &#x27;X&#x27; menunjukkan empat tabung reaksi mana yang berisi darah pasien tersebut. Berdasarkan hasil masing-masing dari tiga tes sejauh ini, sel-sel tabel yang berwarna menunjukkan kemungkinan pasien sakit:</p>\n<p>1. Untuk tabung reaksi yang terinfeksi, semua pasien yang darahnya ada di dalam tabung reaksi itu kemungkinan adalah pasien yang sakit (ditunjukkan oleh sel berwarna kuning).</p>\n<p>2. Untuk tabung reaksi yang sehat, semua pasien yang darahnya tidak ada dalam tabung reaksi tersebut kemungkinan besar adalah pasien sakit (ditunjukkan oleh sel berwarna biru dan hijau).</p>\n<p>3. Berang-berang yang memiliki ketiga warna adalah berang-berang yang mungkin sakit, kemungkinannya hanya berang-berang 6 atau berang-berang 7. Tabung yang memuat darah hanya salah satu berang-berang tersebut adalah tabung G dan H. Karena kita tahu persis satu pasien sakit, pengujian G atau H (apakah kita mendapatkan hasil yang terinfeksi atau sehat) akan memungkinkan kita untuk menentukan yang mana dari keduanya adalah pasien sedang sakit. Karena G yang muncul di pilihan, maka jawaban yang tepat adalah G.</p>\n<p>• Tom Naughton (tomn@cs.nuim.ie) Ireland</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-IE-07",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 48,
+        "last_page": 50,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

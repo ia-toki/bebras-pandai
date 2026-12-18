@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-IE-09",
+    "title": "Tumpukan Mangkok",
+    "country": "IE",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tiga bersaudara ingin makan bubur dengan mangkuk yang sama. Tumpukan mangkuk ditunjukkan pada gambar. Mangkuk yang dapat diambil hanya mangkuk yang paling atas.</p>\n<p><img style=\"max-width: 100%\" width=\"370\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-IE-09_fig-16-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Berapa mangkuk paling sedikit harus diambil untuk mendapatkan 3 mangkuk yang sama?</p>",
+        "options": [
+            {
+                "id": "2020-IE-09-choice-1",
+                "content": "13"
+            },
+            {
+                "id": "2020-IE-09-choice-2",
+                "content": "14"
+            },
+            {
+                "id": "2020-IE-09-choice-3",
+                "content": "15"
+            },
+            {
+                "id": "2020-IE-09-choice-4",
+                "content": "16"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-IE-09-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>A</p>\n<p>Setidaknya 13 mangkuk harus dikeluarkan untuk mendapatkan tiga mangkuk dengan jenis yang sama (dalam hal ini, tiga mangkuk oranye). Mangkuk yang dikeluarkan:</p>\n<p><img style=\"max-width: 100%\" width=\"568\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-IE-09_fig-16-2.svg\"></p>\n<p>7. Kuning (corak spiral)</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid",
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-IE-09",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 16,
+        "last_page": 16,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

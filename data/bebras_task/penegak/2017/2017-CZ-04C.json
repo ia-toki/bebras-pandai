@@ -1,0 +1,85 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-CZ-04C",
+    "title": "Perjalanan Arabot",
+    "country": "CZ",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Arabot adalah sebuah robot yang diharapkan akan berjalan dari titik awal (A, B atau C) hingga stasiun pengisian batere. Dalam perjalanannya Arabot menelusuri jalur-jalur berdasarkan petunjuk arah berupa label yang tertera pada jalur yang sedang dilaluinya untuk memilih jalur berikutnya. Label arah bertuliskan L atau R. Label L akan menginstruksikan Arabot untuk belok ke kiri pada persimpangan berikut, sementara label R menginstruksikan untuk belok ke kanan.</p>\n<p><img style=\"max-width: 100%\" width=\"481\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2017/2017-CZ-04C_fig-16-1.svg\"></p>\n<p>Gambar di atas adalah peta jalur-jalur tersebut. A, B, dan C adalah tiga kemungkinan titik awal dari mana Arabot akan memulai perjalanannya. Arabot dapat memulai dari A atau B atau C. Selama perjalanannya menuju stasiun pengisian, Arabot tidak boleh mampir di suatu titik awal manapun karena jika demikian maka Arabot akan segera dimatikan disitu. Tanda <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2017/2017-CZ-04C_fig-16-2.svg\" height=\"35\" style=\"vertical-align: middle\"> menyatakan stasiun tempat pengisian batere dan tanda <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2017/2017-CZ-04C_fig-16-3.svg\" height=\"40\" style=\"vertical-align: middle\">menyatakan persimpangan jalur dimana Arabot akan memilih jalur sesuai label yang tertera pada jalur sebelumnya.</p>"
+    },
+    "question": {
+        "content": "<p>Sayangnya, beberapa label ternyata sudah hilang dari peta. Keenam label yang hilang tersebut pada gambar ditunjukkan dengan kotak kosong dan diberi nomor 1 sampai dengan 6. Agar Arabot selalu tiba di tanda <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2017/2017-CZ-04C_fig-16-4.svg\" height=\"35\" style=\"vertical-align: middle\">, kamu diminta untuk mengisi kotak-kotak kosong itu dengan label-label (L atau R) yang benar. Label dari kotak 1 hingga 6 secara berurutan adalah?</p>",
+        "options": [
+            {
+                "id": "2017-CZ-04C-choice-1",
+                "content": "L, R, L, L, L, R"
+            },
+            {
+                "id": "2017-CZ-04C-choice-2",
+                "content": "L, R, R, L, L, R"
+            },
+            {
+                "id": "2017-CZ-04C-choice-3",
+                "content": "L, R, R, L, L, L"
+            },
+            {
+                "id": "2017-CZ-04C-choice-4",
+                "content": "L, R, R, L, R, R"
+            },
+            {
+                "id": "2017-CZ-04C-choice-5",
+                "content": "L, R, R, R, R, L"
+            },
+            {
+                "id": "2017-CZ-04C-choice-6",
+                "content": "L, R, L, R, R, L"
+            },
+            {
+                "id": "2017-CZ-04C-choice-7",
+                "content": "L, R, L, L, R, R"
+            },
+            {
+                "id": "2017-CZ-04C-choice-8",
+                "content": "L, L, R, R, L, L"
+            },
+            {
+                "id": "2017-CZ-04C-choice-9",
+                "content": "L, R, R, L, R, L"
+            },
+            {
+                "id": "2017-CZ-04C-choice-10",
+                "content": "R, L, R, L, L, R"
+            },
+            {
+                "id": "2017-CZ-04C-choice-11",
+                "content": "R, L, L, R, R, L"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-CZ-04C-choice-6"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah  f) L, R, L, R, R, L.</p>\n<p><img style=\"max-width: 100%\" width=\"501\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2017/2017-CZ-04C_fig-17-5.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Sekumpulan aktivitas yang harus dikerjakan dengan urutan tertentu seringkali dikode seperti di atas (&quot;A&quot; ke…, &quot;B&quot; ke…, dan &quot;C&quot; ke…), yang kemudian ditransformasi ke struktur graf seperti pada gambar yang di bidang informatika disebut sebagai struktur data.</p>\n<p>Pada saat menelusuri sebuah jalur, Arabot membaca dan menginterpretasi instruksi, dan membaca label untuk menentukan jalan yang akan membawa ke persimpangan berikutnya, yang kemudian akan membawa ke instruksi berikutnya. Dengan cara inilah perangkat keras komputer berfungsi di perangkat elektronikanya. Tantangan ini memunculkan sekumpulan pertanyaan matematis menarik tentang sulitnya menentukan label, bahkan ada kemungkinan tidak dapat ditentukan, dan masih menjadi perhatian para peneliti di bidang algoritma dan kompleksitas komputasional. Situasi pada tantangan ini akan terpakai pada bidang komputasi biologi dan komputasional kedokteran.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2017-CZ-04C",
+        "pdf": "app/assets/pdfs/penegak/2017/BukuBebras2017_SMA.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMA.pdf",
+        "first_page": 16,
+        "last_page": 17,
+        "sha256": "da8321196eafb9bd10cf56438c574d7ee431baca7c81da86192d54dd5229f59e",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

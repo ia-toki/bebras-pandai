@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1302" height="108" viewBox="0 0 1302 108">
+  <g fill="none" stroke="#111" stroke-width="4.5">
+    <rect x="154" y="18" width="88" height="74"/>
+    <path d="M276 79H323M316.2 71L323 79L316.2 87" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M390 15L437 92H343Z"/>
+    <path d="M499 15L546 92H452Z"/>
+    <g fill="#111" stroke="none">
+      <path fill-rule="evenodd" d="M590 38H596V67H590V64Q587 68 582 68Q572 68 572 56Q572 45 582 45Q587 45 590 49ZM584 50Q578 50 578 56Q578 63 584 63Q590 63 590 56Q590 50 584 50Z"/>
+      <path fill-rule="evenodd" d="M601 48Q605 45 611 45Q621 45 621 53V67H615V64Q612 68 607 68Q599 68 599 61Q599 54 615 54V53Q615 50 610 50Q606 50 603 52ZM615 58Q605 58 605 61Q605 64 608 64Q615 64 615 58Z"/>
+      <path d="M627 46H633V49Q636 45 641 45Q648 45 648 53V67H642V54Q642 50 638 50Q633 50 633 55V67H627Z"/>
+    </g>
+    <path d="M705 15L752 92H658Z"/>
+    <path d="M772 77H819M812.2 69L819 77L812.2 85" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="853" y="16" width="88" height="75"/>
+    <path d="M1002.5 14L1049 91H956Z"/>
+    <rect x="1064" y="17" width="89" height="74"/>
+  </g>
+</svg>

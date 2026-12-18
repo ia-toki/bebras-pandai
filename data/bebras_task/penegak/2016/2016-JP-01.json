@@ -5,6 +5,7 @@
     "country": "JP",
     "source": "Bebras Challenge 2016",
     "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
     "description": 
     {
         "content": "<p>Taro si berang-berang menemukan lima jenis ramuan ajaib yang efeknya adalah sebagai berikut:<ul><li>Ramuan pertama membuat telinga bertambah panjang</li><li>Ramuan lainnya membuat gigi bertambah panjang</li><li>Ramuan lainnya membuat kumis menjadi keriting</li><li>Ramuan lainnya membuat hidung menjadi putih</li><li>Ramuan terakhir membuat mata menjadi putih</li></ul>Taro menaruh setiap macam ramuan ajaib tersebut dalam sebuah gelas, dan ada sebuah gelas yang berisi air. Keenam gelas tersebut diberi label A sampai dengan F. Malangnya, ia lupa mencatat gelas mana yang mengandung ramuan ajaib apa.<br />Maka, ia mengadakan percobaan sebagai berikut untuk mengidentifikasi jenis ramuan ajaib pada setiap gelas.<ul><li>Percobaan 1: jika ia mengambil ramuan pada gelas A,B dan C, maka efeknya adalah pada Gambar 1</li><li>Percobaan 2: jika ia mengambil ramuan pada gelas A,D dan E, maka efeknya adalah pada Gambar 2</li><li>Percobaan 3: jika ia mengambil ramuan pada gelas C, D dan F, maka efeknya adalah pada Gambar 3</li></ul></p>"
@@ -53,6 +54,7 @@
             "content": "<p>Pada soal ini kita memiliki beberapa fakta yang dapat digunakan untuk menghasilkan informasi baru dengan cara melakukan ekstrapolasi. Hal ini dapat dilakukan dengan menggunakan penalaran logika (logical reasoning). Logika memegang peranan penting di dalam ilmu komputer. Satuan terkecil dalam komputer adalah bit yang memiliki nilai 1 (benar) atau 0 (salah). Semua informasi di dalam komputer disimpan dalam bentuk deretan kombinasi bit. Komputer menggunakan logika untuk mengambil keputusan dan keputusan tersebut didasarkan pada apakah bit bernilai benar (1) atau salah (0).</p><p>Soal ini juga menjelaskan teori dasar himpunan. Kita mencari sebuah elemen dalam himpunan yang tidak digunakan dalam percobaan 1, artinya elemen yang merupakan komplemen dari A, B, C. Setelah itu mencari elemen yang merupakan irisan (elemen yang sama) pada percobaan 2 dan 3.</p>"
         }
     },
+    "display": {"choice_layout": "grid"},
     "keywords":
     [
         {

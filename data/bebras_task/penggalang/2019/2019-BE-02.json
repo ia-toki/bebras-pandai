@@ -1,0 +1,64 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-BE-02",
+    "title": "Dalam Bahaya",
+    "country": "BE",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebras harus menaruh 13 buah bola dalam sebuah wadah berbentuk segitiga, seperti ditunjukkan pada gambar. Jika kita mengangkat ujung atas wadah seperti gambar, bola akan bergulir ke bawah karena adanya celah (rongga).</p>\n<p><img style=\"max-width: 100%\" width=\"400\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-BE-02_fig-31-1.svg\"></p>\n<p>Dikatakan bahwa bola dalam keadaan bahaya jika salah satu kondisi berikut benar:</p>\n<p>● Ada setidaknya satu celah ke kiri atau kanan tepat di bawah bola itu.</p>\n<p>● Setidaknya ada satu bola yang &#x27;dalam bahaya&#x27; ke kiri atau ke kanan tepat di bawah bola itu.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyak bola di kotak tersebut yang TIDAK dalam keadaan bahaya?</p>",
+        "options": [
+            {
+                "id": "2019-BE-02-choice-1",
+                "content": "5"
+            },
+            {
+                "id": "2019-BE-02-choice-2",
+                "content": "6"
+            },
+            {
+                "id": "2019-BE-02-choice-3",
+                "content": "7"
+            },
+            {
+                "id": "2019-BE-02-choice-4",
+                "content": "8"
+            },
+            {
+                "id": "2019-BE-02-choice-5",
+                "content": "9"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-BE-02-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah d) 8.</p>\n<p>Salah satu cara untuk menemukan jawabannya adalah sebagai berikut:</p>\n<p>1. Mulai dari baris paling bawah dan tandai semua bola pada baris tersebut.</p>\n<p>2. Lanjut ke baris di atasnya.</p>\n<p>3. Tandai semua bola pada baris tersebut yang mempunyai bola ditandai pada baris di bawahnya.</p>\n<p>4. Ulangi langkah 2 dan langkah 3 until sampai semua baris diproses.</p>\n<p>5. Pada akhir proses ini, semua bola yang ditandai adalah yang tidak dalam bahaya.</p>\n<p>Langkah tersebut diilustrasikan pada gambar di bawah. Mulai dari baris ke-4 dst, tidak ada bola yang bisa ditandai</p>\n<p><img style=\"max-width: 100%\" width=\"623\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-BE-02_fig-32-2.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Ada dua kondisi yang mengindikasikan bola &#x27;dalam bahaya&#x27;. Yang pertama bisa dicek langsung. Untuk yang kedua, kita perlu tahu apakah bola pada baris dibawahnya &#x27;dalam bahaya&#x27;. Meskipun kelihatannya seperti definisi “melingkar” (sirkular), kita bisa mulai dari baris paling bawah. Bola-bola pada baris terbawah tidak memiliki baris di bawahnya, sehingga dapat disimpulkan bahwa semuanya tidak dalam bahaya. Setelah semua bola pada baris paling bawah ditandai, kita dapat memberi label pada baris di atasnya. Dengan cara ini, secara sistematis, pada setiap baris, setiap bola diberi label mulai dari bawah ke atas. Teknik yang digunakan dalam soal ini disebut rekursi. Biasanya, rekursi menggunakan konsep yang dideskripsikan dengan menggunakan deskripsinya sendiri: untuk menjelaskan apa artinya &#x27;dalam bahaya&#x27; kita sudah menggunakan kata &#x27;dalam bahaya&#x27; dalam penjelasan - seolah-olah kita sudah tahu apa artinya. Contoh lain dari definisi rekursif: jika saya meminta Anda untuk menjelaskan siapa leluhur Anda, Anda dapat menjawab &#x27;ibu saya, ayah saya, nenek saya, nenek saya yang lain dan dua kakek saya, dan juga kakek buyut saya dan kakek buyut saya, dan seterusnya …&#x27;.  Komputer memiliki kesulitan memahami &#x27;dan seterusnya…&#x27; sebab tidak jelas.  Maka programmer akan menggunakan definisi rekursif, sebagai berikut: <strong>Nenek moyang </strong>Anda adalah: orang tua Anda dan <strong>nenek moyang mereka</strong>. Bagi Anda ini mungkin deskripsi ini aneh, tetapi bagi komputer ini menjadi sangat jelas.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-BE-02",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 31,
+        "last_page": 32,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

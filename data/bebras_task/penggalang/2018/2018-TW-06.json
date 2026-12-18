@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-TW-06",
+    "title": "Kode Bendera",
+    "country": "TW",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Berang-berang di desa Achi berkomunikasi dengan bendera. Bendera dapat mempunyai posisi horisontal (mendatar) atau vertikal (tegak lurus ke atas).</p>\n<p><img style=\"max-width: 100%\" width=\"337\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-06_fig-29-1.svg\"></p>\n<p>Mereka mengirimkan 5 huruf (P,Q,R,S,T) sesuai posisi bendera sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"687\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-06_fig-29-2.svg\"></p>\n<p>Berang-berang Ardama mengirimkan pesan sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"643\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-06_fig-29-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Apakah bunyi pesan tersebut?</p>",
+        "options": [
+            {
+                "id": "2018-TW-06-choice-1",
+                "content": "RPSP"
+            },
+            {
+                "id": "2018-TW-06-choice-2",
+                "content": "QPPTP"
+            },
+            {
+                "id": "2018-TW-06-choice-3",
+                "content": "TSQ"
+            },
+            {
+                "id": "2018-TW-06-choice-4",
+                "content": "RPQSR"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-TW-06-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah B. QPPTP</p>\n<p>Posisi horisontal dapat dikodekan sebagai 0 dan posisi vertikal sebagai 1, sehingga serangkaian posisi bendera: vertikal, horisontal, horisontal, vertikal, horisontal, horisontal, vertikal, horisontal, dapat dikodekan sebagai 10010010. Huruf P dikodekan sebagai 0, huruf Q dikodekan sebagai 1, huruf R dikodekan sebagai 10, huruf S dikodekan sebagai 001, dan huruf T dikodekan sebagai 1001. Oleh karena itu, hanya pilihan (D) yang benar. 1 (Q) 0 (P) 0 (P) 1001 (T) 0 (P).</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Mengirim pesan menggunakan bendera adalah cara yang sudah lama digunakan dalam komunikasi angkatan laut (ini disebut sistem komunikasi <i>semaphore</i>). Untuk mengirim pesan dengan cara ini, kode</p>\n<p>Pada soal ini, kode adalah sistem yang digunakan untuk menetapkan urutan posisi bendera untuk setiap huruf. Salah satu cara untuk membuat kode yang tidak ambigu adalah membuatnya tidak tergantung kepada awalan. Ini berarti tidak ada kode huruf yang merupakan awalan dari kode huruf yang lain.</p>\n<p>Dalam pertanyaan ini, kode tergantung awalan karena:</p>\n<p>• kode untuk P adalah awalan dari kode untuk S,</p>\n<p>• kode untuk Q adalah awalan kode untuk R dan kode untuk T, dan</p>\n<p>• kode untuk R adalah awalan kode untuk T.</p>\n<p>Kode pada soal ini ambigu, karena pesan yang sama jika dikirim dapat diterjemahkan dengan beberapa cara yang berbeda:</p>\n<p>QPPQPPQP, QSSP, QPPTP, TSP, RPQSP, RPTP, dll. Oleh karena itu, dapat menyebabkan pesan salah interpretasi. Perhatikan, bahwa jika kode panjangnya sama, untuk kode yang berbeda, awalan yang sama tidak akan menyebabkan interpretasi yang berbeda. Encoding dan Decoding adalah bagian dari domain informatika yang disebut teori informasi.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-TW-06",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 29,
+        "last_page": 30,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-KR-02",
+    "title": "Kemping",
+    "country": "KR",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Yudi si berang-berang gemar pergi kemping dengan keluarganya. Ia akan membawa perlengkapan sesuai tempat kemping: Taman, Gunung, Laut atau Sungai</p>\n<p><img style=\"max-width: 100%\" width=\"705\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-KR-02_fig-56-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Yudi pergi dua kali belakangan ini. Foto peralatannya ditunjukkan pada dua gambar berikut. Kemana saja Yudi pergi kemping 2 kali tersebut?</p>\n<p><strong>Sebelum Sesudah </strong></p>",
+        "options": [
+            {
+                "id": "2018-KR-02-choice-1",
+                "content": "Taman, Laut."
+            },
+            {
+                "id": "2018-KR-02-choice-2",
+                "content": "Taman, Sungai."
+            },
+            {
+                "id": "2018-KR-02-choice-3",
+                "content": "Laut, Gunung."
+            },
+            {
+                "id": "2018-KR-02-choice-4",
+                "content": "Taman, Gunung."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-KR-02-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah C. Laut, Gunung.</p>\n<p>a) Setelah berkemah di taman, raket badminton dan sarung tangan baseball ada di sebelah kiri. Berkemah di laut nanti berarti tenda dan ban berenang ada di sebelah kiri.</p>\n<p>b) Setelah berkemah di taman, raket badminton dan sarung tangan baseball harus berada di sebelah kiri. Raket bulutangkis dan ban berenang kemudian akan di sebelah kiri setelah berkemah ke sungai.</p>\n<p>c) Tenda dan ban berenang harus di sebelah kiri dari segala sesuatu yang lain setelah kembali dari perjalanan berkemah ke laut. Dua item di paling kiri akan diubah ke tenda dan topi setelah perjalanan ke gunung.</p>\n<p>d) Setelah berkemah ke taman, raket bulutangkis dan sarung tangan baseball akan ditempatkan di sebelah kiri yang lainnya. Dua item ini harus tepat di bawah tenda dan topi jika ini adalah jawaban yang tepat.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Dalam pemrograman, deretan objek biasanya disebut array. Pada tantangan ini, anda memiliki aturan (yaitu disebut fungsi) yang mengatur ulang objek array tergantung pada variabel (tempat perkemahan). Kemampuan untuk mengetahui input ke fungsi yang diberikan informasi yang cukup adalah keterampilan yang baik. Jika Anda memiliki ide input mana yang menyebabkan output mana, anda akan dapat menyelesaikan masalah secara efisien.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "I-2018-KR-02",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 56,
+        "last_page": 57,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-TR-08",
+    "title": "Membangun Bendungan",
+    "country": "TR",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Insinyur Bebras si berang-berang ingin membangun bendungan untuk menahan banjir. Ia memiliki setumpuk batang pohon seperti pada <strong>Gambar 1</strong>. Ia ingin membuat bendungan seperti pada <strong>Gambar 2</strong>. Ia membutuhkan 1 jam untuk memindahkan setumpuk batang kayu pada arah vertikal, dan 2 jam untuk arah horisontal.</p>\n<p><img style=\"max-width: 100%\" width=\"193\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TR-08_fig-25-1.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"223\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TR-08_fig-25-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Minimal, berapa jam yang dibutuhkan oleh Insinyur Bebras untuk membangun bendungan tersebut?</p>",
+        "options": [
+            {
+                "id": "2018-TR-08-choice-1",
+                "content": "11"
+            },
+            {
+                "id": "2018-TR-08-choice-2",
+                "content": "12"
+            },
+            {
+                "id": "2018-TR-08-choice-3",
+                "content": "14"
+            },
+            {
+                "id": "2018-TR-08-choice-4",
+                "content": "16"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-TR-08-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah B. 12.</p>\n<p><img style=\"max-width: 100%\" width=\"179\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TR-08_fig-25-3.svg\"></p>\n<p>Gambar di atas menunjukkan solusi yang membutuhkan 12 jam untuk membangun bendungan. Ini optimal, jika kita hanya menggunakan gerakan vertikal. Tapi bisakah gerakan horisontal memungkinkan solusi yang lebih baik? Ingatlah bahwa gerakan horisontal membutuhkan 2 jam. Untuk meningkatkan solusi kita, satu gerakan horizontal harus menghemat lebih dari 2 gerakan vertikal. Perhatikan bahwa ada satu tumpukan di setiap &quot;kolom&quot;. Jadi jika kita memindahkan tumpukan secara horisontal, kita harus memindahkan tumpukan lain secara horisontal juga, dalam arah yang berlawanan, untuk memiliki satu tumpukan di setiap kolom lagi (atau kita akan harus memindahkan tumpukan yang sama kembali ke kolom aslinya). Anda juga dapat memperhatikan bahwa dalam setiap tumpukan terletak jumlah kotak yang sama baik secara vertikal maupun horisontal dari sungai. Jadi sepertinya kita hampir tidak akan menghemat waktu dengan melakukan gerakan horisontal. Untuk menunjukkan secara meyakinkan bahwa solusi yang diusulkan adalah optimal, kita dapat menggunakan pengamatan terakhir dan memeriksa setiap tumpukan secara individual: misalnya, cara tercepat untuk memindahkan tumpukan paling kanan ke tempat mana pun di sungai adalah dengan membuat dua gerakan ke bawah. Ini berlaku untuk semua tumpukan: solusinya kita memindahkan masing-masing ke posisi target dengan cara tercepat</p>\n<p>Tidak ada cara lain yang lebih cepat untuk setiap tumpukan. Inilah mengapa kita dapat mengatakan bahwa solusi yang diusulkan adalah optimal dan tidak ada cara yang lebih cepat untuk membangun bendungan.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Tugas ini adalah tentang pengoptimalan dengan kendala. Optimasi adalah masalah yang sering harus diselesaikan di Komputer Sains (dan dalam kehidupan nyata). Untungnya, dalam kasus ini, solusinya dapat ditemukan dan diverifikasi secara mudah karena ukuran masalah, posisi tumpukan dan perbedaan waktu yang diperlukan untuk memindahkan tumpukan adalah berbeda-beda. Misalnya, jika ada dua tumpukan dalam satu kolom, salah satunya pasti akan dipindahkan secara horizontal, dan menemukan solusi optimal dengan cepat akan menjadi jauh lebih sulit. Secara umum, mencari solusi optimal dapat memakan waktu cukup lama dan memerlukan teknik canggih seperti pemrograman dinamis.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2018-TR-08",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 25,
+        "last_page": 26,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

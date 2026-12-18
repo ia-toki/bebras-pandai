@@ -1,0 +1,68 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-SI-02",
+    "title": "Alergi Kayu",
+    "country": "SI",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tahukah anda, bahwa ternyata para berang-berang gemar makan kayu. Tapi untuk beberapa berang-berang, makan beberapa tipe kayu tertentu akan menyebabkan sakit. Ana si berang-berang ingin memasak makanan untuk pesta, dan tidak ingin dirinya dan teman-teman yang diundangnya akan sakit. Setiap masakan disiapkan dari satu macam kayu, dan berang-berang dengan senang hati akan berbagi satu jenis masakan yang sama dengan berang-berang lainnya asalkan tidak menyebabkan sakit. Ana mempunyai daftar bebras dan kayu yang dapat dimakan tanpa menyebabkan sakit sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"413\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-SI-02_fig-26-1.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"218\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-SI-02_fig-26-2.svg\"></p>\n<p>Anna tak ingin menghidangkan 6 macam masakan dengan 6 macam kayu tersebut.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa jumlah minimum masakan yang dapat dihidangkan oleh Anna shingga tak ada satupun berang-berang akan sakit?</p>",
+        "options": [
+            {
+                "id": "2019-SI-02-choice-1",
+                "content": "1"
+            },
+            {
+                "id": "2019-SI-02-choice-2",
+                "content": "2"
+            },
+            {
+                "id": "2019-SI-02-choice-3",
+                "content": "3"
+            },
+            {
+                "id": "2019-SI-02-choice-4",
+                "content": "4"
+            },
+            {
+                "id": "2019-SI-02-choice-5",
+                "content": "5"
+            },
+            {
+                "id": "2019-SI-02-choice-6",
+                "content": "6"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-SI-02-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah c) 3. Ann pasti harus membuat hidangan dari oak untuk Cecil. Hal ini juga membuat Ann, Benjamin, dan Fred senang. Tidak ada hidangan yang dapat dinikmati bersama oleh tiga berang-berang yang tersisa, sehingga Ann harus menyiapkan minimal dua hidangan lagi. Ann dapat membuat ash dan maple, poplar dan birch, atau maple dan birch.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Soal ini adalah contoh klasik dari sebuah bipartite graph (https://en.wikipedia.org/wiki/Bipartite_graph)</p>\n<p>Di sini partisi pertama berisi set dari berang-berang dan partisi kedua adalah jenis kayu</p>\n<p><img style=\"max-width: 100%\" width=\"326\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-SI-02_fig-27-3.svg\"></p>\n<p>Persoalan ini juga dikenal sebagai persoalan optimasi jalur kereta, dimana masukan adalah jadwal dari kereta dan perhentiannya, dan tujuan persoalan adalah menemukan set stasiun kereta paling optimal sehingga setiap kereta paling tidak mengunjungi satu dari stasiun kereta yang dipilih.</p>\n<p>Persoalan ini juga dikenal sebagai Dominating Set Cover Problem. Bayangkan terdapat enam set objek yang merepresentasikan hidangan yang berbeda. Setiap set berisi berang-berang yang menyukai hidangan tersebut. Tugas yang dilakukan adalah memilih jumlah set hidangan terkecil dimana gabungan dari set-set tersebut (semua berang-berang yang menyukai hidangan tertentu) mengandung semua elemen (semua berang-berang). Dengan kata lain, tugas yang harus dilakukan adalah mencari kombinasi set dengan jumlah terkecil yang dapat mencakup semua elemen.</p>\n<p>Seperti halnya kita mengekspresikan tugas mengenai berang-berang dan hidangan dalam bentuk set, banyak tugas atau persoalan lain yang dapat diterjemahkan dengan cara yang sama atau menyerupai set.</p>\n<p>Persoalan Set cover dikenal menjadi salah satu dari persoalan yang paling sukar dalam ilmu komputer. Kita tidak dapat mengetahui secara pasti algoritma yang efisien untuk memecahkan persoalan tersebut. Satu-satunya solusi umum yang dapat diterapkan adalah dengan mencoba segala kemungkinan--bahkan dengan jumlah set yang kecil dapat memiliki jumlah yang sangat besar untuk semua kombinasi set yang memungkinkan, dimana dengan 240 hidangan dapat memberikan jumlah kombinasi set yang sekiranya sama dengan jumlah atom di seluruh jagat raya.</p>\n<p>Lalu mengapa kita dapat memecahkan persoalan ini? Pertama, jumlah set relatif kecil. Kedua, hal ini dipermudah karena Cecil memiliki opsi yang terbatas. Akhirnya kita menggunakan logika sederhana yang dapat bekerja pada data ini secara spesifik, namun tidak selalu dapat membantu kita pada persoalan yang lainnya.</p>\n<p>https://en.wikipedia.org/wiki/Set_cover_problem</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-SI-02",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 26,
+        "last_page": 28,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

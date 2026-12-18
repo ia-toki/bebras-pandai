@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-SK-02",
+    "title": "Barisan Bunga",
+    "country": "SK",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Berang-berang menanam bunga dalam 3 barisan, di setiap barisan ada 4 bunga.</p>\n<p><img style=\"max-width: 100%\" width=\"442\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-SK-02_fig-25-1.svg\"></p>\n<p>Bunda berang-berang ingin agar bunga putih ( <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-SK-02_fig-25-2.svg\" height=\"26\" style=\"vertical-align: middle\">) lebih dekat ke pagar daripada bunga biru (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-SK-02_fig-25-3.svg\" height=\"25\" style=\"vertical-align: middle\">).</p>"
+    },
+    "question": {
+        "content": "<p>Baris mana yang memenuhi keinginan bunda berang-berang?</p>",
+        "options": [
+            {
+                "id": "2018-SK-02-choice-1",
+                "content": "Barisan 1 saja"
+            },
+            {
+                "id": "2018-SK-02-choice-2",
+                "content": "Barisan 1 dan 2"
+            },
+            {
+                "id": "2018-SK-02-choice-3",
+                "content": "Barisan 1 dan 3"
+            },
+            {
+                "id": "2018-SK-02-choice-4",
+                "content": "Semua barisan"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-SK-02-choice-2"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban: b </strong> Jika kita perhatikan barisan bunga satu per satu, kita dapat melihat bahwa pada baris 1 dan 3 bunga putih terletak lebih dekat ke pagar daripada bunga biru. Pada baris ke-2, bunga biru lebih dekat ke pagar daripada putih.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Tugas pada tantangan ini berfokus pada memahami aturan dan penalaran logis. Bagian penting dari proses pengembangan perangkat lunak adalah mengumpulkan <i>requirement</i> (kebutuhan) perangkat lunak. Misalnya, klien dapat meminta agar output program ditulis dalam urutan tertentu, atau hanya potongan data tertentu yang harus dianalisis. <i>Requirement</i> adalah bagian dari spesifikasi masalah, dan ilmuwan komputer dan pengembang perangkat lunak perlu mengumpulkan <i>requirement</i> untuk memastikan agar dapat menulis perangkat lunak yang benar. <i>Requirement</i> yang dipenuhi dapat dianggap sebagai &quot;aturan&quot; untuk diikuti, dan penalaran logis tentang &quot;input&quot; (baris) untuk menentukan baris mana yang memenuhi aturan.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-SK-02",
+        "pdf": "app/assets/pdfs/siaga/2018/BukuBebras2018 SD v.5 rev-1.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SD%20v.5%20rev-1.pdf",
+        "first_page": 25,
+        "last_page": 26,
+        "sha256": "d3baa85b98cb1e11112fd76f0e478fe19486b9ff5f94ccafb5adf70eb0357b53",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

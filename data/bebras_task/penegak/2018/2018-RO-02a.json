@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-RO-02a",
+    "title": "Twist and Turn",
+    "country": "RO",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tom adalah berang-berang berusia 10 tahun yang tinggal di sebuah kota penuh belokan dan putaran. Hari itu, telpon ibunya ketinggalan di rumah, dan ia meminta Tom untuk mengantarkan ke kantornya. Ibu memberikan sebuah peta agar Tom tidak tersesat. Peta tersebut digambarkan sebagai sebuah persegi dengan petak-petak yang dinomori 1 s.d. 6. Dan panah dari A ke F. Peta tersebut juga mengandung tanda arah yang dapat ditempuh Tom.</p>\n<p><img style=\"max-width: 100%\" width=\"454\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2018/2018-RO-02a_fig-45-1.svg\"></p>\n<p>Tom mulai dari pojok kiri atas (A1).</p>\n<p><img style=\"max-width: 100%\" width=\"275\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2018/2018-RO-02a_fig-45-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Rute mana yang dapat ditempuh oleh Tom untuk sampai ke kantor ibunya (F6)?</p>",
+        "options": [
+            {
+                "id": "2018-RO-02a-choice-1",
+                "content": "A1 B1 B2 B3 C3 D3 D4 D5 D6 E6 F6"
+            },
+            {
+                "id": "2018-RO-02a-choice-2",
+                "content": "A1 B1 B2 B3 C3 D3 E3 E4 F4 F5 F6"
+            },
+            {
+                "id": "2018-RO-02a-choice-3",
+                "content": "A1 B1 B2 B3 C3 D3 E3 F3 F4 F5 F6"
+            },
+            {
+                "id": "2018-RO-02a-choice-4",
+                "content": "A1 B1 B2 B3 B4 C4 D4 D5 D6 E6 F6"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-RO-02a-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah c) A1 B1 B2 B3 C3 D3 E3 F3 F4 F5 F6</p>\n<p>Jawaban A tidak benar karena di E5 Tom akan menemukan halangan. Jawaban B tidak benar karena Tom tidak dapat berpindah dari B4 ke C4. Dari B4 ia hanya bisa pindah ke</p>\n<p>B3 atau ke A4. Jawaban D tidak benar karena Tom tidak dapat beralih dari D3 ke D4. Dari D4 ia hanya bisa pindah ke D2</p>\n<p>atau E3. Jadi jawaban yang benar adalah C.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Struktur yang digunakan dalam tugas ini adalah array dua dimensi yang digunakan untuk menggambarkan peta dan array satu dimensi yang digunakan untuk menggambarkan arah bergerak. Array berisi data yang tidak sama, masing-masing elemen adalah struktur data yang terdiri dari dua komponen: karakter dan angka. Untuk menyelesaikan tugas ini, anda harus membaca array dan melacak elemen matriks yang indeksnya ditemukan sebagai nilai dalam array. Meskipun masalahnya nampak sederhana, pembacaan elemen array dan elemen matriks secara simultan adalah sulit karena kondisi yang diberlakukan oleh nilai elemen matriks. Anda dapat menemukan solusi dengan menerapkan pencarian pertama yang mendalam (dfs) yang juga disebut <i>backtracking</i>. Cara lain adalah mulai dari ujung jalan dan mencoba mencapai titik awal. Kedua metode ini dapat digabungkan untuk menghasilkan sebuah metode yang efisien jika hanya ada beberapa solusi (jalur).</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-RO-02a",
+        "pdf": "app/assets/pdfs/penegak/2018/BukuBebras2018 SMA v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+        "first_page": 45,
+        "last_page": 46,
+        "sha256": "a458acb21ac5f65dfa25a17701bd25bf3a47903615f730e709055332391d4ea2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

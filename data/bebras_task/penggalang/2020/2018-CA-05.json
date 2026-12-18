@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-CA-05",
+    "title": "Menghubungkan Lingkaran",
+    "country": "CA",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tugas anda adalah mewarnai lingkaran-lingkaran pada gambar berikut.</p>\n<p><img style=\"max-width: 100%\" width=\"238\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2018-CA-05_fig-44-1.svg\"></p>\n<p>Lingkaran-lingkaran tersebut dihubungkan dengan lingkaran tetangganya (yang terhubung langsung dengan garis). Terdapat 9 lingkaran dan 16 hubungan antara dua buah lingkaran. Angka yang dituliskan dalam lingkaran menunjukkan jumlah tetangga yang harus diwarnai. Misalnya sebuah lingkaran dengan tulisan “=3”, maka 3 dari 4 tetangganya harus diwarnai. Sebuah lingkaran dengan tulisan “&lt;4” artinya banyaknya lingkaran-lingkaran tetangganya yang harus diwarnai harus kurang dari</p>\n<p>4.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyak lingkaran yang harus Anda warnai?</p>",
+        "options": [
+            {
+                "id": "2018-CA-05-choice-1",
+                "content": "4"
+            },
+            {
+                "id": "2018-CA-05-choice-2",
+                "content": "5"
+            },
+            {
+                "id": "2018-CA-05-choice-3",
+                "content": "6"
+            },
+            {
+                "id": "2018-CA-05-choice-4",
+                "content": "7"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-CA-05-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B</p>\n<p>Perhatikan lingkaran di paling kanan bawah pada gambar. Karena isinya adalah “=2”, kita tahu bahwa kedua tetangganya harus diwarnai sehingga kita mendapatkan keadaan seperti di bawah ini.</p>\n<p><img style=\"max-width: 100%\" width=\"238\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2018-CA-05_fig-44-2.svg\"></p>\n<p>Perhatikan pula lingkaran di tengah atas dengan label “=4”. Berarti keempat tetangganya harus diwarnai dan menghasilkan:</p>\n<p><img style=\"max-width: 100%\" width=\"238\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2018-CA-05_fig-45-3.svg\"></p>\n<p>Sampai saat ini, semua lingkaran sudah memenuhi syarat yang ada di labelnya. Jika kita perhatikan lingkaran tersisa, kita tahu bahwa lingkaran-lingkaran tersebut tidak dapat diwarnai, karena:</p>\n<p>• jika lingkaran dengan label &quot;=1&quot; diwarnai, maka lingkaran &quot;=3&quot; akan salah</p>\n<p>• jika lingkaran dengan label &quot;=2&quot; diwarnai, maka lingkaran &quot;&lt;4&quot; akan salah</p>\n<p>• jika lingkaran dengan label &quot;=3&quot; diwarnai, maka lingkaran &quot;&lt;2&quot; di atasnya akan salah</p>\n<p>• jika lingkaran dengan label &quot;=4&quot; diwarnai, maka lingkaran &quot;=1&quot; di sebelah kanannya akan salah</p>\n<p>Perhatikan bahwa kita bisa juga memulai dari lingkaran “=4” dan akan menemukan solusi yang sama menggunakan pemikiran yang sama.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2018-CA-05",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 44,
+        "last_page": 45,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

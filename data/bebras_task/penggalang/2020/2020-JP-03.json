@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-JP-03",
+    "title": "Panel Berkilau",
+    "country": "JP",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Raja Kerajaan Bebras memutuskan untuk membuat karya seni berupa panel lantai bercahaya dan memajangnya di alun-alun untuk merayakan Hari Kemerdekaan. Karya seni dibuat dengan menggunakan panel dengan 36 sel, yang masing-masing seukuran ubin, seperti yang ditunjukkan di bawah ini pada Gambar 1. Setiap sel beralih antara hidup (nyala) dan mati saat diinjak. Raja mulai menginjak sel &quot;Masuk&quot; pada gambar, kemudian menginjak sel berikutnya yang berdekatan ke atas, bawah, kiri atau kanan (tidak secara diagonal), dan melanjutkan ke panel &quot;Keluar&quot; untuk membuat berbagai pola bercahaya. Dia bisa menginjak sel yang sama lebih dari satu kali.</p>\n<p><img style=\"max-width: 100%\" width=\"447\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-JP-03_fig-25-1.svg\"></p>\n<p>Mula-mula Raja membuat pola seperti di atas, namun ia tidak menyukai pola itu dan ia ingin membuat pola lain. Untuk itu Raja akan mengembalikan panel terlebih dahulu agar semua sel dalam keadaan hidup/nyala.</p>"
+    },
+    "question": {
+        "content": "<p>Pilih mana dari rute-rute berikut untuk menyalakan semua panel (dari pola panel di atas):</p>\n<p><img style=\"max-width: 100%\" width=\"427\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-JP-03_fig-25-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2020-JP-03-choice-1",
+                "content": "A"
+            },
+            {
+                "id": "2020-JP-03-choice-2",
+                "content": "B"
+            },
+            {
+                "id": "2020-JP-03-choice-3",
+                "content": "C"
+            },
+            {
+                "id": "2020-JP-03-choice-4",
+                "content": "D"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-JP-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p><img style=\"max-width: 100%\" width=\"708\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-JP-03_fig-26-3.svg\"></p>\n<p>Jika kamu memilih sebuah rute yang melalui panel berkilau dua kali dan yang lain sekali, semua panel dapat berkilau. Periksa semua panel dan arsir panel yang dilalui dua kali.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-JP-03",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 25,
+        "last_page": 26,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

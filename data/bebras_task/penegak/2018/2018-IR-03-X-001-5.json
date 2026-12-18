@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-IR-03-X-001-5",
+    "title": "Harga Terlambat Bangun",
+    "country": "IR",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bob Bekerja di stasiun Pusat Kota, dan jam kerja dimulai pukul 8:00. Bob akan didenda jika datang terlambat. Untuk setiap 15 menit terlambat, ia harus membayar denda sebesar Rp. 10.000,-. Misalnya jika ia tiba sebelum pukul 8:15 maka ia tidak didenda. Jika ia datang pukul 8:20 maka ia akan didenda Rp.</p>\n<p>10.000,-. Pagi ini, Bob ketiduran dan tiba di stasiun keberangkatan pukul 8:08.</p>\n<p><img style=\"max-width: 100%\" width=\"154\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2018/2018-IR-03-X-001-5_fig-23-1.svg\"></p>\n<p>Tabel berikut menunjukkan tabel keberangkatan berbagai kereta menuju Stasiun Pusat Kota dan harga tiketnya:</p>\n<p><img style=\"max-width: 100%\" width=\"655\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2018/2018-IR-03-X-001-5_fig-23-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>kereta mana yang harus diambil Bob agar walaupun terlambat, tetap paling “murah” dendanya?</p>",
+        "options": [
+            {
+                "id": "2018-IR-03-X-001-5-choice-1",
+                "content": "Wira-Wiri"
+            },
+            {
+                "id": "2018-IR-03-X-001-5-choice-2",
+                "content": "Biasa"
+            },
+            {
+                "id": "2018-IR-03-X-001-5-choice-3",
+                "content": "Cepat"
+            },
+            {
+                "id": "2018-IR-03-X-001-5-choice-4",
+                "content": "Ekspres"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-IR-03-X-001-5-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah A. Wira-Wiri.</p>\n<p>Wira-Wiri adalah jalur yang paling hemat biaya untuk Bob karena:</p>\n<p>• Jika dia mengambil jalur Biasa, dia akan tiba di tempat kerja pada pukul 08:50, sehingga akan dikenakan total denda Rp. 35.000,- yaitu Rp. 5000,- untuk tiket ditambah Rp. 30.000,- (3 * Rp.</p>\n<p>10.000,-) denda untuk keterlambatan.</p>\n<p>• Jika dia mengambil jalur Wira-Wiri, dia akan tiba di tempat kerja pada pukul 08:40, sehingga akan dikenakan denda Rp. 30.000,-  yaitu Rp 10.000,- untuk tiket ditambah denda keterlambatan Rp</p>\n<p>20.000,- (2 * Rp 10.000,-).</p>\n<p>• Jika dia mengambil jalur Cepat, dia akan tiba di tempat kerja pada pukul 08:35, jadi akan dikenakan denda Rp. 35.000,-  yaitu Rp 15.000,- untuk tiket ditambah Rp 20.000,- (2 * Rp 10.000,- ) denda keterlambatan.</p>\n<p>• Jika dia menggunakan jalur Ekspres, dia akan tiba di tempat kerja pada pukul 08:32, jadi biayanya Rp 40.000,- yaitu Rp 20.000,- untuk tiket ditambah Rp 20.000,- (2 * Rp 10.000,-) denda keterlambatan</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Soal ini memperkenalkan konsep Optimasi. Optimasi dengan cara yang paling sederhana berarti memilih elemen terbaik (di sini pilihan yang paling hemat dendanya) dari beberapa alternatif yang tersedia (di sini berbagai jalur kereta) berdasarkan beberapa kriteria (di sini waktu dan biaya). Masalah optimisasi umumnya terdiri dari memaksimalkan atau meminimalkan nilai suatu fungsi dengan secara sistematis memilih nilai input dan menghitung nilai fungsi tersebut.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "I-2018-IR-03-X-001-5",
+        "pdf": "app/assets/pdfs/penegak/2018/BukuBebras2018 SMA v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+        "first_page": 23,
+        "last_page": 24,
+        "sha256": "a458acb21ac5f65dfa25a17701bd25bf3a47903615f730e709055332391d4ea2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

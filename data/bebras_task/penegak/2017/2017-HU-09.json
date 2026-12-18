@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-HU-09",
+    "title": "Lampu Kantor",
+    "country": "HU",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"214\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2017/2017-HU-09_fig-23-1.svg\"></p>\n<p>Delapan bebras menempati ruang masing-masing di kantor. Saat di kantor, para bebras menyalakan lampu, dan mematikannya saat pergi. Atasan mereka memeriksa bebras yang hadir dengan melihat lampu. Gambar di bawah menunjukkan bahwa tidak semua bebras bekerja hari ini.</p>\n<p>Sang atasan membuat catatan bebras yang bekerja dan yang tidak bekerja, dengan menggunakan simbol-simbol untuk lampu menyala dan lampu mati yang berbeda, tanpa perlu tahu mana awal dan mana yang terakhir.</p>"
+    },
+    "question": {
+        "content": "<p>Catatan mana yang sesuai dengan gambar di atas?</p>",
+        "options": [
+            {
+                "id": "2017-HU-09-choice-1",
+                "content": "# &amp; &amp; &amp; # # &amp; #"
+            },
+            {
+                "id": "2017-HU-09-choice-2",
+                "content": "&amp; # &amp; &amp; &amp; # &amp; #"
+            },
+            {
+                "id": "2017-HU-09-choice-3",
+                "content": "# &amp; # # &amp; &amp; &amp; &amp;"
+            },
+            {
+                "id": "2017-HU-09-choice-4",
+                "content": "&amp; &amp; # &amp; &amp; # # &amp;"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-HU-09-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah d) &amp; &amp; # &amp; &amp; # # &amp;</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Ilmuwan/Ahli informatika menyenangi bilangan biner {0, 1}, atau {off, on}. Satu digit biner merepresentasi dua keadaan. Untuk kasus ini, lampu “menyala” atau “mati”. Ahli informatika seringkali merepresentasi menjadi 1 dan 0, tetapi simbol lainnya juga dapat dipakai. Tergantung kepada orang yang menentukannya.</p>\n<p>https://en.wikipedia.org/wiki/Binary_number https://en.wikipedia.org/wiki/Data https://en.wikipedia.org/wiki/Data_(computing)</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2017-HU-09",
+        "pdf": "app/assets/pdfs/penegak/2017/BukuBebras2017_SMA.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMA.pdf",
+        "first_page": 23,
+        "last_page": 23,
+        "sha256": "da8321196eafb9bd10cf56438c574d7ee431baca7c81da86192d54dd5229f59e",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

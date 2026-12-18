@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-BY-02",
+    "title": "Tandems",
+    "country": "BY",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Suatu sub-string disebut “<strong>tandem</strong>” jika dinyatakan sebagai dua rangkaian karakter berturutan yang identik. Banyaknya karakter dalam suatu tandem disebut dengan <strong>panjang tandem</strong>. Misalnya string AABABA mempunyai 3 tandem: AA (panjang 2), ABAB dan BABA (panjang 4).</p>"
+    },
+    "question": {
+        "content": "<p>Tentukan panjang dari tandem terpanjang string <strong>TCTACTAACCTACTAACAC</strong></p>",
+        "options": [
+            {
+                "id": "2017-BY-02-choice-1",
+                "content": "10 atau lebih"
+            },
+            {
+                "id": "2017-BY-02-choice-2",
+                "content": "8"
+            },
+            {
+                "id": "2017-BY-02-choice-3",
+                "content": "6"
+            },
+            {
+                "id": "2017-BY-02-choice-4",
+                "content": "4"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-BY-02-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah a) 10 atau lebih karena terdapat tandem dengan panjang 16.</p>\n<p>Untuk memecahkan soal ini, kita perlu membandingkan beberapa pasang sub string:</p>\n<p>Satu sub-string dimulai dengan karakter pertama T dan berakhir dengan huruf sebelum T berikutnya. Kemungkinan lain sub-string yang dimulai dengan T harus juga dibandingkan:</p>\n<p><strong>T</strong>C<strong>T</strong>ACTAACCTACTAACAC</p>\n<p><strong>T</strong>CTAC<strong>T</strong>AACCTACTAACAC</p>\n<p><strong>T</strong>CTACTAACC<strong>T</strong>ACTAACAC</p>\n<p><strong>T</strong>CTACTAACCTAC<strong>T</strong>AACAC</p>\n<p>Dapat dilihat bahwa untuk T hanya terdapat tandem dengan satu huruf.</p>\n<p>Kemudian bandingkan sub string yang mungkin yang mulai dengan karakter kedua C dengan cara yang sama:</p>\n<p>T<strong>CTACTA</strong>ACCTACTAACAC tandem dengan panjang=6</p>\n<p>T<strong>C</strong>TACTAA<strong>C</strong>CTACTAACAC</p>\n<p>T<strong>CTACTAACCTACTAAC</strong>AC tandem dengan panjang =16</p>\n<p>Terlihat dengan jelas bahwa tandem terakhir adalah yang terpanjang. Untuk menemukan semua tandem, kita dapat memakai algoritma berikut, dimana beg_1 adalah posisi pertama dari sub-string pertama dan beg_2 adalah posisi pertama dari sub-string kedua.</p>\n<p>poz_1 dan poz_2 adalah posisi saat ini dari setiap sub-string. A(pos_1) dan A(poz_2) adalah karakter yang ada pada posisi yang sama pada setiap sub-string.</p>\n<pre>beg_1  ←  1\nbeg_2  ←  beg_1  +1\nmax_Length  ←  0\nWHILE  beg_1  &lt;  N\n       poz_1  ←  beg_1\n       poz_2  ←  beg_2\n       Length  ←  0\n       WHILE  A(poz_1)  =  A(poz_2)  AND  poz_1  &lt;  beg_2\n              Length ← Length+1\n              poz_1 ← poz_1+1\n              poz_2 ← poz_2+1\n       END-WHILE\n       IF poz_1 = beg_2-1 AND Length &gt; max_Length THEN max_Length ← Length\n       IF beg_2&lt;N THEN beg_2 ← beg_2+1\n       ELSE  beg_1  ← beg_1+1; beg_2 ← beg_1+1\nEND-WHILE\nOUTPUT(max_Length)</pre>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Pencarian tandem adalah soal yang kadang-kadang dilakukan pada sebuah teks dalam bentuk string, dalam bio informatika dan analisis status dari berbagai sistem otomatis.</p>\n<p>Jika ukuran string makin panjang, seperti dalam kasus rangkaian kode genetik, maka masalah menjadi sangat sulit dan membosankan untuk dilakukan oleh manusia, tetapi dengan proses iterasi (<i>looping</i>) sederhana, komputer dengan cepat dan efisien menyelesaikan algoritma ini.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2017-BY-02",
+        "pdf": "app/assets/pdfs/penegak/2017/BukuBebras2017_SMA.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMA.pdf",
+        "first_page": 39,
+        "last_page": 40,
+        "sha256": "da8321196eafb9bd10cf56438c574d7ee431baca7c81da86192d54dd5229f59e",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

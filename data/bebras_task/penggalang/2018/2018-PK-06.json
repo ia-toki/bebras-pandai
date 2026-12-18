@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-PK-06",
+    "title": "Soundex",
+    "country": "PK",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bob si berang-berang mengembangkan sebuah sistem pengkodean yang terdiri dari 4 digit, untuk mengkode sebuah kata menjadi kata rahasia:</p>\n<p>1. Huruf pertama selalu diambil.</p>\n<p>2. Hapus semua huruf &#x27;A&#x27;, E&#x27;, &#x27;I&#x27;, &#x27;O&#x27;, &#x27;U&#x27;, &#x27;H&#x27;, &#x27;W&#x27;, &#x27;Y&#x27;.</p>\n<p>3. Ganti huruf menjadi sebuah angka dengan aturan:</p>\n<p><img style=\"max-width: 100%\" width=\"372\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-PK-06_fig-16-1.svg\"></p>\n<p>4. Ganti dua atau lebih huruf yang muncul berturutan dengan huruf tersebut diikuti jumlah kemunculannya.</p>\n<p>5. Ambil 4 digit pertama saja, tambahkan 0 jika kurang dari 4 untuk menjadi 4 digit.</p>"
+    },
+    "question": {
+        "content": "<p>Kode apa yang diperoleh untuk kata <strong>HILBERT</strong>?</p>",
+        "options": [
+            {
+                "id": "2018-PK-06-choice-1",
+                "content": "H041"
+            },
+            {
+                "id": "2018-PK-06-choice-2",
+                "content": "B540"
+            },
+            {
+                "id": "2018-PK-06-choice-3",
+                "content": "H410"
+            },
+            {
+                "id": "2018-PK-06-choice-4",
+                "content": "H416"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-PK-06-choice-4"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang benar: </strong>D. H416</p>\n<p>1) Simpan huruf pertama dari kata (H).</p>\n<p>2) Hilbert → H4163 (setelah menerapkan tiga aturan pertama).</p>\n<p>3) H416 (hanya mengambil empat posisi pertama).</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Algoritma ini dikenal sebagai Soundex. Soundex adalah algoritma fonetik untuk mengindeks nama dengan suara, sebagaimana diucapkan dalam bahasa Inggris. Algoritma semacam ini digunakan dalam pencarian. Teknik ini berkaitan dengan koreksi fonetik: kesalahan ejaan yang muncul karena pengguna mengetik kueri (serangkaian kata) yang terdengar seperti kata target. Algoritma ini bisa digunakan untuk tugas &quot;penarikan tinggi&quot; (misalnya Interpol), tapi biasanya tidak bisa tepat untuk nama-nama negara tertentu. https://en.wikipedia.org/wiki/Soundex</p>\n<p>Algoritma ini dijelaskan oleh Donald Knuth dalam &quot;The Art Of Computer Programming, vol. 3: Sorting And Searching &quot;.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2018-PK-06",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 16,
+        "last_page": 17,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

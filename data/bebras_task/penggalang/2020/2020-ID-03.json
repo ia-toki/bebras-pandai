@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-ID-03",
+    "title": "Virus Berbahaya",
+    "country": "ID",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Pulau Alpha adalah pulau utama negara yang terdiri dari enam pulau. Nama pulau lainnya adalah Gamma, Beta, Delta, Eta, dan Kappa. Virus berbahaya sedang menyebar di pulau Kappa sehingga dibutuhkan obat dan perlengkapan, yang hanya diproduksi di pulau Alpha. Untuk mencegah penyebaran virus, pemerintah membatasi semua jalur transportasi seperti ditunjukkan pada gambar. Jumlah pada setiap trayek merupakan bobot maksimal obat dan perlengkapan yang dibawa (dalam kg) yang dapat dikirim melalui trayek tersebut dalam satu hari. Setiap rute hanya dapat dilewati satu kali per hari.</p>\n<p><img style=\"max-width: 100%\" width=\"362\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-ID-03_fig-21-1.svg\"></p>\n<p>Misalnya dari Pulau Beta, obat dan perlengkapan yang dapat dikirim adalah 2 kg ke Pulau Gamma, 3 kg ke Pulau Delta, dan 5 kg ke Pulau Eta.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa kilogram (kg) maksimum yang dapat diperoleh pulau Kappa per hari?</p>",
+        "options": [
+            {
+                "id": "2020-ID-03-choice-1",
+                "content": "12"
+            },
+            {
+                "id": "2020-ID-03-choice-2",
+                "content": "15"
+            },
+            {
+                "id": "2020-ID-03-choice-3",
+                "content": "18"
+            },
+            {
+                "id": "2020-ID-03-choice-4",
+                "content": "20"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-ID-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Dari Alpha, 10 kg obat dan perlengkapan dikirim ke Pulau Gamma dan 10 kg ke pulau Beta. Dari Gamma, 10 kg obat dan perlengkapan dikirim ke pulau Delta. Dari Beta, 3 kg obat dan perlengkapan dikirim ke pulau Delta dan 5 kg ke pulau Eta. Berat obat dan perlengkapan saat ini di pulau Delta adalah 13 kg. Dari Delta, hanya 10 kg yang bisa dikirim ke pulau Kappa. Sisa obat dan perlengkapan 3 kg di Pulau Delta dikirim ke Pulau Eta. Ada 8 kg di Pulau Eta sekarang. Dari Pulau Eta, 8 kg dikirim ke Pulau Kappa. Total obat dan perlengkapan yang didapat Pulau Kappa adalah 18 kg.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-ID-03",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 21,
+        "last_page": 22,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

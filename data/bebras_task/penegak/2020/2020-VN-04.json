@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-VN-04",
+    "title": "Kelereng dan Kotak-kotak",
+    "country": "VN",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Hira mempunyai sebuah nampan dengan 9 kotak dan 9 kelereng:</p>\n<p><img style=\"max-width: 100%\" width=\"472\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-VN-04_fig-27-1.svg\"></p>\n<p>Hira memilih antara 0 dan 9 kelereng, menaruhnya ke dalam kotak-kotak dengan aturan sebagai berikut:</p>\n<p>● Setiap kelereng ditaruh pada kotak yang berbeda (satu kotak maksimum 1 kelereng).</p>\n<p>● Banyaknya kelereng di setiap baris adalah <strong>genap</strong>.</p>\n<p>● Banyaknya kelereng pada setiap kolom adalah <strong>genap</strong>.</p>"
+    },
+    "question": {
+        "content": "<p>Ada berapa banyak cara untuk menaruh kelereng dalam nampan (kotak-kotak)? Catatan, menaruh kelereng dengan susunan</p>\n<p><img style=\"max-width: 100%\" width=\"82\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-VN-04_fig-27-2.svg\"></p>\n<p>dihitung berbeda dari susunan</p>\n<p><img style=\"max-width: 100%\" width=\"82\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-VN-04_fig-27-3.svg\"></p>",
+        "options": [
+            {
+                "id": "2020-VN-04-choice-1",
+                "content": "12"
+            },
+            {
+                "id": "2020-VN-04-choice-2",
+                "content": "16"
+            },
+            {
+                "id": "2020-VN-04-choice-3",
+                "content": "64"
+            },
+            {
+                "id": "2020-VN-04-choice-4",
+                "content": "512"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-VN-04-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B</p>\n<p>Pertama, perhatikan bagian dari nampan yang ada dalam lingkaran (memuat 2x2 kotak).</p>\n<p><img style=\"max-width: 100%\" width=\"236\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-VN-04_fig-27-4.svg\"></p>\n<p>Ada 4 kotak di bagian ini dan setiap kotak dapat memuat kelereng di dalamnya, dapat pula tidak memuat kelereng. Oleh karena itu, ada 24 = 16 cara untuk Hira menempatkan kelereng di bagian ini. Pengamatan penting untuk dilakukan adalah bahwa setelah Hira memutuskan bagaimana mengisi bagian ini, Hira tidak lagi memiliki pilihan tentang bagaimana mengisi baris dan kolom yang tersisa. Untuk setiap kotak yang tersisa, persyaratan bahwa jumlah baris</p>\n<p>dan jumlah kolom harus genap membuat Hira harus memilih apakah ia akan memasukkan kelereng atau tidak.</p>\n<p>Misalnya, Hira mengisi bagian seperti yang ditunjukkan pada gambar berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"703\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-VN-04_fig-28-5.svg\"></p>\n<p>Karena kolom pertama hanya memiliki 1 kelereng, Hira harus meletakkan kelereng di kotak A agar jumlah kolom menjadi genap. Kolom 2 sudah memiliki jumlah kelereng genap sehingga Hira harus mengosongkan kotak B. Menggunakan alasan yang sama, Hira harus membiarkan C kosong dan menempatkan kelereng di D dan E. Oleh karena itu, Hira dapat menempatkan kelereng di dalam nampan dengan 16 cara berbeda.</p>\n<p><strong>Kata Penting dan Istilah </strong> Nampan dan kotak – hanya ada satu nampan yang memuat sejumlah kotak.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-VN-04",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 27,
+        "last_page": 28,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

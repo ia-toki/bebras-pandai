@@ -2,9 +2,11 @@
     "title": "Buku Bebras 2018 - Penegak",
     "description": "Buku Bebras 2018 untuk kategori Penegak",
     "challenge_group": "penegak",
-    "url": "https://firebasestorage.googleapis.com/v0/b/toki-bebras-proto.appspot.com/o/buku_bebras%2FBukuBebras2018%20SMA%20v.5.pdf",
-    "staging_url": "https://firebasestorage.googleapis.com/v0/b/toki-bebras-proto.appspot.com/o/buku_bebras%2FBukuBebras2018%20SMA%20v.5.pdf",
-    "source_urls": [],
+    "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+    "staging_url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+    "source_urls": [
+        "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf"
+    ],
     "file_format": "pdf",
     "is_printable": true
 }

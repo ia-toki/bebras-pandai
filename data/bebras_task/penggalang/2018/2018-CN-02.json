@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-CN-02",
+    "title": "Kotak Tiga Berang-berang",
+    "country": "CN",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tiga berang-berang, masing-masing mempunyai satu meja belajar sendiri. Pada setiap meja ada 2 buku, yang anda lihat berantakan urutannya. Mereka ingin merapikannya pada beberapa kali (putaran) dan menukar buku. Pada setiap putaran, setiap berang-berang menukar dengan salah satu cara:</p>\n<p>● Pada cara pertama, satu berang-berang menukar dua buku yang berada pada sebuah meja (Contoh A).</p>\n<p>● Pada cara kedua, berang-berang bersebelahan menukar dua buku yang ada pada kiri-kanannya (Contoh B).</p>\n<p><img style=\"max-width: 100%\" width=\"256\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-CN-02_fig-46-1.svg\"></p>\n<p>● Pada putaran pertama (dan pada setiap putaran bernomor <strong>ganjil </strong>berikutnya), setiap berang-berang menukar buku yang ada di mejanya (contoh A) jika keduanya tidak terurut.</p>\n<p>● Pada putaran kedua (dan pada setiap putaran bernomor g<strong>enap </strong>berikutnya), setiap berang-berang, kecuali di meja terkanan, menukar buku terkanannya dengan buku terkiri meja disebelah kanannya (contoh B) jika keduanya tidak terurut.</p>\n<p>● Putaran-putaran dilakukan sampai <strong>semua terurut</strong>.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyaknya putaran minimal yang dibutuhkan untuk mendapatkan urutan 1, 2, 3, 4, 5, 6?</p>",
+        "options": [
+            {
+                "id": "2018-CN-02-choice-1",
+                "content": "3 putaran"
+            },
+            {
+                "id": "2018-CN-02-choice-2",
+                "content": "4 putaran"
+            },
+            {
+                "id": "2018-CN-02-choice-3",
+                "content": "5 putaran"
+            },
+            {
+                "id": "2018-CN-02-choice-4",
+                "content": "6 putaran"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-CN-02-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah B. 4 putaran.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Pertanyaan ini adalah versi dari jaringan sortir paralel. Pertama-tama mereka memulai dengan menukar buku di masing – masing meja sebagaimana ditentukan dalam pernyataan soal ini. Strategi serakah berfungsi untuk memutuskan apakah akan melakukan pertukaran atau tidak. Di babak kedua, satu-satunya hal yang mungkin adalah semua berang-berang mencoba bertukar buku antara meja. Dan kemudian di babak selanjutnya, satu-satunya hal yang mungkin adalah menukar buku di masing-masing meja, dan seterusnya.</p>\n<p>Strategi serakah itu intuitif dan sebenarnya optimal. Dengan menjalankan strategi ini, seseorang dapat dengan mudah mencapai jawabannya. Gambar berikut menunjukkan cara kerja strategi yang disebutkan di atas dari tampilan jaringan penyortiran.</p>\n<p><img style=\"max-width: 100%\" width=\"396\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-CN-02_fig-47-2.svg\"></p>\n<p>Jaringan penyortiran terdiri dari dua jenis item: pembanding dan kabel. Kabel adalah alat perantara yang lari dari kiri ke kanan, membawa nilai (satu per kawat) yang melintasi jaringan dengan kecepatan yang sama. Setiap pembanding menghubungkan dua kabel. Ketika sepasang nilai, bepergian melalui sepasang kabel, menemui pembanding, pembanding ini akan menukar nilai jika dan hanya jika nilai kawat atas lebih besar dari nilai kawat bawah. Dalam sebuah rumus, jika kawat atas membawa x dan kawat bawah membawa y, maka setelah nilai mencapai sebuah pembanding, masing-masing kabel membawa x &#x27;= min (x, y) dan y&#x27; = max (x, y), dan nilai mereka diurutkan. Jaringan dari kabel dan pembanding akan menyortir dengan benar semua input ke dalam urutan naik disebut jaringan penyortiran. Operasi penuh jaringan penyortiran sederhana ditunjukkan di bawah ini. Sangat mudah untuk melihat mengapa jaringan penyortiran ini akan mengurutkan input dengan benar; perhatikan bahwa empat pembanding pertama akan &quot;menenggelamkan&quot; nilai terbesar ke bawah dan &quot;mengapungkan&quot; nilai terkecil ke atas. Pembanding terakhir cukup memilah dua kabel tengah.</p>\n<p><img style=\"max-width: 100%\" width=\"481\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-CN-02_fig-47-3.svg\"></p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-CN-02",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 46,
+        "last_page": 47,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

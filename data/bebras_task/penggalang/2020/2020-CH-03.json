@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CH-03",
+    "title": "Papan Kode Rahasia",
+    "country": "CH",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Desa bebras mempunyai cara penulisan rahasia yang didasarkan pada pengkodean huruf-huruf alfabet Latin dengan simbol baru. Rahasianya dijelaskan pada papan berikut. Sayangnya beberapa bagian dari papan telah terhapus sehingga beberapa huruf dan kode pada papan tersebut hilang:</p>\n<p><img style=\"max-width: 100%\" width=\"462\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-03_fig-13-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Temukan teks orisinil dari teks yang sudah dikode, walaupun kode pada papan tersebut ada yang rusak</p>\n<p><img style=\"max-width: 100%\" width=\"690\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-03_fig-13-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2020-CH-03-choice-1",
+                "content": "INFORMATION IS COOL"
+            },
+            {
+                "id": "2020-CH-03-choice-2",
+                "content": "INFORMATICS IS COOL"
+            },
+            {
+                "id": "2020-CH-03-choice-3",
+                "content": "MATHEMATICS IS COOL"
+            },
+            {
+                "id": "2020-CH-03-choice-4",
+                "content": "INFORMATION SECRET"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CH-03-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B</p>\n<p>Tabel enkripsi lengkap adalah sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"342\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-03_fig-13-3.svg\"></p>\n<p>Untuk memecahkan soal di atas, kita harus menyadari bahwa simbol baru dibuat dengan mengkombinasikan simbol pada baris dan kolom. Label baris adalah bagian bawah simbol dan label kolom adalah bagian atas simbol.</p>\n<p>Simbol alfabet Latin yang hilang dapat dengan mudah dimasukkan. Yang perlu dilakukan adalah mengetahui urutan huruf alfabet Latin. Hanya label simbol untuk baris pertama yang hilang. Dengan melihat teks sandi, anda dapat mengenali bagian bawah simbol mana yang hilang. Untuk beberapa karakter Latin anda sudah tahu simbol rahasianya. Dengan memasukkan ini ke dalam teks sandi anda sudah mendapatkan bagian dari teks orisinil. Dengan melakukan coba-coba, kekosongan yang tersisa dapat terisi.</p>\n<p>Cara alternatif untuk memecahkan soal tersebut tanpa membangun kembali tabel: Dengan melihat simbol pertama berkoresponden dengan huruf I, maka jawaban C sudah pasti salah. Simbol kesebelas sesuai dengan huruf S, tetapi simbol ini berbeda dalam opsi A dan D. Jadi satu-satunya jawaban yang mungkin dari empat opsi adalah opsi B.</p>\n<p><strong>Kata Penting dan Istilah </strong> Teks orisinil: teks sebelum diubah menjadi kode simbol Teks sandi: teks yang sudah diubah menjadi kode simbol</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-CH-03",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 13,
+        "last_page": 14,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

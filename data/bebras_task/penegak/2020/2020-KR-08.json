@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-KR-08",
+    "title": "Mesin Penuang Susu",
+    "country": "KR",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Cobi si berang-berang mempunyai sebuah mesin misterius yang berwarna biru seperti ditunjukkan pada Gambar 1. Ada 2 corong pada mesin tsb.</p>\n<p>● Jika kita menuangkan susu coklat di <strong>kedua corongnya</strong>, maka akan keluar susu putih.</p>\n<p>● Jika kita menuangkan susu putih ke <strong>salah satu corong</strong>, maka susu coklat yang akan keluar.</p>\n<p>● Jika kita menghubungkan dua buah mesin dan menuangkan susu coklat ke dua corong seperti pada Gambar 2, maka susu coklat yang akan keluar. Perhatikan bahwa konektor yang berwarna hijau tidak akan berefek pada susu.</p>\n<p><img style=\"max-width: 100%\" width=\"391\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-KR-08_fig-19-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Susu jenis apa yang harus dituangkan sehingga akan dikeluarkan susu putih dengan menggunakan 3 mesin seperti pada Gambar 3?</p>",
+        "options": [
+            {
+                "id": "2020-KR-08-choice-1",
+                "content": "Susu putih, susu putih."
+            },
+            {
+                "id": "2020-KR-08-choice-2",
+                "content": "Susu putih, susu coklat."
+            },
+            {
+                "id": "2020-KR-08-choice-3",
+                "content": "Susu coklat, susu putih."
+            },
+            {
+                "id": "2020-KR-08-choice-4",
+                "content": "Susu coklat, susu coklat."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-KR-08-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>A</p>\n<p>Perhatikan gambar di bawah ini!</p>\n<p><img style=\"max-width: 100%\" width=\"129\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-KR-08_fig-19-2.svg\"></p>\n<p>Untuk mendapatkan susu putih di akhir, susu coklat harus ditambahkan ke kedua corong di mesin ketiga (paling bawah). Dengan kata lain, susu coklat harus dihasilkan dari kedua mesin di atas mesin ketiga. Untuk mendapatkan susu coklat dari kedua mesin di bagian atas, susu putih harus dimasukkan ke salah satu dari dua corong pada setiap mesin. Akan tetapi, mesin seharusnya dimasukkan bahan yang sama pada kedua corongnya. Oleh karena itu, untuk dapat mengeluarkan susu putih, maka pada kedua corong harus dimasukkan susu putih dan susu putih.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-KR-08",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 19,
+        "last_page": 20,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

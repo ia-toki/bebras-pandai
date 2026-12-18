@@ -1,0 +1,68 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-LT-05",
+    "title": "Lima Berang-berang",
+    "country": "LT",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Saat melintasi rawa dengan menggunakan jalan setapak yang terdiri dari batang -batang kayu, lima berang-berang bertemu dengan sekelompok kanguru yang sedang menuju ke arah berlawanan. Mereka dipisahkan satu batang kayu kosong. Tidak ada satupun dari mereka yang mau basah atau kotor sehingga mereka tetap berada di atas batang kayu.</p>\n<p><img style=\"max-width: 100%\" width=\"704\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-LT-05_fig-21-1.svg\"></p>\n<p>Para kanguru sedang tergesa-gesa sementara para berang-berang tidak keberatan untuk balik ke tepi memberi jalan buat para kanguru, kecuali Fred, berang-berang yang berada paling depan. Kanguru menemukan bahwa di dekat batang kayu kosong ada satu batu yang dapat dipakai untuk tempat sementara dan balik melompat ke batang kayu itu lagi. Hanya satu kanguru yang dapat berdiri di atas batu setiap saat. Jadi kanguru pertama harus lompat ke batu lalu Fred maju dua langkah agar kanguru bisa lompat ke belakang Fred. Untuk kanguru kedua, Fred harus mundur dua langkah agar kanguru bisa lompat ke batu, dan seterusnya, Fred harus maju dan mundur berulang-ulang.  Sayangnya Fred hanya mau total melangkah mundur 10 langkah saja</p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyak maksimum kanguru dapat melewatinya Fred?</p>",
+        "options": [
+            {
+                "id": "2020-LT-05-choice-1",
+                "content": "Lebih dari 10 kanguru dapat melewati Fred."
+            },
+            {
+                "id": "2020-LT-05-choice-2",
+                "content": "Tepat ada 10 kanguru dapat melewati Fred."
+            },
+            {
+                "id": "2020-LT-05-choice-3",
+                "content": "Tepat ada 6 kanguru dapat melewati Fred."
+            },
+            {
+                "id": "2020-LT-05-choice-4",
+                "content": "Tepat ada 4 kanguru dapat melewati Fred."
+            },
+            {
+                "id": "2020-LT-05-choice-5",
+                "content": "Kurang dari 4 kanguru dapat melewati Fred."
+            },
+            {
+                "id": "2020-LT-05-choice-6",
+                "content": "Tidak mungkin ditentukan."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-LT-05-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Semua berang-berang kecuali Fred dapat diabaikan untuk saat ini karena mereka bersedia untuk kembali ke awal. Agar Fred dapat membiarkan satu kanguru lewat, ini yang mungkin terjadi:</p>\n<p><img style=\"max-width: 100%\" width=\"699\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-LT-05_fig-22-2.svg\"></p>\n<p>Dengan melakukan langkah-langkah di atas sebanyak 5 kali, Fred dapat membantu 5 kanguru lewat dengan mundur total 10 langkah; lalu 1 kanguru lagi dapat lewat karena Fred akan berada di posisi awal lagi. Sehingga, akan ada 6 kanguru yang dapat lewat. Hal ini dapat dituliskan dengan formula matematika. Jika Fred ingin membantu kanguru lewat, Fred harus mundur <i>s = 2 × (k – 1)</i> langkah. Untuk <i>k</i> ekor kanguru, formulanya menjadi <i>k = 0.5 × s + 1.</i></p>\n<p><strong>Kata Penting dan Istilah </strong></p>\n<p>• rawa: tempat yang tidak disukai berang-berang dan kanguru karena membuat basah dan kotor</p>\n<p>• jalur potongan kayu: jalur di mana berang-berang dan kanguru dapat lewat tanpa menjadi basah dan kotor; dianggap sebagai tempat sementara untuk paling banyak satu binatang</p>\n<p>• batu: tempat berbeda untuk kanguru dan berang-berang berdiri tanpa menjadi basah dan kotor; batu hanya dapat ditempati kanguru dengan melompat, namun tidak bisa ditempati berang-berang</p>\n<p>• maju: mengambil satu langkah ke arah yang dibutuhkan</p>\n<p>• mundur: mengambil satu langkah ke arah yang tidak diinginkan oleh berang-berang atau kanguru</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-LT-05",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 21,
+        "last_page": 23,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

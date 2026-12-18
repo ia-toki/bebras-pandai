@@ -1,0 +1,12 @@
+{
+    "title": "Buku Bebras 2019 - Siaga",
+    "description": "Buku Bebras 2019 untuk kategori Siaga",
+    "challenge_group": "siaga",
+    "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+    "staging_url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+    "source_urls": [
+        "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf"
+    ],
+    "file_format": "pdf",
+    "is_printable": true
+}

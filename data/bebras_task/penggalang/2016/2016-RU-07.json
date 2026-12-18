@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2016-RU-07",
+    "title": "Tiga Sebaris",
+    "country": "RU",
+    "source": "Bebras Challenge 2016",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tiga-sebaris (<i>Three-in-a-row</i>) merupakan jenis permainan komputer yang sedang populer walaupun pemain hanya menukar-nukarkan posisi pasangan batu permata. Bila setelah penukaran terdapat tiga atau lebih batu permata dengan bentuk yang sama berada berturut-turut secara vertikal atau horisontal maka batu-batu itu akan menghilang. Selanjutnya, setiap batu lainnya yang berada di atasnya akan jatuh mengisi ruang yang telah ditinggalkan. Setelah jatuh, proses yang sama (menghilang dan jatuh) berlanjut bila terjadi ada tiga batu atau lebih berurutan seperti tadi.</p>\n<p>Tujuan akhir permainan adalah menghilangkan seluruh batu permata melalui sejumlah penukaran. Berikut ini suatu contoh situasi sebuah permainan:</p>\n<p><img style=\"max-width: 100%\" width=\"430\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-22-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Batu-batu manakah yang harus ditukar agar seluruh batu menghilang pada situasi permainan berikut ini?</p>\n<p><img style=\"max-width: 100%\" width=\"132\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-22-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2016-RU-07-choice-1",
+                "content": "Batu-batu bertanda 2"
+            },
+            {
+                "id": "2016-RU-07-choice-2",
+                "content": "Batu-batu bertanda 3"
+            },
+            {
+                "id": "2016-RU-07-choice-3",
+                "content": "Batu-batu bertanda 1"
+            },
+            {
+                "id": "2016-RU-07-choice-4",
+                "content": "Batu-batu bertanda 4"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2016-RU-07-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah C (batu-batu bertanda 1).</p>\n<p><strong>Penjelasan  (batu-batu bertanda 2) </strong> Setelah menukar batu-batu yang bertanda 2 maka, batu berwarna hijau pada kolom tiga dapat dihilangkan. Langkah selanjutnya batu berwarna merah pada baris keempat dapat dihilangkan. Setelah itu batu berwarna biru pada kolom keempat dapat dihilangkan. Langkah berikutnya batu berwarna kuning pada baris kelima dapat dihilangkan. Setelah itu tidak ada lagi batu yang dapat dihilangkan.</p>\n<p><img style=\"max-width: 100%\" width=\"301\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-23-3.svg\"></p>\n<p><strong>Penjelasan  (batu-batu bertanda 3) </strong> Setelah menukar batu-batu bertanda 3 maka akan menghilangkan batu berwarna biru pada kolom 1. Setelah itu tidak ada lagi batu yang dapat dihilangkan.</p>\n<p><img style=\"max-width: 100%\" width=\"375\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-23-4.svg\"></p>\n<p><strong>Penjelasan  (batu-batu bertanda 1) </strong> Berikut ini adalah tahapan penjelasan C: Dengan menukar batu-batu 1 maka semua batu akan menghilang. Perhatikan enam tahapan berikut ini:</p>\n<p><img style=\"max-width: 100%\" width=\"485\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-24-5.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"465\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-24-6.svg\"></p>\n<p><strong>Penjelasan  (batu-batu bertanda 4) </strong> Setelah menukar posisi 4 biru dan 4 kuning, maka segitiga kuning akan hilang. Setelah itu tidak ada yang bisa ditukar lagi posisinya.</p>\n<p><img style=\"max-width: 100%\" width=\"477\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2016/2016-RU-07_fig-24-7.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Seorang pemrogram harus memahami apa yang dikerjakan oleh program, tanpa menjalankan program. Soal ini melatih kemampuan tersebut. Siswa harus bisa memberikan keputusan tanpa menjalankan permainan.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2016-RU-07",
+        "pdf": "app/assets/pdfs/penggalang/2016/Bebras-Challenge-2016_Penggalang.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/10/Bebras-Challenge-2016_Penggalang.pdf",
+        "first_page": 22,
+        "last_page": 25,
+        "sha256": "1c51573d237f40a737456bf84716a391954a891417ae3d8051fd18fd57020305",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/3.0/"
+        ]
+    }
+}

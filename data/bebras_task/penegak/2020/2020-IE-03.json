@@ -1,0 +1,53 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-IE-03",
+    "title": "Mobil Listrik",
+    "country": "IE",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebe sedang memilih tiga mobil listrik untuk digunakan: mobil biru, mobil hijau dan mobil merah. Baterai mobil biru dapat dipakai menempuh 4 km sebelum baterainya harus diisi, dan membutuhkan 3 menit untuk mengisinya sampai penuh. Baterai mobil hijau dapat dipakai menempuh 5 km, dan membutuhkan 4 menit untuk mengisinya sampai penuh. Baterai mobil merah dapat dipakai menempuh 6 km, dan membutuhkan 5 menit untuk mengisinya sampai penuh. Setiap mobil dapat diisi di stasiun pengisian yang ditunjukkan pada peta berikut ini tanpa ada waktu mengantri, dan lamanya mengisi baterai tetap sama seperti di atas walaupun baterai belum sepenuhnya habis. Setiap mobil memiliki kecepatan yang sama yaitu 1 km/menit dan sudah terisi penuh saat mulai berjalan dari stasiun A.</p>\n<p><img style=\"max-width: 100%\" width=\"464\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-IE-03_fig-46-1.svg\"></p>\n<p>Peta di atas juga merupakan peta jalan dari kota A ke kota B, serta stasiun-stasiun pengisian baterai antara A dan B. Angka menunjukkan jarak antara satu stasiun pengisian dengan lainnya, termasuk dari kota A serta ke kota B.</p>"
+    },
+    "question": {
+        "content": "<p>Jika dari kota A baterai semua mobil dalam keadaan penuh, mobil mana yang berangkat dari A, akan tiba paling cepat di kota B?</p>",
+        "options": [
+            {
+                "id": "2020-IE-03-choice-1",
+                "content": "Merah"
+            },
+            {
+                "id": "2020-IE-03-choice-2",
+                "content": "Biru"
+            },
+            {
+                "id": "2020-IE-03-choice-3",
+                "content": "Hijau"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-IE-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Mobil Hijau melalui rute dengan jarak {5, 2, 1, 5}, total jarak 13 km dengan waktu tempuh 13 menit. Mobil Hijau perlu berhenti di stasiun pengisian pertama dan ketiga, terhitung selama 8 menit (2 * 4 menit) untuk pengisian daya. Total waktu adalah 13 + 8 = 21 menit.</p>\n<p>Waktu tercepat yang dapat dicapai mobil Biru ke titik B adalah 26 menit melalui rute dengan jarak {4, 3, 2, 3, 2}, total jarak 14 km dengan waktu tempuh 14 menit. Mobil Biru harus berhenti di semua 4 stasiun pengisian, terhitung selama 12 menit (4 * 3 menit) untuk pengisian daya. Total waktu adalah 14 + 12 = 26 menit.</p>\n<p>Waktu tercepat yang dapat dicapai mobil Merah menuju titik B adalah 23 menit melalui rute dengan jarak {5, 2, 1, 5}, total jarak 13 km dengan waktu tempuh 13 menit. Mobil Merah perlu berhenti di</p>\n<p>stasiun pengisian pertama dan ketiga, terhitung selama 10 menit (2 * 5 menit) untuk pengisian daya. Total waktu adalah 13 + 10 = 23 menit.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-IE-03",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 46,
+        "last_page": 47,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

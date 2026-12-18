@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-JP-02",
+    "title": "Mengecat Rumah",
+    "country": "JP",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Penghuni di jalan Be-Taro berpikir bahwa rumah warna warni akan jauh lebih menarik! Mereka ingin mengecat rumah masing-masing sehingga berwarna-warni. Mereka memutuskan untuk mengecat rumah sesuai dengan aturan berikut:</p>\n<p>• Setiap rumah harus dicat merah, hijau atau biru.</p>\n<p>• Dua rumah yang bersebelahan tidak boleh memiliki warna yang sama.</p>\n<p>• Warna rumah tidak boleh sama dengan rumah yang berada tepat di seberang jalan.</p>\n<p>Pada gambar di bawah, kamu dapat melihat beberapa rumah sudah dicat.</p>\n<p><img style=\"max-width: 100%\" width=\"570\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-JP-02_fig-23-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Tentukanlah warna Rumah Be-Taro.</p>",
+        "options": [
+            {
+                "id": "2020-JP-02-choice-1",
+                "content": "Harus dicat warna merah"
+            },
+            {
+                "id": "2020-JP-02-choice-2",
+                "content": "Harus dicat warna biru"
+            },
+            {
+                "id": "2020-JP-02-choice-3",
+                "content": "Harus dicat warna hijau"
+            },
+            {
+                "id": "2020-JP-02-choice-4",
+                "content": "Boleh memilih biru atau hijau"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-JP-02-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B</p>\n<p>Warna yang benar dapat ditentukan dengan cara di bawah ini:</p>\n<p><img style=\"max-width: 100%\" width=\"710\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-JP-02_fig-23-2.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"710\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-JP-02_fig-24-3.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2020-JP-02",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 23,
+        "last_page": 24,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

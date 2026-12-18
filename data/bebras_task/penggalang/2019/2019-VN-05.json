@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-VN-05",
+    "title": "Jembatan dan Pulau",
+    "country": "VN",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Peta berikut menunjukkan pulau-pulau yang digambar sebagai lingkaran. Untuk bepergian dari satu pulau ke pulau lainnya, bebras membutuhkan jembatan. Angka yang dituliskan pada setiap pulau menunjukkan berapa banyak jembatan yang menghubungkan ke pulau tersebut. Jembatan hanya dapat dibangun dengan arah horizontal atau vertikal. Ketika jembatan sudah dibangun, keseluruhan jembatan harus memungkinkan bebras bepergian dari satu pulau ke pulau manapun. Salah satu contoh, jika dipunyai peta seperti pada Gambar A, maka jembatan yang dibangun seperti pada Gambar B di sebelahnya.</p>\n<p><img style=\"max-width: 100%\" width=\"539\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-VN-05_fig-29-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Berapa jembatan yang perlu dibangun untuk pulau-pulau sebagai berikut?</p>\n<p><img style=\"max-width: 100%\" width=\"277\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-VN-05_fig-29-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2019-VN-05-choice-1",
+                "content": "7"
+            },
+            {
+                "id": "2019-VN-05-choice-2",
+                "content": "8"
+            },
+            {
+                "id": "2019-VN-05-choice-3",
+                "content": "9"
+            },
+            {
+                "id": "2019-VN-05-choice-4",
+                "content": "10"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-VN-05-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah b) 8.</p>\n<p><img style=\"max-width: 100%\" width=\"272\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-VN-05_fig-30-3.svg\"></p>\n<p>Dalam setiap sistem jembatan yang lengkap, setiap jembatan akan dihitung berdasarkan dua pulau yang dihubungkan. Maka untuk melengkapi peta tersebut, jumlah jembatan seharusnya setengah dari total angka pada peta, dimana (2+3+2+1+1+2+2+2+1)/2=8. Untuk melengkapi jawaban maka harus ditunjukkan bahwa sistem jembatan yang lengkap dapat dibuat pada peta yang diberikan.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Pada teori graf, salah satu cabang matematika, objek direpresentasi dengan bulatan yang dinamakan simpul, dua buah simpul dihubungkan oleh garis.  Derajat dari simpul adalah banyaknya garis yang menghubungkan dengannya yang pada soal di atas menyatakan jembatan penghubung antar pulau. Jumlah derajat pada sebuah graf sama dengan dua kali jumlah garis karena setiap garis penghubung mempunyai dua buah titik ujung. Ini dapat diperluas ke lemma jabat tangan yang menyatakan bahwa setiap graf tak berarah berhingga memiliki jumlah simpul genap dengan derajat ganjil (jumlah tepi yang menyentuh simpul). Dalam istilah yang lebih sehari-hari, dalam sekelompok orang yang beberapa di antaranya berjabat tangan, sejumlah orang pasti telah berjabat tangan dengan jumlah ganjil.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-VN-05",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 29,
+        "last_page": 30,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

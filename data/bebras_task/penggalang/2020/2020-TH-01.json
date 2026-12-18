@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-TH-01",
+    "title": "Berang-berang di Pasar",
+    "country": "TH",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Kim si berang-berang pergi ke pasar yang hanya dibuka sekali seminggu. Saat berbelanja, dia bertemu dengan dua berang-berang lainnya, yaitu b1 dan b2 secara terpisah. b1 dan b2 juga masing-masing bertemu dengan dua berang-berang (termasuk Kim) di pasar. Berapa banyak berang-berang bisa berada di pasar sehingga berang-berang Kim, b1 dan b2 masing-masing bisa bertemu dua berang-berang? Kim, b1, b2 dan calon berang-berang lainnya dapat digambarkan dalam gambar berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"277\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-TH-01_fig-32-1.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"225\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-TH-01_fig-32-2.svg\"></p>\n<p>Dalam kasus ini, paling tidak ada 5 berang-berang di pasar. Namun, ada 2 kemungkinan lainnya:</p>\n<p><img style=\"max-width: 100%\" width=\"670\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-TH-01_fig-32-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Minggu berikutnya, berang-berang Kim pergi ke pasar lagi dan bertemu dengan tiga berang-berang lainnya di sana. Jumlah berang-berang yang ditemui ketiga berang-berang lainnya di pasar masing-masing adalah dua, lima, dan lima. <strong>Paling sedikit</strong> ada berapa banyak berang-berang yang ada di pasar?</p>",
+        "options": [
+            {
+                "id": "2020-TH-01-choice-1",
+                "content": "5"
+            },
+            {
+                "id": "2020-TH-01-choice-2",
+                "content": "6"
+            },
+            {
+                "id": "2020-TH-01-choice-3",
+                "content": "7"
+            },
+            {
+                "id": "2020-TH-01-choice-4",
+                "content": "8"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-TH-01-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Hanya dengan menghitung berang-berang Kim dan yang berang-berang yang dia temui, yaitu berang-berang b1, berang-berang b2 dan berang-berang b3, kita sudah sampai pada 4 berang-berang.</p>\n<p>Mari kita lihat berang-berang b1. Berang-berang b1 bertemu 2 berang-berang. Kita perlu menghitung jumlah berang-berang terkecil, jadi kita harus mengasumsikan bahwa b1 bertemu berang-berang Kim ditambah berang-berang b2 atau b3. Dengan demikian, asumsi jumlah minimal berang-berang di pasar akan tetap 4.</p>\n<p>Sekarang kita melihat berang-berang b2 yang bertemu lima berang-berang. Kita tahu bahwa berang-berang b2 bertemu dengan berang-berang Kim dan berpotensi bertemu berang-berang b1. Jika kita berasumsi bahwa b2 bertemu b1 dan b3, pasti setidaknya ada tambahan dua berang-berang b4 dan b5 yang bertemu b2. Dengan demikian, asumsi jumlah minimal berang-berang di pasar meningkat menjadi setidaknya 6.</p>\n<p><img style=\"max-width: 100%\" width=\"336\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-TH-01_fig-33-4.svg\"></p>\n<p>Jumlah totalnya tidak boleh 6, karena berang-berang b1 hanya bertemu 2 berang-berang dan oleh karena itu hanya bisa bertemu berang-berang b2 atau berang-berang b3, atau tidak satupun dari mereka. Kita berasumsi bahwa berang-berang b1 bertemu dengan berang-berang Kim dan b2, jadi dia tidak bisa bertemu b3. Dalam hal ini, berang-berang b3 dapat bertemu dengan berang-berang Kim dan b2 serta dua berang-berang b4 dan b5 (yang juga bertemu dengan b2). Untuk bertemu 5 berang-berang, b3 harus bertemu berang-berang lebih lanjut, b6.</p>\n<p><strong>Jadi jawabannya minimal 7.</strong> Anda dapat menggambar graf dengan tujuh simpul untuk membantu memecahkan masalah ini dan untuk membuktikan bahwa ada solusi dengan tujuh berang-berang.</p>\n<p>● Graphics created by Bundit Thanasopon (bundit@it.kmitl.ac.th), Thailand</p>\n<p>● New graphics on Bebras tasks workshop 2020:</p>\n<p>▪ Milan Rajković (Serbia), miksam22000@gmail.com</p>\n<p>▪ Luân Vũ Văn (Vietnam), vuvanluanftuk50@gmail.com</p>\n<p>● Willem van der Vegt (Netherlands), w.van.der.vegt@windesheim.nl 2020-05-18 changed the wording a bit and the age level, based on discussions within the working group at the virtual workshop.</p>\n<p>● Gerald Futschek (Austria), gerald.futschek@tuwien.ac.at, changed wording of body a bit and added a more detailed explanation why the solution is 7; removed two further graphical solu-tions, because they were isomorphic to the given one.</p>\n<p>● Nora A. Escherle (Switzerland), nora.escherle@senarclens.com 2020-05-20 changed wording of the task body and the answer explanation; expanded the “It’s informatics”-section</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-TH-01",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 32,
+        "last_page": 34,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

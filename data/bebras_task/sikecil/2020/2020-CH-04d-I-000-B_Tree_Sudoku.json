@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CH-04",
+    "title": "Pohon Sudoku",
+    "country": "CH",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebras si berang-berang membagi ladangnya menjadi 4 petak dalam satu baris dan setiap petak ditanami 1 pohon. Pohon-pohon itu mempunyai tinggi yang berbeda-beda. Jika berang-berang mengamati pepohonan dalam satu baris (lihat gambar) mereka tidak dapat melihat pepohonan yang tersembunyi di balik pohon yang lebih tinggi. Berang-berang memasang papan tanda dan menuliskan di atasnya jumlah pohon yang terlihat dari posisi tersebut.</p>\n<p><img style=\"max-width: 100%\" width=\"317\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-CH-04_fig-19-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Berapa nilai yang harus ditulis di papan A dan B?</p>\n<p><img style=\"max-width: 100%\" width=\"273\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-CH-04_fig-19-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2020-CH-04-choice-1",
+                "content": "A=2, B=3"
+            },
+            {
+                "id": "2020-CH-04-choice-2",
+                "content": "A=3, B=2"
+            },
+            {
+                "id": "2020-CH-04-choice-3",
+                "content": "A=2, B=4"
+            },
+            {
+                "id": "2020-CH-04-choice-4",
+                "content": "A=4, B=1"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CH-04-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B <strong>Penjelasan</strong>: Dari A, dapat terlihat tiga buah pohon, yaitu:</p>\n<p><img style=\"max-width: 100%\" width=\"134\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-CH-04_fig-19-3.svg\"></p>\n<p>Sedangkan dari B, dapat terlihat dua buah pohon, yaitu:</p>\n<p><img style=\"max-width: 100%\" width=\"92\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/sikecil/2020/2020-CH-04_fig-19-4.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-CH-04",
+        "pdf": "app/assets/pdfs/sikecil/2020/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+        "first_page": 19,
+        "last_page": 19,
+        "sha256": "09e433b94bedae192df96cb786a88cf503d170621454fc65de9c9f13facaa280",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

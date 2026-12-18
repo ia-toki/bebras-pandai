@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-RU-01",
+    "title": "Piring",
+    "country": "RU",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebras Bibi Teliti selalu mengatur piring di rak piring sehingga seperti pada gambar: dimulai dari yang besar, sedang, kemudian kecil. Saat menaruh sebuah piring, Bibi Teliti ingin memindahkan sesedikit mungkin piring.</p>\n<p><img style=\"max-width: 100%\" width=\"350\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-RU-01_fig-36-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Sekurangnya berapa piring (termasuk yang akan ditambahkannya) yang harus dipindahkan Bibi Teliti, untuk mendapatkan piring yang tetap teratur ?</p>",
+        "options": [
+            {
+                "id": "2019-RU-01-choice-1",
+                "content": "3"
+            },
+            {
+                "id": "2019-RU-01-choice-2",
+                "content": "4"
+            },
+            {
+                "id": "2019-RU-01-choice-3",
+                "content": "5"
+            },
+            {
+                "id": "2019-RU-01-choice-4",
+                "content": "6"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-RU-01-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah a) 3.</p>\n<p><img style=\"max-width: 100%\" width=\"162\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-RU-01_fig-36-2.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"162\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-RU-01_fig-36-3.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"162\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-RU-01_fig-36-4.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"159\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-RU-01_fig-36-5.svg\"></p>\n<p>Tugas ini bisa diselesaikan dengan memindahkan tiga piring. Cara yang mungkin untuk melakukan ini ditunjukkan pada gambar di atas.</p>\n<p>Untuk menemukan solusi ini, pertama-tama kita harus melihat urutan awal dan menemukan tempat yang baik untuk piring besar tambahan. Untuk memiliki semua piring besar bersebelahan, piring besar tambahan harus diletakkan di Slot 4. Masalahnya adalah, kita sudah memiliki piring sedang di Slot 4. Kita harus menemukan tempat baru untuk piring sedang itu. Tempat baru itu haruslah Slot 7, sehingga semua piring sedang tetap bersebelahan. Slot 7 memiliki piring kecil di dalamnya yang berarti kita harus memindahkan piring kecil itu dari Slot 7 ke Slot 9.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Solusi yang sangat mudah untuk masalah ini adalah dengan memindahkan semua piring sedang dan piring kecil satu langkah ke kanan. Ini menghasilkan ruang kosong tepat di tempat kita membutuhkannya. Ini berarti kita harus memindahkan 6 piring: pertama, kita memindahkan piring di Slot 8 ke Slot 9, lalu piring berikutnya dan seterusnya. Kita memindahkan piring sampai kita menemukan piring yang lebih besar atau ukuran yang sama dengan piring yang perlu kita masukkan. Baru setelah itu kita memasukkan piring baru.</p>\n<p>Metode langsung (algoritma) ini digunakan di komputer juga. Perbedaan utamanya adalah bahwa komputer dapat bekerja dengan lebih banyak elemen (hingga miliaran). Ini berarti bahwa jika kita ingin memasukkan satu elemen ke dalam daftar nilai yang diurutkan, ada kemungkinan bahwa kita harus memindahkan miliaran nilai lainnya. Itu lambat bahkan untuk komputer. Untuk mengatasi ini, para ilmuwan komputer harus menggunakan solusi / algoritma yang lebih baik seperti yang digunakan untuk menyelesaikan tugas ini. Jika ada item identik dalam daftar, dan kita tahu jumlah item untuk setiap nilai yang berbeda, maka untuk memasukkan, cukup dengan memindahkan elemen sebanyak jumlah nilai unik (dalam soal ini berarti 3 piring, karena ada tiga ukuran piring yang berbeda).</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-RU-01",
+        "pdf": "app/assets/pdfs/siaga/2019/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "first_page": 36,
+        "last_page": 37,
+        "sha256": "e45c701eec743d0be75b12d16b920d91bb66c89d893d100c082336f5a0e15637",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-SK-03",
+    "title": "Sprinkler",
+    "country": "SK",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bob si berang-berang menanam bunga di taman yang berbentuk persegi (lihat gambar yang di sebelah kiri). Untuk memastikan setiap kelompok bunga mendapat cukup air, Bob memutuskan untuk menempatkan beberapa alat penyiram (sprinkler) di petak-petak kosong di kebunnya. Setiap alat penyiram dapat menyirami semua hamparan bunga di delapan kotak di sebelahnya, seperti yang dapat dilihat pada gambar di sebelah kanan.</p>\n<p><img style=\"max-width: 100%\" width=\"524\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-SK-03_fig-21-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Berapa jumlah minimum penyiram air yang diperlukan untuk menyirami semua kelompok bunganya?</p>",
+        "options": [
+            {
+                "id": "2020-SK-03-choice-1",
+                "content": "1"
+            },
+            {
+                "id": "2020-SK-03-choice-2",
+                "content": "2"
+            },
+            {
+                "id": "2020-SK-03-choice-3",
+                "content": "3"
+            },
+            {
+                "id": "2020-SK-03-choice-4",
+                "content": "4"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-SK-03-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B</p>\n<p>Pada dasarnya, tidak mungkin untuk menjangkau seluruh tanaman bunga hanya dengan satu penyiram. Contohnya, tanaman bunga pada baris kedua tidak bisa disiram hanya dengan satu penyiram karena jaraknya terlalu jauh. Pada gambar berikut, ditunjukkan posisi dua penyiram tanaman agar seluruh tanaman bunga</p>\n<p><img style=\"max-width: 100%\" width=\"312\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-SK-03_fig-21-2.svg\"></p>\n<p><strong>Kata Penting dan Istilah </strong> <i>Sprinkler </i>– alat yang dibutuhkan pada lahan berpetak untuk menyiram bunga Menyiram tanaman bunga – meletakkan <i>sprinkler </i>di satu kotak tetangga dengan 8 arah</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-SK-03",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 21,
+        "last_page": 22,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

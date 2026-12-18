@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-BE-07",
+    "title": "Rute Penerbangan",
+    "country": "BE",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Perusahaan penerbangan Bebras International memiliki rute penerbangan yang menghubungkan beberapa kota di dunia seperti ditunjukkan pada gambar sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"679\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-BE-07_fig-16-1.svg\"></p>\n<p>Emisi gas CO2 adalah penyebab utama pemanasan global. Untuk mengurangi CO2, perusahaan berencana untuk menghapus rute, yang tetap memungkinkan pelanggan pasti bisa bepergian dari satu kota ke kota lainnya. Misalnya, jika rute dari San Franscisco ke Washington D.C dihapus, pelanggan masih dapat bepergian dari San Francisco ke New York, kemudian dari New York ke Washington D.C.</p>"
+    },
+    "question": {
+        "content": "<p>Untuk rute yang ditunjukkan di atas, berapa (maksimal) rute yang dapat dihapus?</p>",
+        "options": [
+            {
+                "id": "2019-BE-07-choice-1",
+                "content": "6"
+            },
+            {
+                "id": "2019-BE-07-choice-2",
+                "content": "7"
+            },
+            {
+                "id": "2019-BE-07-choice-3",
+                "content": "8"
+            },
+            {
+                "id": "2019-BE-07-choice-4",
+                "content": "9"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-BE-07-choice-3"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang tepat:</strong> c) 8. Contoh di bawah ini menunjukkan bahwa memungkinkan untuk menghapus 8 rute dan masih memungkinkan pelanggan terbang ke kota mana pun. Perhatikan bahwa ketika kita menghapus 8 rute, kita akan memiliki 15-8=7 rute yang tersisa. Mengapa kita tidak bisa menghapus lebih banyak rute? Jika hanya ada 2 kota, jelas bahwa kita memerlukan 1 rute. Jika ada 3 kota, maka kita memerlukan 2 rute. Pola ini terus berlanjut dan ketika ada 8 kota, kita memerlukan 7 rute.</p>\n<p>Untuk memastikan bahwa pola ini benar, kita perlu meyakinkan diri sendiri bahwa jika Anda menghapus 9 rute (atau lebih), maka pelanggan tidak selalu dapat terbang ke kota mana pun. Jika 9 rute (atau lebih) dihapus, maka akan ada hanya 6 rute (atau kurang) yang tersisa. Apa yang salah jika hanya ada 6 rute? Jika hanya ada 6 rute, karena ada 8 kota, maka entah ada kota yang tidak berada di</p>\n<p>rute mana pun atau ada kota yang hanya berada di satu rute. Jika ada kota yang hanya berada di satu rute, maka kita bisa menghapus kota dan rute ini dan tersisa 5 rute dan 7 kota. Melanjutkan argumen ini, dalam semua kasus, kita akan tersisa dengan kota yang tidak berada di rute atau akhirnya tidak ada rute antara 2 kota. Oleh karena itu, jika hanya ada 6 rute, maka pelanggan tidak selalu dapat terbang ke kota mana pun.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Rute penerbangan dapat digambarkan sebagai graf. Kota adalah simpul dan rute adalah jalur. Masalah untuk mengurangi sebanyak mungkin jumlah rute, sambil memastikan bahwa semua kota tetap terhubung, adalah aplikasi dari masalah Minimum Spanning Tree (MST) dalam Ilmu Komputer. Masalah MST adalah mengekstraksi pohon yang menghubungkan semua simpul dari suatu graf. Untuk informasi lebih lanjut, bacalah https://en.wikipedia.org/wiki/Minimum_spanning_tree Informatikawan menggunakan algoritma MST untuk menyelesaikan persoalan-persoalan jaringan telekomunikasi, transportasi atau penyaluran air.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2019-BE-07",
+        "pdf": "app/assets/pdfs/penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "first_page": 16,
+        "last_page": 17,
+        "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

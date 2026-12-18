@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-PK-07",
+    "title": "Mengenali Hewan",
+    "country": "PK",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Raja Bebras ingin mendapatkan informasi tentang semua hewan penghuni hutan kekuasaannya. Untuk itu, ia mengundang semua penghuni hutan untuk datang ke istana. Sang Raja membeli sebuah mesin pengenal hewan, yang bekerja berdasarkan wajah. Mesin tersebut bekerja mengenali wajah berdasarkan aturan sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"680\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-PK-07_fig-24-1.svg\"></p>\n<p>(1) lebar kumis diukur dengan menambahkan bagian kiri dan bagian kanan. (2) semua ukuran adalah lebar maksimum dan tinggi maksimum.</p>"
+    },
+    "question": {
+        "content": "<p>Hewan yang harus diidentifikasi adalah sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"238\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-PK-07_fig-24-2.svg\"></p>\n<p>Pilihlah salah satu dari 4 hewan yang dituliskan pada tabel di atas.</p>",
+        "options": [
+            {
+                "id": "2019-PK-07-choice-1",
+                "content": "Kelinci"
+            },
+            {
+                "id": "2019-PK-07-choice-2",
+                "content": "Berang-berang"
+            },
+            {
+                "id": "2019-PK-07-choice-3",
+                "content": "Beruang"
+            },
+            {
+                "id": "2019-PK-07-choice-4",
+                "content": "Kucing"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-PK-07-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah c) Beruang.</p>\n<p>Gambar tersebut memiliki karakteristik Beruang, yang dikenali oleh mesin karena: → lebar kepala sama dengan tinggi kepala → panjang kumis adalah setengah dari lebar kepala → telinga adalah seperempat dari tinggi kepala Tidak satu pun dari tiga hewan lainnya yang memiliki semua karakteristik ini secara bersamaan.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Ini adalah aplikasi khas Machine Learning yang merupakan domain Kecerdasan Buatan untuk mengenali gambar. Machine Learning adalah bidang yang sangat penting dalam Ilmu Komputer, mengingat banyaknya aplikasi yang sedang dikembangkan karena kemajuan dalam daya komputasi. Contoh dari aplikasi yang sangat populer saat ini adalah Autonomous Driving, di mana algoritma Machine Learning dilatih untuk mengenali garis dan tanda di sepanjang jalan serta semua benda yang mungkin ditemui oleh mobil. Dalam tugas Bebras ini, kami memiliki mesin yang sudah terlatih untuk mengklasifikasikan berbagai jenis hewan dan kami ingin siswa menerapkan algoritma klasifikasi dasar yang dilakukan oleh algoritma Machine Learning tersebut. https://en.wikipedia.org/wiki/Machine_learning https://en.wikipedia.org/wiki/Self-driving_car</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "I-2019-PK-07",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 24,
+        "last_page": 25,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

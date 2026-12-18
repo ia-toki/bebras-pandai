@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-RO-02",
+    "title": "Si Topi Merah",
+    "country": "RO",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Si Topi Merah ingin memungut bunga di kebun nenek. Kebun tersebut dibagi menjadi beberapa bagian, setiap bagian mempunyai sejumlah bunga. Topi Merah mulai dari kiri atas dan berjalan hanya dengan arah turun atau ke kanan, sampai ke pojok kanan bawah.</p>\n<p><img style=\"max-width: 100%\" width=\"525\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-02_fig-23-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyaknya bunga yang paling banyak dapat dikumpulkan oleh si Topi Merah?</p>",
+        "options": [
+            {
+                "id": "2019-RO-02-choice-1",
+                "content": "35"
+            },
+            {
+                "id": "2019-RO-02-choice-2",
+                "content": "38"
+            },
+            {
+                "id": "2019-RO-02-choice-3",
+                "content": "58"
+            },
+            {
+                "id": "2019-RO-02-choice-4",
+                "content": "41"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-RO-02-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah: d) 41.</p>\n<p>Pada setiap bagian, kita dapat menghitung jumlah maksimum bunga yang dapat dikumpulkan oleh Red Riding Hood dari awal hingga bagian tersebut (mari sebut ini sebagai maksimum). Maksimum dapat dihitung sebagai berikut:</p>\n<p>• Jika suatu bagian hanya dapat dijangkau dari satu bagian sebelumnya, maka maksimumnya adalah jumlah bunga di bagian tersebut ditambah dengan maksimum dari bagian sebelumnya.</p>\n<p>• Jika suatu bagian dapat dijangkau dari dua bagian sebelumnya, maka maksimumnya adalah jumlah bunga di bagian tersebut ditambah dengan yang lebih besar dari kedua bagian sebelumnya.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Solusi ini adalah penerapan strategi &quot;dynamic programming&quot; untuk memperoleh solusi yang optimal. Prinsip pemrograman dinamis adalah bahwa ada hasil-hasil perhitungan dari sub masalah yang dihitung terlebih dahulu. Dalam kasus kita, itu adalah jumlah maksimum bunga yang dikumpulkan dari titik awal ke salah satu dari bagian-bagian tengah. Triknya adalah beberapa hasil perhitungan submasalah yang sudah dihitung digunakan untuk menghitung hasil perhitungan submasalah yang baru. Dengan menerapkan ide ini, gelombang banjir (<i>flood wave) </i>hasil perhitungan submasalah yang sudah dihitung berasal dari titik awal. Ketika mencapai titik akhir, maka kita memiliki hasil akhir yang</p>\n<p>diinginkan. Banyak masalah optimisasi praktis dapat dipecahkan dengan strategi ini, yang sering menghasilkan algoritma yang sangat efisien dalam hal waktu. https://en.wikipedia.org/wiki/Dynamic_programming</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2019-RO-02",
+        "pdf": "app/assets/pdfs/penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "first_page": 23,
+        "last_page": 24,
+        "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

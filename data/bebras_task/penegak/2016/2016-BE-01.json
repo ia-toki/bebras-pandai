@@ -5,9 +5,10 @@
     "country": "BE",
     "source": "Bebras Challenge 2016",
     "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
     "description": 
     {
-        "content": "<p>Sebuah mobil robot bekerja dengan aturan yang sederhana untuk melalui suatu maze: “belok kanan setiap memungkinkan untuk belok kanan”. Gambar di kanan menunjukkan suatu contoh bagaimana mobil robot akan berjalan melalui suatu maze.</p><br><img style='max-width: 100%' src='https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2016/2016-BE-01_0.png'>"
+        "content": "<p>Sebuah mobil robot bekerja dengan aturan yang sederhana untuk melalui suatu maze: “belok kanan setiap memungkinkan untuk belok kanan”. Gambar di kanan menunjukkan suatu contoh bagaimana mobil robot akan berjalan melalui suatu maze.</p><br><img style='max-width: 100%' src='https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2016/2016-BE-01_0.svg'>"
     },
     "question":
     {
@@ -34,7 +35,7 @@
                 "content": "4"
             }
         ],
-        "content": "<p>Dengan cara kerja demikian, berapa banyakkah dari <strong>empat maze</strong> berikut ini mobil robot dapat akhirnya mencapai titik merah? <br> <img style='max-width: 100%' src='https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2016/2016-BE-01_1.png'> <strong>Pilih salah satu:</strong></p>"
+        "content": "<p>Dengan cara kerja demikian, berapa banyakkah dari <strong>empat maze</strong> berikut ini mobil robot dapat akhirnya mencapai titik merah? <br> <img style='max-width: 100%' src='https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2016/2016-BE-01_1.svg'> <strong>Pilih salah satu:</strong></p>"
     },
     "answer":
     {
@@ -49,6 +50,7 @@
             "content": "<p>Metode yang digunakan oleh mobil robot disebut dengan wall follower. Metode ini merupakan teknik yang lebih sederhana (algoritma) untuk menyelesaikan masalah labirin (maze) yang tidak diketahui tata letaknya. Dengan menggunakan teknik ini tidak akan tersesat dan selalu dapat kembali ke titik asal. Akan tetapi tidak menjamin kita dapat melalui semua labirin seperti dapat dilihat pada solusi yang dijelaskan.</p>"
         }
     },
+    "display": {"choice_layout": "grid"},
     "keywords":
     [
         {

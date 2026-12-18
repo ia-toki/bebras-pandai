@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-RO-03",
+    "title": "Daur Ulang Botol Gelas",
+    "country": "RO",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Ibu Kepala Sekolah Bebras sangat sibuk berurusan dengan botol gelas di sekolah. Ia mengamati bahwa gelas di sekolahnya berwarna putih atau warna warni lainnya. Untungnya, ia punya 3 buah mesin yang dapat mengubah gelas. Dua buah mesinnya menerima dua jenis gelas dan mengubahnya. Satu mesin lainnya menerima sebuah gelas dan mengubah warnanya.</p>\n<p><img style=\"max-width: 100%\" width=\"681\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-25-1.svg\"></p>\n<p>Ia merangkai mesin menjadi sebuah sistem sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"538\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-25-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Gelas apa yang harus dimasukkan ke A, B, C, D sehingga hasilnya adalah gelas putih?</p>",
+        "options": [
+            {
+                "id": "2019-RO-03-choice-1",
+                "content": "A = berwarna, B = berwarna, C = berwarna, D = putih"
+            },
+            {
+                "id": "2019-RO-03-choice-2",
+                "content": "A = putih, B = putih, C = berwarna, D = putih"
+            },
+            {
+                "id": "2019-RO-03-choice-3",
+                "content": "A = putih, B = berwarna, C = berwarna, D = putih"
+            },
+            {
+                "id": "2019-RO-03-choice-4",
+                "content": "A = berwarna, B = berwarna, C = putih, D = berwarna"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-RO-03-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah <strong>a)</strong> A = berwarna, B = berwarna, C = berwarna, D = putih</p>\n<p>Kita dapat menggambar gambar untuk setiap pilihan dan menuliskan jenis gelas di atas setiap garis (gelas yang dimasukkan dan yang dihasilkan). Dengan cara ini, kita dapat memeriksa hasil keluaran dari setiap pilihan dan menemukan yang benar. Satu-satunya gambar dari pilihan-pilihan ini dengan gelas putih sebagai hasil keluaran adalah: Gambar 2.</p>\n<p><img style=\"max-width: 100%\" width=\"438\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-26-3.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"530\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-26-4.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"534\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-26-5.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"541\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-26-6.svg\"></p>\n<p>Perhatikan bahwa ada tiga masukan yang mungkin menghasilkan gelas putih sebagai keluaran:</p>\n<p>• A = berwarna, B = berwarna, C = berwarna, D = berwarna</p>\n<p>• A = berwarna, B = berwarna, C = berwarna, D = putih (ini adalah jawaban a) di atas)</p>\n<p>• A = berwarna, B = berwarna, C = putih, D = putih</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Semua komputer memiliki rangkaian, yang terdiri dari berbagai jenis elemen kecil yang disebut gerbang. Beberapa gerbang yang paling populer adalah NOT, OR, AND, dan XOR.</p>\n<p>Di sini kita memiliki gerbang AND, OR, dan NOT (representasi grafis mereka dalam tugas ini sama seperti yang digunakan dalam Teknik Elektro). Dalam Teknik Elektro, elemen-elemen tersebut bekerja menggunakan sinyal-sinyal listrik. Kami menyatakan mereka sebagai 1 jika ada sinyal, dan 0 jika tidak ada sinyal. Dalam logika, kami merujuk pada sinyal 1 sebagai BENAR (TRUE) dan pada sinyal 0 sebagai SALAH (FALSE). Dalam tugas ini, kami mempertimbangkan kaca putih sebagai BENAR (atau 1) dan kaca berwarna sebagai SALAH (atau 0).</p>\n<p><img style=\"max-width: 100%\" width=\"708\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RO-03_fig-27-7.svg\"></p>\n<p>Gerbang logika digunakan, antara lain, dalam arsitektur mikroprosesor untuk melakukan operasi aritmatika dan logika. https://en.wikipedia.org/wiki/Logic_gate</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2019-RO-03",
+        "pdf": "app/assets/pdfs/penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "first_page": 25,
+        "last_page": 27,
+        "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

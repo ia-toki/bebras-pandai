@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-CY-03",
+    "title": "Antrian Mobil",
+    "country": "CY",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Ari mempunyai jalanan di halamannya yang cukup panjang. Tetangganya dapat parkir di jalan tersebut, namun hanya bisa mundur untuk keluar sebab jalannya sempit. Karena ia hanya memiliki sebuah mobil, tetangga minta izin untuk ikut parkir di jalan tersebut. Supaya yakin tidak ada yang terblokir, ia membuat tabel kapan tetangga boleh parkir, dan kapan harus pergi. Setiap pagi, mobil yang akan pergi harus keluar sebelum mobil lainnya masuk. Seperti dapat dilihat pada tabel, tak ada yang meninggalkan jalan pada hari Senin.</p>\n<p><img style=\"max-width: 100%\" width=\"387\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-CY-03_fig-48-1.svg\"></p>\n<p>Ari parkir duluan, kemudian Bob parkir setelah Ari.</p>\n<p><img style=\"max-width: 100%\" width=\"682\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-CY-03_fig-48-2.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Mobil siapa yang akan diparkir di jalanan pada akhir hari Jumat?</p>",
+        "options": [
+            {
+                "id": "2018-CY-03-choice-1",
+                "content": "Bob, Vino, Desi"
+            },
+            {
+                "id": "2018-CY-03-choice-2",
+                "content": "Vino, Ari, Rosa"
+            },
+            {
+                "id": "2018-CY-03-choice-3",
+                "content": "Ari, Kati, Vino"
+            },
+            {
+                "id": "2018-CY-03-choice-4",
+                "content": "Ari, Vino, Bob"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-CY-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban: </strong>C. Ari, Kati, Vino. Jika kita urutkan sepanjang minggu, berikut ini adalah urutan parkir mobil: Akhir Senin: Ari, Bob Akhir Selasa: Ari, Kati, Ben, Roi Akhir Rabu: Ari, Kati, Desi Akhir Kamis: Ari, Kati, Desi, Fina, Rosa Akhir Jumat: Ari, Kati, Vino</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Soal ini menggunakan konsep <i>stack</i> (Tumpukan). Tumpukan adalah tipe data abstrak tempat elemen terakhir yang dimasukkan dimana elemen yang pertama akan keluar. Pengoperasian <i>stack</i> melibatkan dua fungsi: <strong><i>push</i></strong> (memasukkan item ke dalam stack) dan <strong><i>pop</i></strong> (hapus elemen dari stack). Operasi tumpukan digambarkan sebagai LIFO (terakhir masuk pertama keluar). https://en wikipedia org/wiki/Stack (abstract data type)</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "I-2018-CY-03",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 48,
+        "last_page": 49,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

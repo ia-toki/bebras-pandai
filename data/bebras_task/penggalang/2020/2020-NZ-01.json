@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-NZ-01",
+    "title": "Penata Objek",
+    "country": "NZ",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bora menggunakan diagram alir (<i>flow chart</i>) untuk menata pakaian ke dalam tiga laci berbeda. Dia memulai dari bagian paling atas diagram alir dengan memilih sebuah pakaian. Lalu, dia mengikuti panah itu sampai mencapai sebuah pertanyaan. Kemudian, ia memutuskan apakah jawabannya adalah &quot;ya&quot; atau &quot;tidak&quot; dan mengikuti panah yang cocok jawabannya. Dia melanjutkan bertanya dan mengikuti anak panah sampai diagram alir tiba di laci. Dia menempatkan pakaian di dalam laci dan memulai lagi di bagian atas diagram alir dengan sebuah pakaian lain sampai semua pakaiannya tertata dalam laci.</p>\n<p><img style=\"max-width: 100%\" width=\"705\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-NZ-01_fig-28-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Jika pada akhirnya semua pakaiannya tertata dalam laci seperti pada gambar, pertanyaan apa (?) yang kurang pada diagram alir di atas?</p>",
+        "options": [
+            {
+                "id": "2020-NZ-01-choice-1",
+                "content": "Apakah lengan panjang?"
+            },
+            {
+                "id": "2020-NZ-01-choice-2",
+                "content": "Apakah ada kancingnya?"
+            },
+            {
+                "id": "2020-NZ-01-choice-3",
+                "content": "Apakah ada resletingnya?"
+            },
+            {
+                "id": "2020-NZ-01-choice-4",
+                "content": "Apakah ada sakunya?"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-NZ-01-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>B</p>\n<p>Jika jawabannya “A. Apakah ada lengan panjangnya?”, maka celana pendek di laci tengah tidak akan ada. Jika jawabannya “C. Apakah ada resletingnya?”, maka kemeja di laci tengah tidak akan ada. Jika jawabannya “D. Apakah ada sakunya?”, maka gaun di laci tengah tidak akan ada.</p>\n<p>Jawaban “B. Apakah ada kancingnya?” benar. Hal ini dapat diverifikasi dengan membandingkan item di laci tengah dan paling kanan. Setiap item di laci tengah memiliki kancing, dan setiap item di laci paling kanan tidak memiliki kancing.</p>\n<p><strong>Kata Penting dan Istilah </strong> Mengatur/menata – berbeda dari menyortir. Dalam ilmu komputer <i>sorting</i> memiliki arti yang tegas yaitu mengatur barang-barang secara berurutan. Pakaian dalam tugas ini tidak diatur secara berurutan, melainkan dikelompokkan.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-NZ-01",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 28,
+        "last_page": 29,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

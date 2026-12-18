@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CA-07",
+    "title": "Papan Kunci (keyboard) Rahasia",
+    "country": "CA",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Joni mempunyai <i>keyboard</i> komputer yang dipakai untuk menulis pesan rahasia. Saat sebuah tombol ditekan, huruf yang berbeda yang akan ditampilkan ke layar, sesuai dengan penjelasan pada gambar</p>\n<p><img style=\"max-width: 100%\" width=\"477\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-CA-07_fig-23-1.svg\"></p>\n<p>Panah menunjukkan huruf yang tampil di layar saat tombol ditekan. Misalnya saat Joni menekan “S”, maka huruf “E” yang akan tampil di layar, dan saat Joni menekan “E” maka huruf “S” yang akan tampil di layar.</p>"
+    },
+    "question": {
+        "content": "<p>Di layar Joni, tampil tulisan “NIFMOMB”.  Pesan apa yang diketikkan oleh Joni?</p>",
+        "options": [
+            {
+                "id": "2020-CA-07-choice-1",
+                "content": "MOLDING"
+            },
+            {
+                "id": "2020-CA-07-choice-2",
+                "content": "MERMAID"
+            },
+            {
+                "id": "2020-CA-07-choice-3",
+                "content": "MORNING"
+            },
+            {
+                "id": "2020-CA-07-choice-4",
+                "content": "MICROBE"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CA-07-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p><strong>Penjelasan</strong>: Pesan rahasia Joni dapat diketahui dengan cara mencocokan tombol huruf yang ditekan dengan huruf yang ditampilkan di layar Joni, sesuai dengan panah di peta <i>keyboard</i>.</p>\n<p><img style=\"max-width: 100%\" width=\"229\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-CA-07_fig-23-2.svg\"></p>\n<p>Pada titik ini, kita dapat melakukan deduksi bahwa pesan rahasia tersebut adalah C yaitu “MORNING”, tetapi marilah kita mencocokan sisa hurufnya agar lebih yakin.</p>\n<p><img style=\"max-width: 100%\" width=\"232\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-CA-07_fig-23-3.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-CA-07",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 23,
+        "last_page": 23,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-IN-09",
+    "title": "Rangoli",
+    "country": "IN",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Rangoli adalah seni untuk membuat sebuah gambar dengan menggunakan potongan kertas warna-warni. Indu mempunyai potongan kertas sebagai berikut: 8 segitiga ungu, 4 persegi hijau, and 6 segitiga hitam. Setiap jenis potongan kertas, ukurannya sama.</p>\n<p><img style=\"max-width: 100%\" width=\"593\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-IN-09_fig-10-1.svg\"></p>\n<p>Indu ingin membuat Rangoli dengan menggunakan potongan-potongan kertas tersebut. Ia tidak perlu menggunakan semua potongan, dan hasilnya juga tidak perlu menutupi seluruh permukaan lantai.</p>"
+    },
+    "question": {
+        "content": "<p>Bentuk mana yang dapat dihasilkan dari potongan-potongan kertas tersebut?</p>\n<p><img style=\"max-width: 100%\" width=\"598\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-IN-09_fig-10-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2019-IN-09-choice-1",
+                "content": "Bentuk A"
+            },
+            {
+                "id": "2019-IN-09-choice-2",
+                "content": "Bentuk B"
+            },
+            {
+                "id": "2019-IN-09-choice-3",
+                "content": "Bentuk C"
+            },
+            {
+                "id": "2019-IN-09-choice-4",
+                "content": "Tidak ada satupun dari gambar di atas."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-IN-09-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah: a) Bentuk A</p>\n<p>Kita tahu potongan kertas yang dimiliki oleh Indu. Kita hanya perlu mencari tahu bagaimana cara menyusun potongan kertas supaya bisa membentuk contoh Rangoli A, B atau C.</p>\n<p>Gambar di bawah ini menunjukkan salah satu cara memotong Rangoli A sesuai dengan tipe potongan kertas Indu – ada juga beberapa cara lain. Label menunjukkan jumlah kumulatif tiap tipe potongan kertas.</p>\n<p><img style=\"max-width: 100%\" width=\"177\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-IN-09_fig-11-3.svg\"></p>\n<p>Tabel berikut menunjukkan jumlah potongan kertas yang dibutuhkan untuk setiap desain. Kolom terakhir menyatakan apakah Indu memiliki cukup potongan kertas untuk membuat desain tersebut.</p>\n<p><img style=\"max-width: 100%\" width=\"621\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-IN-09_fig-11-4.svg\"></p>\n<p>Jadi, hanya bentuk A yang bisa dibuat oleh Indu.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Untuk memecahkan teka-teki ini, kita perlu menemukan potongan kertas dalam setiap bentuk Rangoli dan melacak jumlahnya. Tugas ini melibatkan dekomposisi dan pencocokan pola. Dalam komputasi, pencocokan pola sangat penting. Saat kita mencari kata dalam dokumen, file pada disk komputer, atau sesuatu di internet, pencocokan pola dijalankan di latar belakang. Sebagai contoh, sebuah pola bisa menjadi bagian pertama dari sebuah kata, dan mesin pencari atau penjelajah file kemudian akan mencari semua kata-kata nama file yang dimulai dengan pola huruf itu.</p>\n<p><strong>Kata Penting dan Istilah</strong></p>\n<p>• Rangoli – Rangoli adalah bentuk seni dari India. Secara tradisional ini adalah desain yang dibuat di lantai dengan bahan seperti beras berwarna, tepung kering, pasir berwarna, kelopak bunga dan lain-lain. https://en.wikipedia.org/wiki/Rangoli</p>\n<p>• Ubin – Potongan material dengan bentuk tertentu, biasanya digunakan untuk menutupi lantai. https://en.wikipedia.org/wiki/Tile</p>\n<p>(Pakistan, arios.choudary@gmail.com), Mony Chanroath (Cambodia, chanroath.mony@gmail.com) Thomas Naughton (Ireland) tomn@cs.nuim.ie</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "I-2019-IN-09",
+        "pdf": "app/assets/pdfs/siaga/2019/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "first_page": 10,
+        "last_page": 12,
+        "sha256": "e45c701eec743d0be75b12d16b920d91bb66c89d893d100c082336f5a0e15637",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

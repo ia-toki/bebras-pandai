@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-DE-06a",
+    "title": "Jembatan Honomakato",
+    "country": "DE",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"249\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2017/2017-DE-06a_fig-33-1.svg\"></p>\n<p>Kepulauan Honomakato terdiri dari lima pulau yang indah yaitu Ho, No, Ma, Ka, dan To. Pulau terbesar yaitu Ho terhubung ke daratan (pulau utama) oleh sebuah jembatan besar terbuat dari besi yang kokoh. Selain itu, terdapat jembatan-jembatan kayu yang menghubungkan Ho dengan No, Ho dengan Ka, Ka dengan Ma, dan Ka dengan To. Penduduk kepulauan Honomakato berharap dibangun dua jembatan kayu lagi agar jika salah satu jembatan kayu putus, setiap pulau tetap masih bisa mencapai daratan lewat pulau Ho, karena jembatan dari Ho ke daratan tak mungkin rusak.</p>"
+    },
+    "question": {
+        "content": "<p>Jembatan yang mana?</p>",
+        "options": [
+            {
+                "id": "2017-DE-06a-choice-1",
+                "content": "Ho dengan To, dan No dengan Ma."
+            },
+            {
+                "id": "2017-DE-06a-choice-2",
+                "content": "Ka dengan No, dan No dengan Ma."
+            },
+            {
+                "id": "2017-DE-06a-choice-3",
+                "content": "Ho dengan To, dan Ma dengan To."
+            },
+            {
+                "id": "2017-DE-06a-choice-4",
+                "content": "Dua jembatan kayu tidak cukup untuk itu."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-DE-06a-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah a)  Ho dengan To, dan No dengan Ma. Kalau ada jembatan Ho-To, jika Ho-Ka atau Ka-To terputus, To masih terhubung. Selain itu, Ka masih terhubung juga melalui To kalau jembatan Ho-Ka putus. Kalau ada jembatan No dan Ma:</p>\n<p>• Ma masih terhubung melalui No, jika jembatan Ho-Ka atau Ka-Ma terputus.</p>\n<p>• No terhubung dengan Ka dan Ma, jika jembatan Ho-No terputus.</p>\n<p>• Ka masih terhubung melalui No dan Ma, jika jembatan Ho-Ka putus.</p>\n<p>Jembatan Ma-To tidak dapat menghubungkan No kalau jembatan Ho-No terputus. Jembatan Ka-No tidak dapat menghubungkan To jika jembatan Ho-Ka atau Ka-To putus.</p>\n<p><strong>Ini Informatik! </strong> Jaringan kabel yang dibuat untuk kepulauan Honomakato menggambarkan hanya sebagian kecil dari seluruh internet. Strukturnya menunjukkan contoh dari semua jaringan internat secara global: komputer, HP, televisi, CCTV, dan apapun yang terkoneksi ke Internet saat ini, dapat digambarkan sebagai jejaring dari simpul, seperti pulau-pulau pada jaringan Honomakato. Pada tahun 1960, motivasi utama dari penemuan internet adalah untuk membangun sebuah jejaring yang dengan cepat pulih jika ada masalah (“resilien”). Khususnya, tidak berfungsinya sebuah simpul tidak menyebabkah seluruh jaringan menjadi lumpuh (tak berfungsi). Jenis jejaring selain internet, misalnya jejaring lalulintas antar kota, pengiriman logistik, juga sama pentingnya agar tidak mempunyai satu simpul yang jika lumpuh dapat menyebabkan semua jaringan lumpuh. Ilmuwan/Ahli informatika menggunakan teori graf untuk menalarkan sebuah jaringan. Sebuah graf adalah sebuah jaringan terdiri dari simpul dan penghubung (jalur) antar simpul. Sebuah graf disebut “terhubung”, jika setiap pasangan A dan B terhubung, yaitu dapat mencapai A dari B melalui satu atau lebih simpul. Jika ada sebuah simpul yang harus ada untuk membuat graf tersebut terhubung, maka simpul tersebut disebut “jembatan”. Dalam sebuah jaringan yang cepat pulih terhubung kembali saat sebuah simpul gagal berfungsi, harus dihindari adanya simpul “jembatan”. Untungnya, ada algoritma untuk mengenali simpul “jembatan”. Robert Tarjan menemukan sebuah algoritma mendeteksi simpul jembatan yang efisien – dan juga banyak algoritma lainnya.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2017-DE-06a",
+        "pdf": "app/assets/pdfs/penggalang/2017/BukuBebras2017_SMP.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMP.pdf",
+        "first_page": 33,
+        "last_page": 33,
+        "sha256": "f39903c100b5c84e5aa756be8815cd68fce6837891393d804653bf3a069ba976",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

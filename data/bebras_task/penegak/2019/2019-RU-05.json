@@ -1,0 +1,58 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-RU-05",
+    "title": "Putar, Putar dan Putar",
+    "country": "RU",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p><img style=\"max-width: 100%\" width=\"679\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-RU-05_fig-28-1.svg\"></p>\n<p>Sebuah segitiga bergerak di atas ban berjalan. Segitiga itu mempunyai titik (poros) putar yang ditandai bulatan kecil. Tiga titik sudut segitiga, hanya satu yang posisinya lebih jauh ke poros. Jika segitiga berputar 120 derajat, salah satu titik sudut segitiga posisinya selalu di atas poros. Ada sejumlah batang di atas ban berjalan. Ada dua jenis batang:</p>\n<p>● Batang yang panjang, selalu memutar segitiga sebesar 120 derajat berlawanan arah jarum jam</p>\n<p>● Batang yang pendek hanya akan memutar segitiga jika titik sudut segitiga yang terjauh dari titik poros sedang berada di atas</p>\n<p>Bob merancang proses yang menggunakan segitiga dan batang seperti yang ditunjukkan di atas. Dia ingin agar segitiga yang masuk ban berjalan dalam berbagai orientasi untuk diatur menjadi orientasi yang sama di akhir ban berjalan. Bob ingin Anda menemukan urutan batang yang mampu membuat segitiga yang awalnya dengan orientasi apa pun, akan berputar dan berakhir dengan orientasi yang selalu sama di akhir ban berjalan. Bob tidak peduli dengan orientasi akhir segitiga, asalkan segitiga selalu berorientasi sama.</p>"
+    },
+    "question": {
+        "content": "<p>Urutan yang mana akan menghasilkan sesuai harapan Bob?</p>",
+        "options": [
+            {
+                "id": "2019-RU-05-choice-1",
+                "content": "Pendek, Panjang, Pendek, Panjang"
+            },
+            {
+                "id": "2019-RU-05-choice-2",
+                "content": "Panjang, Pendek, Panjang, Pendek"
+            },
+            {
+                "id": "2019-RU-05-choice-3",
+                "content": "Pendek, Panjang, Panjang, Pendek"
+            },
+            {
+                "id": "2019-RU-05-choice-4",
+                "content": "Panjang, Pendek, Pendek, Panjang"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-RU-05-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah <strong>c)</strong> Pendek, Panjang, Panjang, Pendek Untuk memeriksa bahwa posisi pendek, panjang, panjang, posisi pendek mengarah pada rotasi akhir yang sama, mari kita periksa semua rotasi awal: Semua variasi lain mengarah pada rotasi akhir yang berbeda.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Tugas ini mengenai mesin berkeadaan terbatas (<i>finite-state machine</i>) seperti yang ditunjukkan di sini: Mesin ini memiliki tiga keadaan, di mana titik paling jauh dari poros adalah: ATAS (UP), KIRI (LEFT), atau KANAN (RIGHT). Ada dua operator transisi: tangan pendek (<i>shorthand</i>) dan tangan panjang (long hand). Dari setiap keadaan, segitiga dapat melompat ke keadaan lain melalui sebuah transisi. Dalam tugas ini, kita harus menemukan urutan transisi yang selalu menghasilkan keadaan akhir yang sama, tidak peduli keadaan awalnya. Jadi, kita diminta untuk menghasilkan sebuah urutan reset. Ini adalah tugas yang cukup umum dalam Ilmu Komputer.</p>\n<p>Di bawah ini adalah tautan ke situasi serupa yang melibatkan teks daripada segitiga! Synchronizing words dalam finite automata.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2019-RU-05",
+        "pdf": "app/assets/pdfs/penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "first_page": 28,
+        "last_page": 29,
+        "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

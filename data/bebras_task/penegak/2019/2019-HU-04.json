@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-HU-04",
+    "title": "Ilmuwan di Laboratorium",
+    "country": "HU",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Tiga orang Ilmuwan Charli (C), Paula (P), dan Bary (B), mula-mula hanya mempunyai 4 (empat) jenis</p>\n<p><img style=\"max-width: 100%\" width=\"309\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-1.svg\"></p>\n<p>Mereka ingin membentuk sebuah bahan kimia baru, yaitu <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-2.svg\" height=\"44\" style=\"vertical-align: middle\"></p>\n<p>Setiap ilmuwan bekerja selama dua hari. Setiap harinya, hanya satu ilmuwan yang bekerja dan hanya bisa menghasilkan salah satu proses saja. Satu proses artinya adalah mencampurkan dua zat kimia untuk membentuk zat kimia baru, yang bisa dipakai untuk proses berikutnya. Setiap ilmuwan hanya dapat melakukan dua proses seperti ditunjukkan pada gambar:</p>\n<p><img style=\"max-width: 100%\" width=\"681\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Urutan huruf inisial Ilmuwan mana yang menunjukkan urutan mereka bekerja, yang tidak memungkinkan menghasilkan produk akhir  <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-4.svg\" height=\"44\" style=\"vertical-align: middle\"></p>",
+        "options": [
+            {
+                "id": "2019-HU-04-choice-1",
+                "content": "C P B P C B"
+            },
+            {
+                "id": "2019-HU-04-choice-2",
+                "content": "P P C C B B"
+            },
+            {
+                "id": "2019-HU-04-choice-3",
+                "content": "C P B C P B"
+            },
+            {
+                "id": "2019-HU-04-choice-4",
+                "content": "P B P C C B"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-HU-04-choice-3"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang tepat adalah: c)</strong>   C P B C P B</p>\n<p>Karena ini adalah proses keduanya yang menciptakan produk akhir, B (Ahli Biologi Bary) harus menjadi orang terakhir dalam urutan. Agar dapat menciptakan produk akhir menggunakan operasinya yang kedua, dia memerlukan: <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-5.svg\" height=\"35\" style=\"vertical-align: middle\"> Untuk menghasilkan lingkaran hitam <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-6.svg\" height=\"33\" style=\"vertical-align: middle\">, C (Ahli Kimia Carli) perlu memiliki akses ke <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-HU-04_fig-21-7.svg\" height=\"23\" style=\"vertical-align: middle\"> dan harus pergi ke laboratorium setelah P (Ahli Fisika Paula). C juga harus melakukan operasi pertamanya</p>\n<p>sebelum operasi keduanya. Untuk melakukan operasi pertamanya, B (Ahli Biologi Bary) membutuhkan P untuk melakukan operasi pertamanya.</p>\n<p>Pada jawaban C, P pertama dalam urutan hanya dapat menciptakan salah satu bahan kimia yang diperlukan untuk melakukan dua operasi berikutnya. Salah satunya pasti gagal. Urutan C P B C P B tidak akan berhasil menciptakan produk akhir.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Dalam Ilmu Komputer dan pemrograman, kita memiliki proses di mana kita menggunakan masukan dan menciptakan keluaran. Penting untuk dipahami bahwa kita tidak dapat memulai sebuah proses jika masukan yang dibutuhkan, yang diperoleh dari keluaran proses sebelumnya, tidak tersedia. Programer harus mengorganisir tugas-tugas kecil untuk memastikan keluaran yang dibutuhkan dari proses sebelumnya sudah tersedia. Seorang programer yang baik harus mampu mengantrikan proses dengan tepat.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2019-HU-04",
+        "pdf": "app/assets/pdfs/penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "first_page": 21,
+        "last_page": 22,
+        "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        ]
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-TW-02",
+    "title": "Kereta Api di Kota Bebras",
+    "country": "TW",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Di kota Bebras, ada 4 jalur kereta api dimulai dari stasiun (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-02_fig-27-1.svg\" height=\"16\" style=\"vertical-align: middle\">)  A, B, C, and D. Ada juga 3 stasiun transit (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-02_fig-27-2.svg\" height=\"16\" style=\"vertical-align: middle\">) T1, T2, dan T3 yang memungkinkan penumpang pindah jalur.</p>\n<p><img style=\"max-width: 100%\" width=\"387\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-02_fig-27-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Bebras Jojo akan pergi ke Zoo. Ia berganti kereta hanya sekali saja. Dari stasiun pemberangkatan mana ia berangkat?</p>",
+        "options": [
+            {
+                "id": "2018-TW-02-choice-1",
+                "content": "A"
+            },
+            {
+                "id": "2018-TW-02-choice-2",
+                "content": "B"
+            },
+            {
+                "id": "2018-TW-02-choice-3",
+                "content": "C"
+            },
+            {
+                "id": "2018-TW-02-choice-4",
+                "content": "D"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-TW-02-choice-4"
+        ],
+        "explanation": {
+            "content": "<p><strong>Jawaban yang benar:  </strong>D</p>\n<p><img style=\"max-width: 100%\" width=\"232\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-02_fig-27-4.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"162\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2018/2018-TW-02_fig-27-5.svg\"></p>\n<p>Tidak diperlukan transfer jika John mulai di Jalur A. Diperlukan 2 transfer (T3 lalu T1) jika Jojo memulai pada Jalur B. Diperlukan 2 transfer (T2 lalu T1) jika Jojo memulai pada Jalur C. Hanya 1 transfer (T1) yang diperlukan jika Jojo mulai di Jalur D.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Graf dapat digunakan untuk mewakili hubungan antar objek. Ini adalah metode untuk mewakili koneksi data dengan bantuan simpul dan garis penghubung. Graf juga memudahkan untuk menggambarkan hubungan antara hal-hal, orang atau konsep. Peta rute jalur bus atau kereta api adalah versi graf yang sangat jelas untuk dimengerti.</p>\n<p>Ada banyak contoh kehidupan nyata dengan aplikasi graf, seperti menghubungkan dengan teman di jaringan sosial, menggunakan peta untuk menemukan rute terpendek, menunjukkan rekomendasi di situs belanja, dan sebagainya. Oleh karena itu, mentransfer situasi kehidupan nyata ke dalam graf (atau sebaliknya) adalah keterampilan penting dalam informatika.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2018-TW-02",
+        "pdf": "app/assets/pdfs/penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+        "first_page": 27,
+        "last_page": 28,
+        "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

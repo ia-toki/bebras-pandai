@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-HU-01",
+    "title": "Bermain Batu",
+    "country": "HU",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Hansel dan Gretel sedang bermain sebuah permainan menggunakan 3 batu hitam dan 7 batu putih. Pada setiap giliran, pemain dapat mengambil 1 atau 2 batu hitam, atau 1 atau 2 atau 3 batu putih. Pemain yang mengambil batu terakhir dari warna apa pun memenangkan permainan.</p>\n<p><img style=\"max-width: 100%\" width=\"540\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-HU-01_fig-20-1.svg\"></p>\n<p>Gretel bermain pada giliran pertama.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyak batu yang diambilnya saat pertama bermain agar ia pasti menang?</p>",
+        "options": [
+            {
+                "id": "2020-HU-01-choice-1",
+                "content": "1 batu putih"
+            },
+            {
+                "id": "2020-HU-01-choice-2",
+                "content": "2 batu hitam"
+            },
+            {
+                "id": "2020-HU-01-choice-3",
+                "content": "3 batu putih"
+            },
+            {
+                "id": "2020-HU-01-choice-4",
+                "content": "tidak peduli berapapun batu"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-HU-01-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p><strong>Penjelasan</strong>: Untuk 3 batu hitam, jika Gretel mengeluarkan 1 atau 2 batu, maka Hansel dapat mengeluarkan batu yang tersisa (yaitu jika Gretel mengeluarkan 1 batu hitam, Hansel dapat mengeluarkan 2 batu, dan sebaliknya). Ini membuat Hansel menjadi pemain terakhir yang mengeluarkan batu. Jadi, strategi menang dalam warna hitam adalah meninggalkan 3 batu.</p>\n<p>Untuk batu putih, pemain hanya bisa mengeluarkan 1, 2, atau 3 batu. Dengan kelompok 4 batu putih, pemain kedua akan selalu dapat menghapus batu yang tersisa (yaitu jika 1 batu putih dihilangkan, pemain lain dapat menghapus 3 batu, dan seterusnya). Strategi kemenangan dalam warna putih adalah meninggalkan 4 batu.</p>\n<p>Agar Gretel menang, dia harus meninggalkan 3 batu hitam dan 4 batu putih. Ini hanya mungkin dengan menghilangkan 3 batu putih pada langkah pertama. Jika Gretel gagal menerapkan strategi pada langkah pertamanya, Hansel dapat mencuri strateginya, sehingga opsi lain tidak akan menjadi langkah kemenangan bagi Gretel.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-HU-01",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 20,
+        "last_page": 20,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

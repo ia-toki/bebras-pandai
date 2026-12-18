@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CA-04",
+    "title": "Buku Perpustakaan",
+    "country": "CA",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Perpustakaan Kota Bebras hanya memiliki sedikit tumpukan buku. Ketika berang-berang meminjam sebuah buku, pustakawan mencatat nama berang-berang itu dan mengambil buku itu dari atas tumpukan. Ketika berang-berang mengembalikan sebuah buku, pustakawan mencatat nama berang-berang itu dan meletakkan buku yang dikembalikan itu di atas tumpukan.</p>\n<p><img style=\"max-width: 100%\" width=\"712\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-CA-04_fig-32-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Buku apa yang dipinjam Cato?</p>",
+        "options": [
+            {
+                "id": "2020-CA-04-choice-1",
+                "content": "Buku yang dikembalikan oleh Marta"
+            },
+            {
+                "id": "2020-CA-04-choice-2",
+                "content": "The Hobbit"
+            },
+            {
+                "id": "2020-CA-04-choice-3",
+                "content": "Curious George"
+            },
+            {
+                "id": "2020-CA-04-choice-4",
+                "content": "Go, Dog, Go!"
+            },
+            {
+                "id": "2020-CA-04-choice-5",
+                "content": "Charlotte’s Web"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CA-04-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C Ketika Cato meminjam bukunya, dia memilih buku teratas. Buku tersebut adalah buku terakhir yang dikembalikan, jadi buku Felix. Alba dan Felix mulai meminjam, Alba mengambil Charlotte&#x27;s Web dari atas, Felix kemudian mengambil Curious George dari atas. Jadi Cato meminjam Curious George.</p>\n<p>Sangat menarik untuk diperhatikan bahwa, untuk menyelesaikan tugas, kita hanya perlu mempertimbangkan peminjaman dan pengembalian minggu ini: kita tidak perlu mempertimbangkan buku mana yang dikembalikan Alba atau buku mana yang dipinjam Marta.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-CA-04",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 32,
+        "last_page": 32,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

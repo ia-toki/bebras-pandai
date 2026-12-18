@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CH-07",
+    "title": "Pintar Menukar Barang",
+    "country": "CH",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Pintar si Berang-berang membutuhkan sebuah pohon cemara <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-1.svg\" height=\"28\" style=\"vertical-align: middle\">untuk membangun bendungan di sungai. Tapi ia hanya punya sebuah wortel <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-2.svg\" height=\"39\" style=\"vertical-align: middle\"> . Untungnya, ada pasar yang hari ini sedang menerima “tukar barang”. Pintar berharap bahwa wortelnya <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-3.svg\" height=\"39\" style=\"vertical-align: middle\"> akan dapat ditukar dengan pohon cemara <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-4.svg\" height=\"36\" style=\"vertical-align: middle\">. Penukaran barang hari ini diberikan pada tabel ini (dengan → artinya &quot;ditukar menjadi&quot;).</p>\n<p><img style=\"max-width: 100%\" width=\"603\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-5.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Tentukan urutan ruangan yang harus dilalui si Pintar, untuk mendapat sebuah pohon cemara <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-6.svg\" height=\"36\" style=\"vertical-align: middle\">?</p>",
+        "options": [
+            {
+                "id": "2020-CH-07-choice-1",
+                "content": "DGE"
+            },
+            {
+                "id": "2020-CH-07-choice-2",
+                "content": "GGE"
+            },
+            {
+                "id": "2020-CH-07-choice-3",
+                "content": "AGE"
+            },
+            {
+                "id": "2020-CH-07-choice-4",
+                "content": "DBC"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CH-07-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>A. DGE</p>\n<p>Pada ruang-D, berang-berang menukar wortel <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-7.svg\" height=\"34\" style=\"vertical-align: middle\"> dengan es krim <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-8.svg\" height=\"56\" style=\"vertical-align: middle\">. Setelah itu, ia pindah ke ruang-G dan menukar es krim dengan cincin <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-9.svg\" height=\"41\" style=\"vertical-align: middle\">. Akhirnya, berang-berang pindah ke ruang-E untuk menukar cincin dengan pohon cemara <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-15-10.svg\" height=\"42\" style=\"vertical-align: middle\"></p>\n<p><img style=\"max-width: 100%\" width=\"293\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-11.svg\"></p>\n<p>Saat berang-berang mencari ruang yang tepat untuk bertransaksi, ada dua strategi yang dapat diterapkan. Strategi pertama cukup panjang. Berang-berang akan menandai lima ruang (A, D, E, G and H) yang dapat melayani transaksi penukaran wortel <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-12.svg\" height=\"34\" style=\"vertical-align: middle\"> dengan enam barang. Setelah itu semua kemungkinan yang terjadi harus dipertimbangkan. Strategi ini dapat menghasilkan siklus tanpa akhir jika tidak ada kondisi keluar yang tersedia. Satu situasi yang mungkin terjadi, diilustrasikan sebagai berikut.</p>\n<p>1. Ruang A (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-13.svg\" height=\"34\" style=\"vertical-align: middle\"> ➜ )</p>\n<p><img style=\"max-width: 100%\" width=\"48\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-14.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"48\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-15.svg\"></p>\n<p>2. Ruang B ( ➜ )</p>\n<p><img style=\"max-width: 100%\" width=\"48\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-16.svg\"></p>\n<p>3. Ruang H ( ➜ )</p>\n<p>4. Ruang B (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-17.svg\" height=\"22\" style=\"vertical-align: middle\"> ➜ ) – <i>berulang!</i></p>\n<p>Strategi kedua lebih pendek alurnya, berbasis pada prinsip “kebalikan”. Mulai dari Ruang-E yang memungkinkan berang-berang mendapatkan pohon cemara<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-18.svg\" height=\"42\" style=\"vertical-align: middle\">. Pohon cemara dapat diperoleh apabila menukarnya dengan sebuah cincin <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-19.svg\" height=\"41\" style=\"vertical-align: middle\">. Kita dapat lihat bahwa cincin dapat diperoleh di Ruang-G menggunakan alat penukar es krim <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-20.svg\" height=\"56\" style=\"vertical-align: middle\"> . Pada langkah terakhir, kita analisis, cara untuk mendapatkan es krim. Hal ini dapat dilakukan di Ruang-B dengan alat penukarnya cincin <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-21.svg\" height=\"41\" style=\"vertical-align: middle\"> atau di Ruang-D dengan alat penukarnya wortel <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-22.svg\" height=\"34\" style=\"vertical-align: middle\">. Karena berang-berang hanya memiliki wortel, maka ruang-D adalah ruang yang tepat. Jadi, ini proses mendapatkan yang dibutuhkan, yaitu arah untuk dapat menukar wortel <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-23.svg\" height=\"34\" style=\"vertical-align: middle\"> dengan pohon cemara <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-16-24.svg\" height=\"42\" style=\"vertical-align: middle\">.</p>\n<p><img style=\"max-width: 100%\" width=\"375\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-17-25.svg\"></p>\n<p>Struktur jalur pada tabel dapat dipresentasikan dalam bentuk diagram graph. Setiap simpul merepresentasikan objek penukaran dan setiap sisi mewakili ruangan yang dikunjungi. Representasi visual ini memudahkan pemahaman penelusuran dari pertukaran wortel <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-17-26.svg\" height=\"34\" style=\"vertical-align: middle\"> menjadi pohon cemara <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2020/2020-CH-07_fig-17-27.svg\" height=\"42\" style=\"vertical-align: middle\">. Kesimpulannya, jalur DGE adalah solusi.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "2020-CH-07",
+        "pdf": "app/assets/pdfs/penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+        "first_page": 15,
+        "last_page": 17,
+        "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

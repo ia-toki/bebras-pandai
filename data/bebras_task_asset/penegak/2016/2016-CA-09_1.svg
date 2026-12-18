@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1208" height="172" viewBox="0 0 1208 172">
+  <g fill="none" stroke="#111" stroke-width="3.8">
+    <rect x="14" y="15" width="70" height="64"/>
+    <path d="M100 66H138M132.05 59L138 66L132.05 73" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M202 13L239 79H165Z"/>
+    <path d="M288.5 13L326 79H251Z"/>
+    <path d="M354 66H392M386.05 59L392 66L386.05 73" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="407" y="15" width="71" height="64"/>
+    <path d="M527 13L564 79H490Z"/>
+    <rect x="577" y="15" width="70" height="64"/>
+    <rect x="659" y="15" width="71" height="64"/>
+    <path d="M779 13L816 79H742Z"/>
+    <rect x="828" y="15" width="71" height="64"/>
+    <path d="M914 66H952M946.05 59L952 66L946.05 73" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M52 90L89 157H15Z"/>
+    <path d="M138 90L175 157H101Z"/>
+    <rect x="187" y="93" width="71" height="63"/>
+    <path d="M307.5 90L344 157H271Z"/>
+    <rect x="357" y="93" width="71" height="63"/>
+    <path d="M477 90L514 157H440Z"/>
+    <path d="M564 90L601 157H527Z"/>
+    <path d="M651 90L688 157H614Z"/>
+    <path d="M738.5 90L775 157H702Z"/>
+    <rect x="787" y="93" width="71" height="64"/>
+    <path d="M907 90L944 157H870Z"/>
+    <rect x="957" y="93" width="70" height="64"/>
+    <path d="M1066 90L1102 157H1030Z"/>
+    <path d="M1152 90L1189 157H1115Z"/>
+  </g>
+</svg>

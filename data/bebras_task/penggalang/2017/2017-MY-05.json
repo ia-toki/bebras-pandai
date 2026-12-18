@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-MY-05",
+    "title": "Memindahkan Dadu",
+    "country": "MY",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Jack si berang-berang menggulirkan sebuah dadu sepanjang jalan tanpa pengeseran. Untuk memindahkan dadu dari satu petak ke petak berikutnya, Jack memutar dadu sepanjang pinggir yang ada di perbatasan antara dua petak. Dia melakukannya 7 kali sampai dadu mencapai petak berisi bulatan putih di sebelah kanan.</p>\n<p><img style=\"max-width: 100%\" width=\"305\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2017/2017-MY-05_fig-25-1.svg\"></p>\n<p>Perhatikan bahwa banyaknya titik di sisi kebalikan sebuah dadu selalu 7 (1 berlawanan dengan 6; 2 berlawanan dengan 5; 3 berlawanan dengan 4). Pada mulanya, sisi dengan 1 titik (berlawanan dengan sisi 6) ada di dasar dadu, seperti ditunjukkan pada gambar. Setelah memutar dadu sekali ke petak kedua, sisi dengan 2 titik (berlawanan dengan 5) akan berada di dasar dadu.</p>"
+    },
+    "question": {
+        "content": "<p>Sisi dadu dengan berapa titik ada di dasar dadu saat dadu mencapai petak hijau di ujung?</p>",
+        "options": [
+            {
+                "id": "2017-MY-05-choice-1",
+                "content": "4"
+            },
+            {
+                "id": "2017-MY-05-choice-2",
+                "content": "5"
+            },
+            {
+                "id": "2017-MY-05-choice-3",
+                "content": "2"
+            },
+            {
+                "id": "2017-MY-05-choice-4",
+                "content": "6"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-MY-05-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah a) 4.</p>\n<p>Salah satu cara untuk memecahkan tantangan ini adalah dengan mengamati posisi semua sisi dadu saat dadu itu berputar. Tapi sebaliknya, kita dapat mengurangi kompleksitasnya dengan mengamati 3 sisi saja, karena 3 sisi yang lainnya bisa ditentukan berdasarkan sisi yang berlawanan dengannya.</p>\n<p>Misalnya, pertama-tama kita dapat mencatat posisi awal dadu dengan sisi 3, 5, dan 6 yang berada di posisi kanan, depan dan atas. Kita terus mengamati posisi ketiga sisi ini saat dadu berputar, selangkah demi selangkah sampai ke petak terakhir. Setelah dadu selesai bergerak, kita bisa tahu sisi mana yang berada di bawah.</p>\n<p><img style=\"max-width: 100%\" width=\"659\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2017/2017-MY-05_fig-25-2.svg\"></p>\n<p>Jadi sisi yang menghadap ke bawah di petak trakhir adalah 4, karena sisi 3 berada di sebelah atas.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Ini adalah contoh pemecahan masalah dengan mengamati hanya sebagian informasi di setiap tahap. <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2017/2017-MY-05_fig-26-3.svg\" height=\"23\" style=\"vertical-align: middle\">Metode ini dapat mengurangi kerumitan dan penggunaan memori. Komputer sering diprogram seperti</p>\n<p>Salah satu alternatif dari metode ini adalah melacak jumlah titik di bagian bawah setelah setiap langkah. Tetapi jauh lebih sulit. Untuk beberapa putaran pertama, itu masih mudah. Tetapi setelah beberapa langkah, kita akan mengalami kesulitan karena beberapa angka tidak dapat dilihat. Selanjutnya, jika kita memprogram dua metode ini di komputer, kita akan melihat bahwa metode pertama, seperti yang ditunjukkan dalam jawaban, lebih cepat.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid",
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "I-2017-MY-05",
+        "pdf": "app/assets/pdfs/penggalang/2017/BukuBebras2017_SMP.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMP.pdf",
+        "first_page": 25,
+        "last_page": 26,
+        "sha256": "f39903c100b5c84e5aa756be8815cd68fce6837891393d804653bf3a069ba976",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

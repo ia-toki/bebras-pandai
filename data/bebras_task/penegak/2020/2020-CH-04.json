@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-CH-04",
+    "title": "Pohon Sudoku",
+    "country": "CH",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebras si berang-berang membagi ladangnya menjadi 16 petak dengan aturan 4x4 petak dan setiap petak ditanami 1 pohon. Pohon-pohon itu mempunyai tinggi yang berbeda-beda:1 (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-12-1.svg\" height=\"22\" style=\"vertical-align: middle\">), 2 (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-12-2.svg\" height=\"29\" style=\"vertical-align: middle\">), 3 (<img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-12-3.svg\" height=\"37\" style=\"vertical-align: middle\">), dan 4 ( <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-12-4.svg\" height=\"49\" style=\"vertical-align: middle\">) di setiap petak dengan aturan sebagai berikut:</p>\n<p>● setiap baris (garis horizontal) berisi satu pohon dari setiap ketinggian.</p>\n<p>● setiap kolom (garis vertikal) berisi satu pohon dari setiap ketinggian.</p>\n<p>Jika berang-berang mengamati pepohonan dalam satu baris (lihat gambar) mereka tidak dapat melihat pepohonan yang tersembunyi di balik pohon yang lebih tinggi. Pada akhir setiap baris dan kolom dari lapangan 4 x 4 tersebut, berang-berang memasang papan tanda dan menuliskan di atasnya jumlah pohon yang terlihat dari posisi tersebut. Kubko telah menuliskan angka-angka pada papan tanda dengan benar tetapi dia menempatkan beberapa pohon di petak yang salah.</p>\n<p><img style=\"max-width: 100%\" width=\"473\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-12-5.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Posisi yang mana yang mempunyai pohon yang salah?</p>\n<p><strong>Catatan</strong>: Posisi kotak dinyatakan sebagai (b, k), dengan b adalah nomor baris dari bawah ke atas: 1, 2, 3, 4, dan k adalah nomor kolom dari kiri ke kanan: 1, 2, 3, 4.</p>\n<p><img style=\"max-width: 100%\" width=\"376\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-12-6.svg\"></p>",
+        "options": [
+            {
+                "id": "2020-CH-04-choice-1",
+                "content": "(2, 1) dan (2, 4)"
+            },
+            {
+                "id": "2020-CH-04-choice-2",
+                "content": "(2, 2), (2, 4), (4, 3) dan (4, 2)"
+            },
+            {
+                "id": "2020-CH-04-choice-3",
+                "content": "(1, 1), (1, 3), (4, 1), (4, 3)"
+            },
+            {
+                "id": "2020-CH-04-choice-4",
+                "content": "Seluruh baris pertama."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-CH-04-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Agar posisi pohon sesuai dengan angka pada masing-masing tanda, langkah pertama adalah identifikasi tanda mana saja yang sudah sesuai dengan banyaknya pohon yang terlihat. Tanda dan banyaknya pohon yang terlihat yang sudah sesuai adalah baris 2 dan 3 serta kolom 2 dan 4. Artinya baris 2 dan 3 serta kolom 2 dan 4 tidak perlu mengalami perubahan.</p>\n<p>Identifikasi posisi yang merupakan irisan baris dan kolom yang perlu diubah (diwarnai dengan merah pada gambar di bawah). Posisi yang perlu diubah (salah) adalah posisi pada (1,1), (1,3), (4,1), dan (4,3).</p>\n<p><img style=\"max-width: 100%\" width=\"325\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2020/2020-CH-04_fig-13-7.svg\"></p>\n<p><strong>Kata Penting dan Istilah </strong></p>\n<p>• Baris: deretan data yang disusun horisontal</p>\n<p>• Kolom: deretan data yang disusun vertikal</p>\n<p>• Sudoku: permainan menyusun angka kombinatorial berbasis logika</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-CH-04",
+        "pdf": "app/assets/pdfs/penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+        "first_page": 12,
+        "last_page": 13,
+        "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

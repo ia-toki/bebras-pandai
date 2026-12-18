@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-CZ-01",
+    "title": "Medical Labs",
+    "country": "CZ",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Sebuah alat untuk melakukan diagnosa harus menggoncang spesimen secara berulang-ulang. Alat ini bekerja berdasarkan sebuah program komputer, yang ditulis dalam beberapa baris yang diberi nomor. Alat membaca program baris demi baris, dan mengeksekusinya segera setelah membaca. Jika baris mengandung perintah <strong>go to X,</strong> maka alat akan langsung ke baris X dan meneruskan membaca serta mengeksekusinya Program mampu untuk:</p>\n<p>- menyimpan sebuah nilai bilangan dalam lokasi A dengan instruksi “<strong>set</strong>”,</p>\n<p>- menambahkan 1 pada nilai yang disimpan pada lokasi A dengan instruksi “<strong>add</strong>”,</p>\n<p>- dan membandingkan nilai A dengan sebuah bilangan lain (<strong>=</strong>, <strong>&lt;</strong>,  <strong>≤</strong>, <strong>&gt;</strong>,   <strong>≥</strong>,   <strong>≠</strong>).</p>"
+    },
+    "question": {
+        "content": "<p>Berapa kali alat akan menggoncang spesimen jika prosedurnya ditulis dengan program sebagai berikut:</p>\n<p>1. set A to 0</p>\n<p>2. add 1 to A</p>\n<p>3. go to 6</p>\n<p>4. jika A = 60 go to 8</p>\n<p>5. set A to 0</p>\n<p>6. add 1 to A</p>\n<p>7. go to 2</p>\n<p>8. ulangi A kali menggoncang spesimen</p>\n<p>9. stop</p>",
+        "options": [
+            {
+                "id": "2018-CZ-01-choice-1",
+                "content": "Spesimen digoncang dua kali."
+            },
+            {
+                "id": "2018-CZ-01-choice-2",
+                "content": "Spesimen digoncang satu kali."
+            },
+            {
+                "id": "2018-CZ-01-choice-3",
+                "content": "Spesimen digoncang 60 kali."
+            },
+            {
+                "id": "2018-CZ-01-choice-4",
+                "content": "Prosedur tidak akan pernah berhenti dan tidak pernah mengguncang spesimen."
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-CZ-01-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah D. Prosedur tidak akan pernah berhenti dan tidak pernah mengguncang spesimen.</p>\n<p>Program ini selalu memerintah untuk melompat dari baris 3 ke 6 dan dari baris 7 ke 2. Kecuali pada awalnya, program hanya mengunjungi baris No. 2, 3, 6, 7. Instruksi untuk menggoyang spesimen ada di baris No. 8, yang tidak pernah dikunjungi. Ini berarti perangkat tidak akan pernah mengguncang apa pun sesuai dengan program, jadi jawaban yang benar adalah d). Selain itu, instruksi pada saluran No. 9 tidak pernah dieksekusi, sehingga program berlanjut selamanya.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Bahasa pemrograman pertama, yang dikembangkan pada tahun ‘40-an dan &#x27;50 -an, seperti yang nampak di tugas ini disebut bahasa rakitan. Baris program diberi nomor dan perintah khusus, yang dikenal sebagai instruksi, digunakan untuk melompat ke baris yang berbeda dari yang berikutnya. Sangat sulit untuk membaca program-program ini dan menemukan kesalahan tetapi mudah membuatnya. Bahasa pemrograman seperti itu rawan kesalahan sehingga bahasa pemrograman yang lebih modern dikembangkan mulai tahun 50-an. Bahasa-bahasa modern ini tidak berorientasi pada garis, melainkan mengandung struktur seperti loop, prosedur dan pilihan. https://homepages.cwi.nl/~storm/teaching/reader/Dijkstra68.pdf</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-CZ-01",
+        "pdf": "app/assets/pdfs/penegak/2018/BukuBebras2018 SMA v.5.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+        "first_page": 41,
+        "last_page": 42,
+        "sha256": "a458acb21ac5f65dfa25a17701bd25bf3a47903615f730e709055332391d4ea2",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

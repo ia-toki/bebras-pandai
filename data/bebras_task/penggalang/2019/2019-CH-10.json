@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-CH-10",
+    "title": "Pesan Nenek Moyang",
+    "country": "CH",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Berang-berang si Pintar menemukan sebuah pohon tua yang berlubang. Ternyata, ada pesan rahasia yang diukir pada dinding lubang pohon tersebut. Ternyata, itu adalah kode yang ditulis nenek moyang saat masih hidup di celah tersebut.</p>\n<p><img style=\"max-width: 100%\" width=\"418\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-CH-10_fig-44-1.svg\"></p>\n<p>Setelah berpikir cukup lama, ia menemukan kunci rahasianya: sebuah huruf abjad adalah kombinasi dari simbol pada judul baris dan kolomnya. Misalnya:  huruf H dikode sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"559\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-CH-10_fig-44-2.svg\"></p>\n<p>Si Pintar menemukan pesan sebagai berikut:</p>\n<p><img style=\"max-width: 100%\" width=\"615\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-CH-10_fig-44-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Pesan apa yang ditulis nenek moyang?</p>",
+        "options": [
+            {
+                "id": "2019-CH-10-choice-1",
+                "content": "LOVEWATER"
+            },
+            {
+                "id": "2019-CH-10-choice-2",
+                "content": "SLEEPDAYS"
+            },
+            {
+                "id": "2019-CH-10-choice-3",
+                "content": "LOVEMYSUN"
+            },
+            {
+                "id": "2019-CH-10-choice-4",
+                "content": "CAREFORME"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-CH-10-choice-1"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah A) LOVEWATER. Pada awalnya, kita memeriksa apakah panjang dari pesan memberikan petunjuk. Namun semua solusi memiliki panjang yang sama.</p>\n<p>Dekode pada huruf pertama ditemukan simbol tersebut <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-CH-10_fig-45-4.svg\" height=\"60\" style=\"vertical-align: middle\">adalah &quot;L&quot;. Hal ini memberitahu kita bahwa opsi jawaban B dan D tidak mungkin. Sehingga jawaban A dan C masih memungkinkan. adalah &quot;L&quot;. Hal ini memberitahu kita bahwa opsi jawaban B dan D tidak mungkin. Sehingga jawaban A dan C masih memungkinkan. <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-CH-10_fig-45-5.svg\" height=\"60\" style=\"vertical-align: middle\">adalah &quot;W&quot;. Sehingga kita perlu mengecek apakah solusi A bernilai benar. Untuk meyakinkan bahwa A adalah solusi yang tepat, kita dekode simbol lain yaitu simbol terakhir. Simbol tersebut <img src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-CH-10_fig-45-6.svg\" height=\"60\" style=\"vertical-align: middle\">bernilai &quot;R&quot; sehingga kita dapat yakin bahwa A adalah jawaban yang tepat.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Keamanan data adalah isu besar dalam masyarakat masa kini. Salah satu metode untuk melindungi data dari orang yang tidak berwenang adalah dengan penyandian rahasia. Kriptologi dimulai pada 3500 tahun yang lalu dan salah satu metode awal yang dikembangkan adalah mengganti setiap huruf dengan huruf yang lain. Pada contoh ini, simbol baru dibuat untuk mengganti huruf alfabet, dengan cara ini seseorang dapat dengan mudah mengingat cara penyandian.</p>\n<p>Dalam persoalan ini jika tidak ada tabel yang mendeskripsikan pengkodean dan kita hanya diberikan simbol, membaca sandi simbol menjadi kata-kata akan menjadi lebih sulit. Kriptoanalis, seorang yang mencoba memecahkan kode, akan menggunakan teknik seperti analisis frekuensi dan pengenalan pola untuk menentukan pada arti dari simbol-simbol tersebut.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2019-CH-10",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 44,
+        "last_page": 45,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/3.0/"
+        ]
+    }
+}

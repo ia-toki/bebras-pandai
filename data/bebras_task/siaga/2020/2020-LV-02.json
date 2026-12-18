@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2020-LV-02",
+    "title": "Kalender",
+    "country": "LV",
+    "source": "Bebras Challenge 2020",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Sehari sebelum tiga hari yang lalu adalah hari sebelum Minggu.</p>\n<p><img style=\"max-width: 100%\" width=\"248\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2020/2020-LV-02_fig-33-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Besok hari apa?</p>",
+        "options": [
+            {
+                "id": "2020-LV-02-choice-1",
+                "content": "Minggu"
+            },
+            {
+                "id": "2020-LV-02-choice-2",
+                "content": "Rabu"
+            },
+            {
+                "id": "2020-LV-02-choice-3",
+                "content": "Kamis"
+            },
+            {
+                "id": "2020-LV-02-choice-4",
+                "content": "Senin"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2020-LV-02-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>C</p>\n<p>Sehari sebelum tiga hari yang lalu adalah empat hari yang lalu. Saat itu hari Sabtu (sebelum hari Minggu). Itu berarti bahwa hari ini adalah hari Rabu, dan besok adalah hari Kamis.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": ""
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "2020-LV-02",
+        "pdf": "app/assets/pdfs/siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+        "first_page": 33,
+        "last_page": 33,
+        "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

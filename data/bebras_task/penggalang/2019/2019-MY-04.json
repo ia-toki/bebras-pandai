@@ -1,0 +1,64 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-MY-04",
+    "title": "Menata Manik-Manik",
+    "country": "MY",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Perhatikan manik-manik yang terletak dalam tongkat A, B, dan C.</p>\n<p><img style=\"max-width: 100%\" width=\"388\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-MY-04_fig-22-1.svg\"></p>\n<p>Kita hanya dapat memindahkan satu manik-manik dari satu tongkat ke tongkat lainnya. Satu kali memindahkan dihitung sebagai 1 langkah.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa pemindahan yang dibutuhkan (yang paling minimum) untuk mengatur manik-manik pada gambar I di atas untuk menjadi seperti pada Gambar II?</p>",
+        "options": [
+            {
+                "id": "2019-MY-04-choice-1",
+                "content": "4"
+            },
+            {
+                "id": "2019-MY-04-choice-2",
+                "content": "5"
+            },
+            {
+                "id": "2019-MY-04-choice-3",
+                "content": "6"
+            },
+            {
+                "id": "2019-MY-04-choice-4",
+                "content": "7"
+            },
+            {
+                "id": "2019-MY-04-choice-5",
+                "content": "8"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-MY-04-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah: d) 7. Pada susunan yang diinginkan, manik-manik biru terletak paling bawah, maka 2 buah manik-manik kuning harus dipindahkan ke C (jika kita pindahkan ke B, manik-manik kuning akan menghalangi manik-manik biru.  Jumlah perpindahan: 2</p>\n<p>Kemudian, kita akan memindahkan manik-manik ke A sesuai urutan warna yang diinginkan: biru, kuning, kuning, biru, dan merah. Jumlah perpindahan: 5. Total perpindahan: 7</p>\n<p>Cara lain menyelesaikan soal ini adalah dengan cara terbalik. Karena manik-manik merah harus paling atas, maka harus dipindah ke C, berarti sudah pada posisi awalnya. Jumlah perpindahan:1</p>\n<p>Manik-manik biru yang kemudian paling atas dapat dipindahkan ke B, yaitu posisi asalnya. Jumlah perpindahan:1</p>\n<p>Manik-manik kuning semula pada A, dan manik-manik biru harus dipindahkan sebelumnya sehingga manik-manik kuning harus dipindahkan ke C untuk sementara (jika dipindahkan ke B, manik-manik kuning akan menghalangi biru). Jumlah perpindahan: 2</p>\n<p>Sekarang, manik-manik biru pada A dapat dipindah keB, dan kedua manik-manik kuning dapat dikembalikan ke A. Jumlah perpindahan: 3</p>\n<p>Total perpindahan: 7</p>\n<p><img style=\"max-width: 100%\" width=\"177\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-MY-04_fig-23-2.svg\"></p>\n<p><img style=\"max-width: 100%\" width=\"149\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penggalang/2019/2019-MY-04_fig-23-3.svg\"></p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Solusi dapat diperoleh dengan mudah dengan menganggap posisi target sebagai awal dan melakukan <i>backtracking</i>. Strategi “<i>brute force</i>” dengan mencoba satu per satu juga dapat menghasilkan solusi, yang biasanya dipakai dengan memanfaatkan kecepatan komputer (secara manual akan lama)</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-MY-04",
+        "pdf": "app/assets/pdfs/penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+        "first_page": 22,
+        "last_page": 23,
+        "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

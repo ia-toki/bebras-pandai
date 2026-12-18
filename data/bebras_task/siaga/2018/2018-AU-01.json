@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-AU-01",
+    "title": "Landak Etna",
+    "country": "AU",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Landak Etna (di pojok kiri bawah) ingin pergi ke bukit semut. Untuk pergi ke sana, ia harus mengumpulkan semut merah (yang pada gambar lebih besar). Bantulah Etna untuk menentukan jalannya dengan menyebutkan arahnya: Kanan (untuk ke kanan), Kiri (untuk ke kiri), Naik (untuk ke atas), Turun (untuk ke bawah).</p>\n<p><img style=\"max-width: 100%\" width=\"560\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-AU-01_fig-36-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Perintah mana yang harus diberikan kepada Bebras tersebut?</p>",
+        "options": [
+            {
+                "id": "2018-AU-01-choice-1",
+                "content": "Kanan, Naik, Kanan, Naik, Kanan, Naik, Kanan, Turun, Kanan, Turun, Kanan"
+            },
+            {
+                "id": "2018-AU-01-choice-2",
+                "content": "Kanan, Naik, Kanan, Turun, Kanan, Naik, Kanan"
+            },
+            {
+                "id": "2018-AU-01-choice-3",
+                "content": "Kanan, Naik, Kanan, Naik, Kiri, Turun, Kanan"
+            },
+            {
+                "id": "2018-AU-01-choice-4",
+                "content": "Kanan, Naik, Kanan, Turun, Kanan, Turun, Kanan"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-AU-01-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah B. Kanan, Naik, Kanan, Turun, Kanan, Naik, Kanan</p>\n<p>A. tidak mungkin benar karena melalui jalur ini tidak bisa mengumpulkan semua semut merah.</p>\n<p>B. Edna berjalan langsung dari titik awal. Ketika jalan lurus berakhir, dia berjalan, dan berjalan sepanjang jalan ke atas sebelum ke kanan. Ketika dia menangkap semut merah berikutnya, dia turun lagi sampai garis berakhir. Selanjutnya dia harus ke kanan, lalu ke atas, dan ketika dia mencapai semut merah dia harus berjalan ke kanan lagi.</p>\n<p>C. dan D.  tidak mungkin benar karena jalur yang dijelaskan tidak mengikuti garis semut dan aturan yang ditentukan.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Algoritma dan Programming Algoritma adalah urutan instruksi atau seperangkat aturan untuk menyelesaikan tugas.</p>\n<p>Data, Struktur Data dan Representasi Data dapat mengambil banyak bentuk, misalnya, gambar, teks atau angka. Ketika kita melihat data dalam pertanyaan ini, kita sedang mencari rangkaian gambar yang akan membantu dalam memecahkan masalah. Dengan mengidentifikasi gambar-gambar ini kami dapat membuat prediksi, membuat aturan, d l ik l h l bih</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2018-AU-01",
+        "pdf": "app/assets/pdfs/siaga/2018/BukuBebras2018 SD v.5 rev-1.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SD%20v.5%20rev-1.pdf",
+        "first_page": 36,
+        "last_page": 37,
+        "sha256": "d3baa85b98cb1e11112fd76f0e478fe19486b9ff5f94ccafb5adf70eb0357b53",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

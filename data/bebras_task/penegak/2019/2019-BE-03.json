@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-BE-03",
+    "title": "Pohon Willows dan Pohon Poplars",
+    "country": "BE",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebras mempunyai sebuah aplikasi yang mampu mendapatkan halaman-halaman web bergambarkan jenis-jenis pohon tertentu berdasarkan query yang diberikan.</p>\n<p><img style=\"max-width: 100%\" width=\"556\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-BE-03_fig-10-1.svg\"></p>\n<p>Aplikasi itu memungkinkan pencarian yang kompleks dengan mengetikkan pertanyaan (Query):</p>\n<p><img style=\"max-width: 100%\" width=\"568\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-BE-03_fig-10-2.svg\"></p>\n<p>Beberapa Contoh:</p>\n<p><img style=\"max-width: 100%\" width=\"655\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/penegak/2019/2019-BE-03_fig-10-3.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Pertanyaan mana yang akan memberikan jawaban tentang semua halaman web yang tentang willows, atau tentang Poplar.</p>",
+        "options": [
+            {
+                "id": "2019-BE-03-choice-1",
+                "content": "[willow] # [poplar]"
+            },
+            {
+                "id": "2019-BE-03-choice-2",
+                "content": "[[willow] # poplar] # [willow # [poplar]]"
+            },
+            {
+                "id": "2019-BE-03-choice-3",
+                "content": "[[willow] # [poplar]]"
+            },
+            {
+                "id": "2019-BE-03-choice-4",
+                "content": "[[willow] # [poplar]] # [willow # poplar]"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-BE-03-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah: c) [[willow] # [poplar]]</p>\n<p>Mengapa jawaban ini yang benar? Pertama-tama mari kita lihat jawaban A yang sedikit lebih sederhana: &#x27;[willow] # [poplar]&#x27;. Query ini meminta untuk menemukan semua halaman yang memenuhi &#x27;[willow]&#x27; <strong>dan</strong> &#x27;[poplar]&#x27;, dengan kata lain, semua halaman yang TIDAK berisi informasi tentang willow dan juga TIDAK berisi informasi tentang poplar - singkatnya: halaman yang tidak menyebutkan willow atau poplar. Jawaban ini salah, tapi justru merupakan negasi (kebalikan) dari apa yang dicari. Negasi dinyatakan dengan &#x27;[…]&#x27;. Jadi dengan menuliskan jawaban A di antara tanda kurung, kita mendapatkan jawabannya - dan itu adalah jawaban C.</p>\n<p>Query D dimulai dengan query C ditambah dengan persyaratan tambahan: &#x27;[willow # poplar]&#x27;. Query &#x27;[willow # poplar]&#x27; artinya bahwa halaman yang berisi informasi tentang willow dan poplar TIDAK boleh dilaporkan. Dengan kata lain: jawaban D menunjukkan apa yang dicari, kecuali halaman yang memiliki informasi tentang willow dan poplar. Jadi, query D akan mengarah ke halaman yang memiliki informasi tentang willow atau poplar, tetapi tidak keduanya.</p>\n<p>Query D dimulai dengan query C tetapi menambahkan persyaratan tambahan: &#x27;[willow # poplar]&#x27;. Permintaan &#x27;[willow # poplar]&#x27; menunjukkan bahwa halaman yang berisi informasi tentang kedua jenis pohon willow dan poplar seharusnya TIDAK dilaporkan. Dengan kata lain: jawaban D menampilkan apa yang Bebras cari, kecuali halaman-halaman yang memiliki informasi tentang kedua jenis pohon willow dan poplar. Jadi, permintaan D akan menghasilkan halaman-halaman yang berisi informasi tentang entah willow atau poplar, tetapi tidak keduanya.</p>\n<p>Untuk memahami apa yang dicari oleh query B, kita membaginya menjadi dua bagian. Bagian pertama &#x27;[[willow] # poplar]&#x27; menunjukkan bahwa kita tidak menginginkan halaman-halaman yang tentang poplar dan bukan tentang willow, dengan kata lain, jika halaman tersebut tentang poplar, maka halaman tersebut juga harus tentang willow. Begitu pula, bagian kedua &#x27;[willow # [poplar]]&#x27; menyatakan bahwa jika halaman tersebut berisi informasi tentang willow, maka halaman tersebut juga harus berisi informasi tentang poplar. Menggabungkan kedua persyaratan (= query B) akan menghasilkan halaman-halaman yang harus berisi tentang kedua willow dan poplar atau tidak mengandung informasi tentang keduanya sama sekali.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Seperti aplikasi pencarian imajiner, mesin pencari modern kita memungkinkan permintaan untuk digabungkan dalam beberapa cara - menggunakan NOT, AND, atau OR. Apa yang sebenarnya diinginkan oleh Bebras adalah mencari willow ATAU poplar, tetapi sayangnya tidak ada simbol &#x27;OR&#x27; dalam aplikasi pencarian miliknya.</p>\n<p>Tugas ini menunjukkan bahwa &#x27;OR&#x27; dapat diungkapkan dengan menggunakan kombinasi &#x27;NOT&#x27; dan &#x27;AND&#x27;, khususnya</p>\n<p>a OR b = NOT (NOT(a) AND NOT(b)) Logika mengetahui ini sebagai salah satu hukum De Morgan.</p>\n<p>Anda menggunakan banyak ungkapan logika saat pemrograman. Mengetahui beberapa hukum dasar seperti hukum De Morgan membuat lebih mudah untuk menulis dan memahami program-program kompleks.</p>\n<p>Kita harus berhati-hati tentang kata &#x27;OR&#x27; karena dapat memiliki arti yang berbeda. Salah satu jawaban yang salah - perintah D - menghasilkan apa yang kita sebut sebagai OR eksklusif (atau XOR): situs web tentang willow atau poplar, tetapi tidak keduanya. Ini adalah OR yang sering kita gunakan dalam kehidupan sehari-hari. Jika seseorang bertanya apakah Anda ingin makan kentang goreng atau pizza, biasanya Anda tidak menjawab bahwa Anda ingin makan keduanya.</p>\n<p>Perintah C menghasilkan OR inklusif: halaman tentang willow atau tentang poplar atau tentang keduanya.</p>\n<p>Catatan terakhir: Anda mungkin merasa aneh bahwa aplikasi pencarian menggunakan simbol &#x27;#&#x27; untuk AND - mungkin Anda mengharapkan kata &#x27;AND&#x27; atau simbol &#x27;&amp;&#x27; - dan tanda kurung siku untuk NOT. Bagi komputer ini tidak masalah, komputer hanya melakukan apa yang diprogram untuk dilakukan. Biasanya, para programmer akan memilih konvensi yang mudah dipahami manusia - untuk menghindari kebingungan - tetapi komputer tidak peduli sama sekali: bagi komputer, &#x27;#&#x27; sama seperti simbol lainnya.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "wide_figures": "scroll"
+    },
+    "source_pdf": {
+        "code": "2019-BE-03",
+        "pdf": "app/assets/pdfs/penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+        "first_page": 10,
+        "last_page": 12,
+        "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

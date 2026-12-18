@@ -1,0 +1,61 @@
+{
+    "_version_": "1.0.0",
+    "id": "2018-CA-02",
+    "title": "Pohon Dalam Lingkaran",
+    "country": "CA",
+    "source": "Bebras Challenge 2018",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Joni si berang-berang harus memasang tali pada sekumpulan pohon, sehingga tali mengenai batang bagian luar pohon sebanyak-banyaknya. Sebagai contoh, jika ada 6 pohon pada posisi seperti gambar berikut, maka Joni hanya dapat memasang tali pada 5 pohon.</p>\n<p><img style=\"max-width: 100%\" width=\"189\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-CA-02_fig-38-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Jika sekumpulan pohon yang ada adalah sebagai berikut, berapa pohon yang dapat dikenai tali dengan cara tersebut?</p>\n<p><img style=\"max-width: 100%\" width=\"225\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2018/2018-CA-02_fig-38-2.svg\"></p>",
+        "options": [
+            {
+                "id": "2018-CA-02-choice-1",
+                "content": "5"
+            },
+            {
+                "id": "2018-CA-02-choice-2",
+                "content": "7"
+            },
+            {
+                "id": "2018-CA-02-choice-3",
+                "content": "4"
+            },
+            {
+                "id": "2018-CA-02-choice-4",
+                "content": "6"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2018-CA-02-choice-4"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang benar adalah d) 6.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Masalah ini dikenal sebagai menentukan <i>“convex hull”</i> (cangkang cembung) dari sekumpulan titik. Salah satu caranya adalah dengan mencari poligon dengan area terkecil yang berisi semua titik dalam himpunan titik tersebut. Kata <i>convex</i> atau cembung berarti memanjang ke luar atau melengkung, dan jika ada dua titik yang mengarah ke luar ketika digambar di atas kertas, dapat dihubungkan dengan garis lurus yang ada di dalam suatu bentuk. Kata <i>hull</i> di sini digunakan untuk menggambarkan &quot;cangkang&quot; atau &quot;bungkus&quot;, seperti dalam lambung kapal atau lambung benih, seperti jagung. Menemukan cangkang cembung sekumpulan titik bisa digunakan dalam berbagai perhitungan. Misalnya untuk:</p>\n<p>• Pengenalan pola: apakah ada wajah dalam gambar teks, apakah karakter tulisan tangan itu huruf B?</p>\n<p>• Sistem informasi geografis: berapa ukuran daerah banjir atau sungai?</p>\n<p>• Pengemasan: berapa banyak kemasan yang diperlukan untuk membungkus objek tiga dimensi dengan ketat?</p>\n<p>Ada banyak algoritma untuk menentukan cangkang cembung, dan mengimplementasi algoritma <i>convex </i> <i>hull</i> yang efisien adalah aplikasi algoritma komputer yang sangat praktis dan berguna.</p>\n<p>https://en wikipedia org/wiki/Convex hull algorithms</p>\n<p>https://en.wikipedia.org/wiki/Convex_hull</p>\n<p>https://brilliant.org/wiki/convex-hull</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2018-CA-02",
+        "pdf": "app/assets/pdfs/siaga/2018/BukuBebras2018 SD v.5 rev-1.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SD%20v.5%20rev-1.pdf",
+        "first_page": 38,
+        "last_page": 39,
+        "sha256": "d3baa85b98cb1e11112fd76f0e478fe19486b9ff5f94ccafb5adf70eb0357b53",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

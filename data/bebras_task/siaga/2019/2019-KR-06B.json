@@ -1,0 +1,60 @@
+{
+    "_version_": "1.0.0",
+    "id": "2019-KR-06B",
+    "title": "Mengisi Kotak",
+    "country": "KR",
+    "source": "Bebras Challenge 2019",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Andi si berang-berang harus memasukkan bola berbagai ukuran: 5 bola besar, 2 bola ukuran sedang dan 5 bola kecil ke dalam kotak.</p>\n<p><img style=\"max-width: 100%\" width=\"270\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-KR-06B_fig-26-1.svg\"></p>\n<p>Kotak yang tersedia adalah 3 kotak besar, 5 kotak sedang, dan 3 kotak kecil.</p>\n<p><img style=\"max-width: 100%\" width=\"339\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-KR-06B_fig-26-2.svg\"></p>\n<p>Sebuah bola hanya akan masuk ke dalam kotak yang lebarnya sama, atau lebih besar. Setiap kotak hanya dapat berisi satu bola. Di dalam sebuah kotak besar, Andi dapat menaruh bola kecil.</p>"
+    },
+    "question": {
+        "content": "<p>Berapa banyak bola yang dapat dimasukkan?</p>",
+        "options": [
+            {
+                "id": "2019-KR-06B-choice-1",
+                "content": "9"
+            },
+            {
+                "id": "2019-KR-06B-choice-2",
+                "content": "10"
+            },
+            {
+                "id": "2019-KR-06B-choice-3",
+                "content": "8"
+            },
+            {
+                "id": "2019-KR-06B-choice-4",
+                "content": "11"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2019-KR-06B-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah b) 10.</p>\n<p><img style=\"max-width: 100%\" width=\"522\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-KR-06B_fig-26-3.svg\"></p>\n<p>Kemungkinan Jawaban: 3 bola besar dimasukkan ke dalam 3 kotak besar. 2 bola sedang dimasukkan ke dalam 2 kotak sedang. 3 bola kecil dimasukkan ke dalam 3 kotak kecil. 2 bola kecil yang tersisa dimasukkan ke dalam 2 kotak sedang yang tersisa.</p>\n<p>Tidak mungkin untuk memasukkan lebih banyak bola karena tidak ada lagi kotak besar untuk 2 bola besar yang tersisa.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Optimalisasi adalah proses penggunaan situasi atau sumber daya yang terbaik atau yang paling efektif. Masalah optimasi sangat umum di berbagai aplikasi komputer. Solusi terbaik tergantung pada konteksnya.</p>\n<p>Pada contoh di atas, kita pertama-tama mencoba untuk meletakkan semua bola dalam kotak berukuran sama dan menempatkan bola yang tersisa di kotak kosong dengan ukuran lebih besar. Strategi lain yang bisa dipakai: mengisi kotak mulai dengan yang besar. Jumlah bola yang sama dapat dimasukkan, tetapi kotak kecil yang dibiarkan kosong, bukan kotak sedang.</p>\n<p><img style=\"max-width: 100%\" width=\"479\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2019/2019-KR-06B_fig-27-4.svg\"></p>\n<p>Dalam beberapa kasus cara ini mungkin tidak masalah, tetapi bagaimana jika kotak dengan ukuran berbeda memiliki harga yang berbeda? Dalam kebanyakan kasus, kotak yang besar akan berharga lebih dari yang lebih kecil, tetapi dalam beberapa kasus bisa jadi sebaliknya. Misalnya, jika kotak kecil harus dipesan dari pabrik lain. Atau bagaimana jika perusahaan kehabisan kotak kecil dan ingin menggunakan kotak besar mereka terlebih dahulu? Setiap strategi optimasi harus mempertimbangkan dengan cermat semua faktor yang relevan.</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2019-KR-06B",
+        "pdf": "app/assets/pdfs/siaga/2019/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+        "first_page": 26,
+        "last_page": 27,
+        "sha256": "e45c701eec743d0be75b12d16b920d91bb66c89d893d100c082336f5a0e15637",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-sa/4.0/"
+        ]
+    }
+}

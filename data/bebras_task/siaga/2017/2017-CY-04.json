@@ -1,0 +1,57 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-CY-04",
+    "title": "Mencatat Huruf",
+    "country": "CY",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Bebras Zac dan bebras Pan ingin melakukan perjalanan sepanjang lintasan seperti pada gambar di bawah ini.  Zac ingin berjalan dari titik 1 ke titik 2 dan Pan ingin berjalan dari titik 2 ke titik 1.</p>\n<p>Sepanjang lintasan, terdapat huruf-huruf  (‘B’, ‘E’,’R’,’A’, dan ‘S’) yang harus Zac dan Pan catat.  Zac dan Pan hanya dapat mencatat huruf yang terletak pada sisi kiri mereka. Ketika Zac dan Pan mencapai akhir dari lintasan, mereka akan menghasilkan sebarisan huruf yang sudah mereka kumpulkan sebagai catatan.</p>\n<p><img style=\"max-width: 100%\" width=\"644\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-CY-04_fig-11-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Apakah barisan huruf yang berhasil dicatat oleh masing-masing berang-berang tersebut di akhir perjalanan mereka?</p>",
+        "options": [
+            {
+                "id": "2017-CY-04-choice-1",
+                "content": "Zac: BRSBAASE,                   Pan:     RBSRBAE"
+            },
+            {
+                "id": "2017-CY-04-choice-2",
+                "content": "Zac: BRSEBAASE,                  Pan:     RBBSRBAE"
+            },
+            {
+                "id": "2017-CY-04-choice-3",
+                "content": "Zac: BRSEBAASE,                  Pan:     RBSRBAE"
+            },
+            {
+                "id": "2017-CY-04-choice-4",
+                "content": "Zac: BRSEBAAS,                   Pan:     RBSRBE"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-CY-04-choice-3"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah C. Zac mengumpulkan BRSEBAASE dan Pan mengumpulkan RBSRBAE.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Pada umumnya, sebuah string dipahami sebagai sebuah tipe data dan seringkali diimplementasikan sebagai array dari karakter yang menyimpan sebarisan elemen. Sebuah string juga menyatakan array yang lebih umum atau barisan tipe data dan struktur yang lain.  Dalam bahasa formal, sebuah string adalah sebarisan simbol yang dipilih dari sebuah himpunan yang bernama alphabet.</p>"
+        }
+    },
+    "keywords": [],
+    "source_pdf": {
+        "code": "I-2017-CY-04",
+        "pdf": "app/assets/pdfs/siaga/2017/BukuBebras2017_SD.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SD.pdf",
+        "first_page": 11,
+        "last_page": 11,
+        "sha256": "f97a11290974c822636a662d8d707e1d5b71253f60bb5a87df8ea1af9e295267",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}

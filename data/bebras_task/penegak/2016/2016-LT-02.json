@@ -5,6 +5,7 @@
     "country": "LT",
     "source": "Bebras Challenge 2016",
     "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
     "description": 
     {
         "content": "<p>Rio si berang-berang sedang membangun rakit. Untuk kontrol lalu lintas sungai, semua rakit harus didaftar. Ini berarti bahwa setiap rakit harus memiliki tanda berupa plat dengan teks yang unik. Teks yang terdiri dari huruf dan angka hanya bisa dibangkitkan sesuai dengan diagram di bawah ini, yaitu dimulai dengan huruf B, diikuti huruf/angka berikutnya sesuai arah panah, dan diakhiri dengan angka digit 0 atau 1.</p>"

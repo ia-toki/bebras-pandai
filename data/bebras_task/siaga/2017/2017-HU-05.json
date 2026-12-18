@@ -1,0 +1,68 @@
+{
+    "_version_": "1.0.0",
+    "id": "2017-HU-05",
+    "title": "Memilih Sepatu",
+    "country": "HU",
+    "source": "Bebras Challenge 2017",
+    "type": "MULTIPLE_CHOICE",
+    "status": "need_review",
+    "description": {
+        "content": "<p>Sara ingin membeli sepatu, dan ayahnya memberi batasan bahwa harganya tak boleh lebih dari Rp. 100.000,- rupiah. Sarah menyukai sepatu bot berwarna hitam.</p>\n<p><img style=\"max-width: 100%\" width=\"636\" src=\"https://raw.githubusercontent.com/ia-toki/bebras-pandai/main/data/bebras_task_asset/siaga/2017/2017-HU-05_fig-14-1.svg\"></p>"
+    },
+    "question": {
+        "content": "<p>Merek apakah sepatu yang dipilih Sarah?</p>",
+        "options": [
+            {
+                "id": "2017-HU-05-choice-1",
+                "content": "C"
+            },
+            {
+                "id": "2017-HU-05-choice-2",
+                "content": "A"
+            },
+            {
+                "id": "2017-HU-05-choice-3",
+                "content": "F"
+            },
+            {
+                "id": "2017-HU-05-choice-4",
+                "content": "E"
+            },
+            {
+                "id": "2017-HU-05-choice-5",
+                "content": "D"
+            },
+            {
+                "id": "2017-HU-05-choice-6",
+                "content": "B"
+            }
+        ]
+    },
+    "answer": {
+        "correct_answer": [
+            "2017-HU-05-choice-2"
+        ],
+        "explanation": {
+            "content": "<p>Jawaban yang tepat adalah b) A.</p>"
+        },
+        "aspect": {
+            "label": "INFORMATIKA",
+            "content": "<p>Dalam informatika, evaluasi dari berbagai kondisi bukan hanya diperlukan dalam pemrograman saja. Dalam kehidupan sehari-hari-pun demikian.</p>\n<p>Kebanyakan kasus, kita dihadapkan memilih berdasarkan dua kondisi di mana di natara keduanya ada hubungannya. Hubungannya bisa AND di mana semua kondisi harus benar, atau OR di mana cukup salah satu kondisi benar</p>\n<p>Pada soal di atas, kondisinya adalah AND (DAN) sebab Sarah harus memilih sepatu bot DAN harganya tidak boleh lebih dari Rp. 100.000,-</p>\n<p>https://en.wikipedia.org/wiki/Logical_conjunction</p>"
+        }
+    },
+    "keywords": [],
+    "display": {
+        "choice_layout": "grid"
+    },
+    "source_pdf": {
+        "code": "I-2017-HU-05",
+        "pdf": "app/assets/pdfs/siaga/2017/BukuBebras2017_SD.pdf",
+        "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SD.pdf",
+        "first_page": 14,
+        "last_page": 14,
+        "sha256": "f97a11290974c822636a662d8d707e1d5b71253f60bb5a87df8ea1af9e295267",
+        "license_urls": [
+            "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        ]
+    }
+}
