@@ -31,6 +31,7 @@ class _QuizDownloadPageState extends State<QuizDownloadPage> {
   Future<void> checkRunningWeeklyQuiz() async {
     final check =
         await QuizService().checkParticipantWeeklyQuiz('running_weekly_quiz');
+    if (!mounted) return;
     setState(() {
       isRunningWeekSelected = check;
     });
@@ -39,18 +40,16 @@ class _QuizDownloadPageState extends State<QuizDownloadPage> {
   Future<void> checkNextWeeklyQuiz() async {
     final check =
         await QuizService().checkParticipantWeeklyQuiz('next_weekly_quiz');
+    if (!mounted) return;
     setState(() {
       isNextWeekSelected = check;
     });
   }
 
-  Function _downloadQuiz() {
-    return context.read<QuizRegistrationCubit>().fetchParticipantWeeklyQuiz;
-  }
-
   @override
   Widget build(BuildContext context) {
     return BebrasScaffold(
+      fullWidth: true,
       body: SizedBox(
         height: double.infinity,
         child: Stack(
@@ -65,44 +64,47 @@ class _QuizDownloadPageState extends State<QuizDownloadPage> {
                   bottomRight: Radius.circular(60),
                 ),
               ),
-              child: Column(
-                children: [
-                  Container(
-                    margin: const EdgeInsets.only(
-                      top: 15,
-                    ),
-                    child: Row(
-                      children: [
-                        IconButton(
-                          onPressed: () => Navigator.of(context).pop(),
-                          icon: const Icon(
-                            Icons.arrow_back,
-                            color: Colors.white,
+              child: SafeArea(
+                bottom: false,
+                child: Align(
+                  alignment: Alignment.topCenter,
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 720),
+                    child: Padding(
+                      padding:
+                          const EdgeInsets.only(top: 12, left: 8, right: 16),
+                      child: Row(
+                        children: [
+                          IconButton(
+                            onPressed: () => context.canPop()
+                                ? context.pop()
+                                : context.go('/main'),
+                            icon: const Icon(
+                              Icons.arrow_back,
+                              color: Colors.white,
+                            ),
                           ),
-                        ),
-                        Container(
-                          alignment: Alignment.center,
-                          child: const Text(
+                          const Text(
                             'Latihan Mingguan',
                             style: TextStyle(
-                                fontWeight: FontWeight.w600,
-                                fontSize: 18,
-                                color: Colors.white),
+                              fontWeight: FontWeight.w600,
+                              fontSize: 18,
+                              color: Colors.white,
+                            ),
                           ),
-                        )
-                      ],
+                        ],
+                      ),
                     ),
                   ),
-                ],
+                ),
               ),
             ),
             Positioned(
-              top: 100,
+              top: 84,
               left: 0,
               right: 0,
               bottom: 0,
               child: Container(
-                padding: const EdgeInsets.symmetric(horizontal: 20),
                 decoration: const BoxDecoration(
                   color: Colors.white,
                   borderRadius: BorderRadius.only(
@@ -112,30 +114,37 @@ class _QuizDownloadPageState extends State<QuizDownloadPage> {
                 ),
                 clipBehavior: Clip.antiAlias,
                 child: SingleChildScrollView(
-                  child: BlocConsumer<QuizRegistrationCubit,
-                      QuizRegistrationState>(
-                    listener: (context, state) {
-                      if (state is QuizRegistrationSuccess) {
-                        // return PermissionToDownloadQuiz(); // onClickDownload: _downloadQuiz);
-                      }
-                    },
-                    builder: (context, state) {
-                      if (state is QuizRegistrationLoading) {
-                        return const Center(
-                          child: CircularProgressIndicator(),
-                        );
-                      }
-                      if (state is QuizRegistrationFailed) {
-                        return buildQuizRegistrationHeader(Text(state.error));
-                      }
-                      if (state is QuizRegistrationSuccess) {
-                        return buildQuizRegistrationHeader(
-                            state.weeklyQuizzes.isEmpty
-                                ? buildQuizRegistrationEmpty()
-                                : buildQuizRegistrationList(state));
-                      }
-                      return Container();
-                    },
+                  padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+                  child: Center(
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxWidth: 720),
+                      child: BlocConsumer<QuizRegistrationCubit,
+                          QuizRegistrationState>(
+                        listener: (context, state) {},
+                        builder: (context, state) {
+                          if (state is QuizRegistrationLoading) {
+                            return const Padding(
+                              padding: EdgeInsets.only(top: 48),
+                              child: Center(
+                                child: CircularProgressIndicator(),
+                              ),
+                            );
+                          }
+                          if (state is QuizRegistrationFailed) {
+                            return buildQuizRegistrationHeader(
+                                Text(state.error));
+                          }
+                          if (state is QuizRegistrationSuccess) {
+                            return buildQuizRegistrationHeader(
+                              state.weeklyQuizzes.isEmpty
+                                  ? buildQuizRegistrationEmpty()
+                                  : buildQuizRegistrationList(state),
+                            );
+                          }
+                          return const SizedBox.shrink();
+                        },
+                      ),
+                    ),
                   ),
                 ),
               ),

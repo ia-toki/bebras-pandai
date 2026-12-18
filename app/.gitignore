@@ -5,6 +5,8 @@
 *.swp
 google-services.json
 firebase_app_id_file.json
+*firebase-adminsdk*.json
+
 *.env
 .env
 .DS_Store

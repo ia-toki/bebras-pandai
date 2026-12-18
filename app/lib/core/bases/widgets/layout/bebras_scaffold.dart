@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 class BebrasScaffold extends StatelessWidget {
@@ -6,10 +7,12 @@ class BebrasScaffold extends StatelessWidget {
   final Widget body;
   final Widget? bottomNavigationBar;
   final bool avoidBottomInset;
+  final bool fullWidth;
   const BebrasScaffold({
     required this.body,
     super.key,
     this.avoidBottomInset = true,
+    this.fullWidth = false,
     this.bottomNavigationBar,
     this.floatingActionButtonLocation,
     this.floatingActionButton,
@@ -20,7 +23,14 @@ class BebrasScaffold extends StatelessWidget {
     return Scaffold(
       resizeToAvoidBottomInset: avoidBottomInset,
       body: SafeArea(
-        child: body,
+        child: kIsWeb && !fullWidth
+            ? Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 720),
+                  child: body,
+                ),
+              )
+            : body,
       ),
       floatingActionButtonLocation: floatingActionButtonLocation,
       floatingActionButton: floatingActionButton,

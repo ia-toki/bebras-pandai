@@ -1,8 +1,8 @@
 # 🦫 Bebras Pandai App
 
-[![Flutter Version](https://img.shields.io/badge/Flutter-v3.13.0-blue.svg)](https://flutter.dev/docs)
-[![Dart Version](https://img.shields.io/badge/Dart-v3.1.0-blue.svg)](https://flutter.dev/)
-[![Generic badge](https://img.shields.io/badge/Platform-Android%20and%20iOS-purple)](https://dart.dev/guides)
+[![Flutter Version](https://img.shields.io/badge/Flutter-v3.41-blue.svg)](https://flutter.dev/docs)
+[![Dart Version](https://img.shields.io/badge/Dart-v3.11-blue.svg)](https://flutter.dev/)
+[![Generic badge](https://img.shields.io/badge/Platform-Android%2C%20iOS%2C%20Web-purple)](https://dart.dev/guides)
 [![Generic badge](https://img.shields.io/badge/style-very_good_analysis-B22C89.svg)](https://pub.dev/packages/very_good_analysis)
 
 ## 📍 Implemented
@@ -35,6 +35,53 @@ Example how to run release development app
 make init
 make build_apk
 ```
+
+### 🌐 Web dan PWA
+
+Gunakan Flutter 3.41 atau yang lebih baru. Dari direktori `app/`, buat
+`.env` dengan konfigurasi publik dari aplikasi web Firebase. Build web
+menyertakan file ini sebagai aset yang dapat dibaca melalui browser.
+
+```dotenv
+APP_VERSION=V2
+FIREBASE_WEB_API_KEY=
+FIREBASE_WEB_APP_ID=
+FIREBASE_WEB_AUTH_DOMAIN=
+FIREBASE_MESSENGER_ID=
+FIREBASE_PROJECT_ID=
+FIREBASE_STORAGE_BUCKET=
+```
+
+```sh
+flutter pub get
+dart run build_runner build
+make build_web
+python3 -m http.server 8080 --directory build/web
+```
+
+Buka `http://localhost:8080/` untuk melihat panduan, lalu pilih **Langsung
+buka situs**. Dari halaman aplikasi, pilih **Install app** di Chrome atau
+Edge. Di Safari pada iPhone, pilih **Bagikan** lalu
+**Tambahkan ke Layar Utama**.
+
+Setelah dibuka sekali saat online, PWA dapat dibuka tanpa koneksi.
+`service-worker.js` menyimpan berkas aplikasi dari `precache.json` yang dibuat
+oleh `make build_web`, gambar soal di `data/` saat dibuka, serta Firebase SDK
+dan Google Fonts. Mode Tamu berjalan offline. Masuk, latihan mingguan, dan buku
+PDF memerlukan internet.
+
+Pada layar masuk, pilih **Masuk dengan Google** untuk latihan mingguan dan
+fitur akun, atau **Mode Tamu** untuk latihan arsip dengan pembahasan dan buku
+Bebras publik. Mode Tamu memuat soal dari `assets/guest/tasks.json`.
+Latihan mingguan, riwayat nilai, dan pengaturan akun memerlukan
+login.
+
+Untuk produksi, unggah isi `build/web/` ke hosting HTTPS. Aktifkan
+penyedia Google di Firebase Authentication dan tambahkan domain hosting ke
+**Authorized domains**. Panduan pemasangan tersedia di `/` dan aplikasi
+tersedia di `/app/` untuk build root.
+Ikuti [petunjuk deploy aplikasi dan panduan](../web/app-onboard/README.md)
+untuk penempatan di root domain atau subdirektori.
 
 ### 🔑 Authentication
 **Android**

@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:google_fonts/google_fonts.dart';
 
+import 'core/theme/base_colors.dart';
 import 'features/authentication/register/bloc/user_register_bloc.dart';
 import 'features/main/presentation/bloc/home_cubit.dart';
 import 'features/onboarding/presentation/bloc/user_initialization_bloc.dart';
@@ -43,7 +44,47 @@ class App extends StatelessWidget {
       ],
       child: MaterialApp.router(
         theme: ThemeData(
-           useMaterial3: false,
+          useMaterial3: false,
+          primaryColor: BaseColors.brightBlue,
+          colorScheme: const ColorScheme.light(
+            primary: BaseColors.brightBlue,
+            secondary: BaseColors.blue,
+            onSurface: BaseColors.black,
+          ),
+          scaffoldBackgroundColor: BaseColors.white,
+          appBarTheme: const AppBarTheme(
+            backgroundColor: BaseColors.brightBlue,
+            foregroundColor: BaseColors.white,
+            elevation: 0,
+          ),
+          floatingActionButtonTheme: const FloatingActionButtonThemeData(
+            backgroundColor: BaseColors.brightBlue,
+            foregroundColor: BaseColors.white,
+          ),
+          elevatedButtonTheme: ElevatedButtonThemeData(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: BaseColors.brightBlue,
+              foregroundColor: BaseColors.white,
+              elevation: 0,
+              minimumSize: const Size(64, 48),
+              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+              ),
+              textStyle: const TextStyle(fontWeight: FontWeight.w600),
+            ),
+          ),
+          outlinedButtonTheme: OutlinedButtonThemeData(
+            style: OutlinedButton.styleFrom(
+              foregroundColor: BaseColors.black,
+              minimumSize: const Size(64, 48),
+              padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(16),
+              ),
+              textStyle: const TextStyle(fontWeight: FontWeight.w600),
+            ),
+          ),
           textTheme: GoogleFonts.interTextTheme(),
         ),
         routerConfig: router,

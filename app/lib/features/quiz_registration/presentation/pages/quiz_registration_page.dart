@@ -3,7 +3,9 @@
 part of '_pages.dart';
 
 class QuizRegistrationPage extends StatefulWidget {
-  const QuizRegistrationPage({super.key});
+  const QuizRegistrationPage({this.isGuest = false, super.key});
+
+  final bool isGuest;
 
   @override
   State<QuizRegistrationPage> createState() => _QuizRegistrationPageState();
@@ -17,9 +19,11 @@ class _QuizRegistrationPageState extends State<QuizRegistrationPage> {
   @override
   void initState() {
     super.initState();
-    context.read<QuizRegistrationCubit>().fetchParticipantWeeklyQuiz();
-    checkRunningWeeklyQuiz();
-    checkNextWeeklyQuiz();
+    if (!widget.isGuest) {
+      context.read<QuizRegistrationCubit>().fetchParticipantWeeklyQuiz();
+      checkRunningWeeklyQuiz();
+      checkNextWeeklyQuiz();
+    }
   }
 
   void selectWeek(String week) {
@@ -372,90 +376,72 @@ class _QuizRegistrationPageState extends State<QuizRegistrationPage> {
   @override
   Widget build(BuildContext context) {
     return BebrasScaffold(
-      body: Container(
-        // padding: const EdgeInsets.all(32),
-        color: const Color(0xFF1BB8E1),
-        child: Stack(
+      fullWidth: true,
+      body: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Column(
-              children: [
-                const SizedBox(
-                  height: 60,
-                ),
-                Container(
-                  alignment: Alignment.center,
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(24),
-                    child: Image.asset(
-                      Assets.bLogo,
-                      height: 150,
-                    ),
+            const BebrasBrandHeader(),
+            Center(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(24, 32, 24, 32),
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 400),
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      const Text(
+                        'Ayo mulai latihanmu!',
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                          fontWeight: FontWeight.w600,
+                          fontSize: 18,
+                        ),
+                      ),
+                      const SizedBox(height: 24),
+                      SizedBox(
+                        width: 230,
+                        child: Button(
+                          customTextColor: Colors.white,
+                          customButtonColor: const Color(0xFF1BB8E1),
+                          fontSize: 14,
+                          innerVerticalPadding: 14,
+                          onTap: widget.isGuest
+                              ? () => showGuestLoginModal(context)
+                              : () {
+                                  setState(
+                                    () => selectedWeek = 'running_weekly_quiz',
+                                  );
+                                  context
+                                      .read<QuizRegistrationCubit>()
+                                      .registerParticipant(
+                                          'siaga', selectedWeek);
+                                  checkNextWeeklyQuiz();
+                                  checkRunningWeeklyQuiz();
+                                  selectWeek('');
+                                  context.push('/quiz_download');
+                                },
+                          text: 'Kerjakan Latihan Minggu Ini',
+                        ),
+                      ),
+                      const SizedBox(height: 10),
+                      SizedBox(
+                        width: 230,
+                        child: Button(
+                          customTextColor: const Color(0xFF1BB8E1),
+                          customButtonColor: const Color(0x1F1BB8E1),
+                          fontSize: 14,
+                          innerVerticalPadding: 14,
+                          onTap: widget.isGuest
+                              ? () => showGuestLoginModal(context)
+                              : () async {
+                                  await showComingSoon();
+                                },
+                          text: 'Latihan Minggu Depan',
+                        ),
+                      ),
+                    ],
                   ),
-                ),
-              ],
-            ),
-            Align(
-              alignment: Alignment.bottomCenter,
-              child: Container(
-                height: 300,
-                width: double.infinity,
-                decoration: const BoxDecoration(
-                  color: Colors.white,
-                  borderRadius: BorderRadius.only(
-                    topLeft: Radius.circular(42),
-                    topRight: Radius.circular(42),
-                  ),
-                ),
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    const Text(
-                      'Ayo mulai latihanmu!',
-                      style: TextStyle(
-                        fontWeight: FontWeight.w600,
-                        fontSize: 18,
-                      ),
-                    ),
-                    const SizedBox(
-                      height: 30,
-                    ),
-                    SizedBox(
-                      width: 230,
-                      child: Button(
-                        customTextColor: Colors.white,
-                        customButtonColor: const Color(0xFF1BB8E1),
-                        fontSize: 14,
-                        innerVerticalPadding: 14,
-                        onTap: () {
-                          setState(() => selectedWeek = 'running_weekly_quiz');
-                          context
-                              .read<QuizRegistrationCubit>()
-                              .registerParticipant('siaga', selectedWeek);
-                          checkNextWeeklyQuiz();
-                          checkRunningWeeklyQuiz();
-                          selectWeek('');
-                          context.push('/quiz_download');
-                        },
-                        text: 'Kerjakan Latihan Minggu Ini',
-                      ),
-                    ),
-                    const SizedBox(
-                      height: 10,
-                    ),
-                    SizedBox(
-                      width: 230,
-                      child: Button(
-                        customTextColor: const Color(0xFF1BB8E1),
-                        customButtonColor: const Color(0x1F1BB8E1),
-                        fontSize: 14,
-                        innerVerticalPadding: 14,
-                        onTap: () async {
-                          await showComingSoon();
-                        },
-                        text: 'Latihan Minggu Depan',
-                      ),
-                    ),
-                  ],
                 ),
               ),
             ),
@@ -464,13 +450,16 @@ class _QuizRegistrationPageState extends State<QuizRegistrationPage> {
       ),
       floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
       floatingActionButton: FloatingActionButton(
-        onPressed: () {
-          context.go('/quiz_registration');
-        },
+        onPressed: widget.isGuest
+            ? () => showGuestLoginModal(context)
+            : () {
+                context.go('/quiz_registration');
+              },
         child: const FaIcon(FontAwesomeIcons.graduationCap),
       ),
-      bottomNavigationBar: const BottomNavBar(
+      bottomNavigationBar: BottomNavBar(
         currentIndex: 2,
+        isGuest: widget.isGuest,
       ),
     );
   }

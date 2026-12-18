@@ -120,6 +120,7 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
   }
 
   void selectAnswer(String answerId) {
+    if (state is! QuizExerciseShow) return;
     answerList[currentProblemIndex].answer = answerId;
     emit(
       QuizExerciseShow(
@@ -134,20 +135,7 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
     );
   }
 
-  void fillAnswer(String answer) {
-    answerList[currentProblemIndex].answer = answer;
-    emit(
-      QuizExerciseShow(
-        quiz: quiz,
-        quizExercise: problemList[currentProblemIndex],
-        remainingDuration: Duration(seconds: remainingDuration),
-        attempt: attempt,
-        answer: answerList[currentProblemIndex],
-        currentProblemIndex: currentProblemIndex,
-        totalProblem: problemIdList.length,
-      ),
-    );
-  }
+  void fillAnswer(String answer) => selectAnswer(answer);
 
   Future<bool> updateStatus(String taskId, String? status) async {
     try {
@@ -161,12 +149,10 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
     }
   }
 
-  Future<void> finishExerciseTimeUp() async {
-    await postQuizExerciseAttempt();
-    emit(QuizExerciseFinished(quizParticipantId!));
-  }
+  Future<void> finishExerciseTimeUp() => finishExercise();
 
   Future<void> submitAnswer() async {
+    if (state is! QuizExerciseShow) return;
     final currentProblem = problemList[currentProblemIndex];
     final answer = answerList[currentProblemIndex].answer;
     if (answer == '') {
@@ -213,16 +199,31 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
   }
 
   Future<void> finishExercise() async {
+    if (state is QuizExerciseFinalization || state is QuizExerciseFinished) {
+      return;
+    }
+
+    final finalization = QuizExerciseFinalization();
+    emit(finalization);
+    timer?.cancel();
+
     try {
-      await postQuizExerciseAttempt();
-      emit(QuizExerciseFinished(quizParticipantId!));
+      await _postQuizExerciseAttempt();
+      if (!isClosed && identical(state, finalization)) {
+        emit(QuizExerciseFinished(quizParticipantId!));
+      }
     } catch (e) {
-      emit(QuizExerciseFailed(e.toString()));
+      if (!isClosed && identical(state, finalization)) {
+        emit(QuizExerciseFailed(e.toString()));
+      }
     }
   }
 
   void toNextQuestion() {
-    if (currentProblemIndex == problemIdList.length - 1) return;
+    if (state is! QuizExerciseShow ||
+        currentProblemIndex == problemIdList.length - 1) {
+      return;
+    }
     currentProblemIndex++;
     emit(
       QuizExerciseShow(
@@ -238,7 +239,7 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
   }
 
   void toPreviousQuestion() {
-    if (currentProblemIndex == 0) return;
+    if (state is! QuizExerciseShow || currentProblemIndex == 0) return;
     currentProblemIndex--;
     emit(
       QuizExerciseShow(
@@ -253,15 +254,16 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
     );
   }
 
-  Future<void> postQuizExerciseAttempt() async {
-    attempt.score = (attempt.totalCorrect /
+  Future<void> _postQuizExerciseAttempt() async {
+    attempt.score ??= (attempt.totalCorrect /
             (attempt.totalCorrect +
                 attempt.totalIncorrect +
                 attempt.totalBlank) *
             100)
         .toInt();
-    attempt.endAt = DateTime.now();
-    attempt.uploadedAt = DateTime.now();
+    // Firestore's arrayUnion deduplicates retries with identical data.
+    attempt.endAt ??= DateTime.now();
+    attempt.uploadedAt ??= attempt.endAt;
     await quizExerciseRepository.insertQuizExerciseAttempt(
         quizParticipantId!, attempt);
   }
@@ -290,7 +292,9 @@ class QuizExerciseCubit extends Cubit<QuizExerciseState> {
 
   Future<void> pause() async {
     timer?.cancel();
-    emit(QuizExercisePaused());
+    if (state is QuizExerciseShow) {
+      emit(QuizExercisePaused());
+    }
   }
 
   Future<void> resume() async {

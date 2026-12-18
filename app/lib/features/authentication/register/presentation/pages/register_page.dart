@@ -103,12 +103,21 @@ class _RegisterPageState extends State<RegisterPage> {
                         height: 10,
                       ),
                       Column(children: [
-                        CircleAvatar(
-                          maxRadius: 50,
-                          backgroundColor: Colors.grey.shade200,
-                          backgroundImage: const AssetImage(
-                            'assets/images/beaver.png',
-                          ),
+                        Builder(
+                          builder: (context) {
+                            final photoUrl =
+                                FirebaseService.auth().currentUser?.photoURL;
+                            return CircleAvatar(
+                              maxRadius: 50,
+                              backgroundColor: Colors.grey.shade200,
+                              backgroundImage:
+                                  photoUrl != null && photoUrl.isNotEmpty
+                                      ? NetworkImage(photoUrl) as ImageProvider
+                                      : const AssetImage(
+                                          'assets/images/beaver.png',
+                                        ),
+                            );
+                          },
                         ),
                       ]),
                       const SizedBox(

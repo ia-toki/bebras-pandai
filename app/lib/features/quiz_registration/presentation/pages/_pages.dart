@@ -5,9 +5,9 @@ import 'package:go_router/go_router.dart';
 import 'package:intl/intl.dart';
 
 import '../../../../core/bases/widgets/atoms/button.dart';
+import '../../../../core/bases/widgets/layout/bebras_brand_header.dart';
 import '../../../../core/bases/widgets/layout/bebras_scaffold.dart';
 import '../../../../core/bases/widgets/layout/bottom_navbar.dart';
-import '../../../../core/constants/assets.dart';
 import '../../../../models/quiz_participation.dart';
 import '../../../../services/quiz_service.dart';
 import '../../../quiz_download/presentation/bloc/quiz_registration_cubit.dart';

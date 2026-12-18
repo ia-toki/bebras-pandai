@@ -1,221 +1,262 @@
-// ignore_for_file: lines_longer_than_80_chars
-import 'package:flutter/material.dart';
-import 'package:flutter_bloc/flutter_bloc.dart';
+import 'dart:math';
 
-import '../../../../core/bases/enum/button_type.dart';
-import '../../../../core/bases/widgets/atoms/button.dart';
+import 'package:flutter/material.dart';
+
 import '../../../../core/bases/widgets/atoms/html_cached_image.dart';
 import '../../../../core/constants/assets.dart';
-import '../../../../core/theme/font_theme.dart';
-import '../bloc/quiz_exercise_cubit.dart';
+import '../../../../core/theme/base_colors.dart';
 import '../model/quiz_exercise.dart';
 import '../model/quiz_exercise_attempt.dart';
+import 'task_dialog.dart';
 
+/// Content zoom for the question page. Kept across questions in a session.
+final contentScale = ValueNotifier<double>(1);
+const _scales = [1.0, 1.25, 1.5, 2.0];
+
+/// Full-page view of one quiz question. The answer choices open from the
+/// floating button through [onTaskTap].
 class TaskView extends StatelessWidget {
   final Duration? remainingDuration;
   final QuizExercise task;
   final QuizExerciseAttempt attempt;
-  final BuildContext context;
-  final Function onTaskTap;
-  final bool showPreviousButton;
-  final bool showNextButton;
+  final VoidCallback onTaskTap;
+  final VoidCallback? onPrevious;
+  final VoidCallback? onNext;
+  final VoidCallback onFinish;
+  final int currentProblemIndex;
+  final int totalProblem;
+
+  /// The saved answer for this question, or null if it has not been answered.
+  final String? savedAnswer;
+
   const TaskView({
     required this.task,
-    required this.context,
     required this.onTaskTap,
+    required this.onFinish,
     required this.attempt,
+    required this.currentProblemIndex,
+    required this.totalProblem,
     super.key,
-    this.showPreviousButton = false,
-    this.showNextButton = false,
+    this.onPrevious,
+    this.onNext,
+    this.savedAnswer,
     this.remainingDuration,
   });
 
-  Future<bool> _showExitConfirmationDialog(BuildContext context) async {
-    return await showDialog<bool>(
-          context: context,
-          builder: (context) => AlertDialog(
-            title: const Text('Anda akan keluar dari latihan?'),
-            content: const Text(
-                'Latihan akan dianggap selesai dengan hasil seadanya'),
-            actions: <Widget>[
-              SizedBox(
-                width: 100,
-                height: 50,
-                child: Button(
-                  buttonType: ButtonType.secondary,
-                  text: 'Cancel',
-                  onTap: () {
-                    Navigator.of(context).pop(false);
-                  },
-                ),
-              ),
-              SizedBox(
-                  width: 100,
-                  height: 50,
-                  child: Button(
-                      buttonType: ButtonType.tertiary,
-                      text: 'Ya',
-                      onTap: () {
-                        context
-                            .read<QuizExerciseCubit>()
-                            .finishExerciseTimeUp();
-                        Navigator.of(context).pop(true);
-                      }))
-            ],
+  Future<void> _confirmExit(BuildContext context) async {
+    final leave = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Keluar dari latihan?'),
+        content: const Text(
+          'Latihan akan dianggap selesai dengan jawaban yang sudah disimpan.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text('Lanjutkan'),
           ),
-        ) ??
-        false;
+          TextButton(
+            onPressed: () => Navigator.pop(context, true),
+            style: TextButton.styleFrom(foregroundColor: BaseColors.red),
+            child: const Text('Keluar'),
+          ),
+        ],
+      ),
+    );
+    if (leave ?? false) onFinish();
   }
 
   @override
   Widget build(BuildContext context) {
-    return WillPopScope(
-        onWillPop: () async {
-          // Display the popup when the back button is pressed
-          final result = await _showExitConfirmationDialog(context);
-          return result;
-        },
-        child: Column(
-          children: [
-            if (remainingDuration != null)
-              Container(
-                color: Colors.yellowAccent,
-                padding: const EdgeInsets.symmetric(vertical: 4, horizontal: 8),
-                child: Text(
-                    '${remainingDuration!.inMinutes.toString().padLeft(2, '0')} : ${remainingDuration!.inSeconds.remainder(60).toString().padLeft(2, '0')}'),
-              ),
-            if (remainingDuration != null)
-              const SizedBox(
-                height: 10,
-              ),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Image.asset(
+    final label = optionLabel(task, savedAnswer);
+    final html = '${task.description.content}${task.question.content}'
+        .replaceAll(Assets.sourceImg, Assets.urlImg);
+
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _confirmExit(context);
+      },
+      child: Scaffold(
+        backgroundColor: Colors.white,
+        appBar: AppBar(
+          leading: IconButton(
+            tooltip: 'Keluar',
+            icon: const Icon(Icons.close),
+            onPressed: () => _confirmExit(context),
+          ),
+          toolbarHeight: 48,
+          titleSpacing: 0,
+          title: Row(
+            children: [
+              ClipRRect(
+                borderRadius: BorderRadius.circular(2),
+                child: Image.asset(
                   '${Assets.flagDir}${task.country}.png',
-                  width: 40,
-                  height: 20,
+                  width: 20,
+                  height: 14,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, __, ___) => const SizedBox.shrink(),
                 ),
-                Flexible(
-                  child: Text(
-                    task.title,
-                    textAlign: TextAlign.center,
-                    style: FontTheme.blackSubtitleBold(),
-                  ),
-                ),
-                Column(
-                  crossAxisAlignment: CrossAxisAlignment.end,
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      task.id,
-                      style: const TextStyle(fontSize: 9),
+                      task.title,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 14,
+                        fontWeight: FontWeight.w700,
+                      ),
                     ),
                     Text(
-                      task.source,
-                      style: const TextStyle(fontSize: 7),
+                      'Soal ${currentProblemIndex + 1}/$totalProblem'
+                      ' · ${task.id}',
+                      style: const TextStyle(fontSize: 11),
                     ),
                   ],
                 ),
-              ],
-            ),
-            Container(
-              height: 2,
-              color: Colors.black,
-            ),
-            const SizedBox(
-              height: 3,
-            ),
-            Container(
-              height: MediaQuery.of(context).size.height - 340,
-              width: double.infinity,
-              padding: const EdgeInsets.symmetric(horizontal: 8),
-              decoration: BoxDecoration(border: Border.all()),
-              child: SingleChildScrollView(
-                child: HtmlWithCachedImages(
-                  // ignore: prefer_adjacent_string_concatenation
-                  // data: '<h3>Deskripsi</h3>${task.description.content}' +
-                  //     '<h3>Pertanyaan</h3>${task.question.content}',
-                  data: task.description.content
-                      .replaceAll(Assets.sourceImg, Assets.urlImg),
-                ),
+              ),
+            ],
+          ),
+          actions: [
+            ValueListenableBuilder<double>(
+              valueListenable: contentScale,
+              builder: (context, scale, _) => IconButton(
+                tooltip: 'Ukuran teks ${(scale * 100).round()}%',
+                icon: const Icon(Icons.format_size),
+                onPressed: () => contentScale.value =
+                    _scales[(_scales.indexOf(scale) + 1) % _scales.length],
               ),
             ),
-            const SizedBox(
-              height: 14,
+            if (remainingDuration != null)
+              Center(child: _TimerChip(remaining: remainingDuration!)),
+            const SizedBox(width: 12),
+          ],
+          bottom: PreferredSize(
+            preferredSize: const Size.fromHeight(4),
+            child: LinearProgressIndicator(
+              value: (currentProblemIndex + 1) / totalProblem,
+              minHeight: 4,
+              backgroundColor: Colors.white24,
+              color: Colors.white,
             ),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                SizedBox(
-                    width: 50,
-                    child: Column(
-                      children: [
-                        if (showPreviousButton)
-                          Button(
-                            innerHorizontalPadding: 4,
-                            innerVerticalPadding: 8,
-                            text: '<',
-                            buttonType: ButtonType.primary,
-                            onTap: () {
-                              context
-                                  .read<QuizExerciseCubit>()
-                                  .toPreviousQuestion();
-                            },
-                          ),
-                      ],
-                    )),
-                Column(
-                  children: [
-                    SizedBox(
-                      width: 150,
-                      child: Button(
-                        innerHorizontalPadding: 4,
-                        innerVerticalPadding: 8,
-                        text: 'JAWAB',
-                        buttonType: ButtonType.primary,
-                        onTap: onTaskTap,
-                      ),
-                    ),
-                    if (attempt.totalBlank == 0)
-                      const SizedBox(
-                        height: 12,
-                      ),
-                    if (attempt.totalBlank == 0)
-                      SizedBox(
-                        width: 150,
-                        child: Button(
-                          innerHorizontalPadding: 4,
-                          innerVerticalPadding: 8,
-                          text: 'FINISH',
-                          buttonType: ButtonType.tertiary,
-                          onTap: () {
-                            context.read<QuizExerciseCubit>().finishExercise();
-                          },
+          ),
+        ),
+        body: ValueListenableBuilder<double>(
+          valueListenable: contentScale,
+          builder: (context, scale, _) => LayoutBuilder(
+            builder: (context, constraints) {
+              final width = min<double>(constraints.maxWidth, 880) * scale;
+              return SingleChildScrollView(
+                scrollDirection: Axis.horizontal,
+                child: SizedBox(
+                  width: max(width, constraints.maxWidth),
+                  height: constraints.maxHeight,
+                  child: Align(
+                    alignment: Alignment.topCenter,
+                    child: SizedBox(
+                      width: width,
+                      child: MediaQuery(
+                        data: MediaQuery.of(context).copyWith(
+                          textScaler: TextScaler.linear(scale),
+                        ),
+                        child: ListView(
+                          padding: const EdgeInsets.fromLTRB(16, 12, 16, 120),
+                          children: [
+                            HtmlWithCachedImages(
+                              data: html,
+                              fontSize: 18,
+                              scrollWideFigures: task.display.scrollWideFigures,
+                            ),
+                          ],
                         ),
                       ),
-                  ],
+                    ),
+                  ),
                 ),
-                SizedBox(
-                    width: 50,
-                    child: Column(
-                      children: [
-                        if (showNextButton)
-                          Button(
-                            innerHorizontalPadding: 4,
-                            innerVerticalPadding: 8,
-                            text: '>',
-                            buttonType: ButtonType.primary,
-                            onTap: () {
-                              context
-                                  .read<QuizExerciseCubit>()
-                                  .toNextQuestion();
-                            },
-                          ),
-                      ],
-                    )),
-              ],
+              );
+            },
+          ),
+        ),
+        floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
+        floatingActionButton: FloatingActionButton.extended(
+          onPressed: onTaskTap,
+          icon: Icon(
+            label == null ? Icons.touch_app_outlined : Icons.check_circle,
+          ),
+          label: Text(label == null ? 'Pilih jawaban' : 'Jawaban: $label'),
+        ),
+        bottomNavigationBar: BottomAppBar(
+          height: 64,
+          shape: const CircularNotchedRectangle(),
+          padding: const EdgeInsets.symmetric(horizontal: 8),
+          child: Row(
+            children: [
+              IconButton(
+                tooltip: 'Soal sebelumnya',
+                onPressed: onPrevious,
+                icon: const Icon(Icons.chevron_left),
+              ),
+              const Spacer(),
+              if (attempt.totalBlank == 0)
+                TextButton(onPressed: onFinish, child: const Text('Selesai')),
+              IconButton(
+                tooltip: 'Soal berikutnya',
+                onPressed: onNext,
+                icon: const Icon(Icons.chevron_right),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _TimerChip extends StatelessWidget {
+  const _TimerChip({required this.remaining});
+
+  final Duration remaining;
+
+  @override
+  Widget build(BuildContext context) {
+    final low = remaining.inSeconds < 60;
+    final text = '${remaining.inMinutes.toString().padLeft(2, '0')}:'
+        '${remaining.inSeconds.remainder(60).toString().padLeft(2, '0')}';
+    return Semantics(
+      label: 'Sisa waktu $text',
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+        decoration: BoxDecoration(
+          color: low ? BaseColors.red : Colors.white,
+          borderRadius: BorderRadius.circular(20),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(
+              Icons.timer_outlined,
+              size: 16,
+              color: low ? Colors.white : BaseColors.brightBlue,
+            ),
+            const SizedBox(width: 4),
+            Text(
+              text,
+              style: TextStyle(
+                fontWeight: FontWeight.w700,
+                fontFeatures: const [FontFeature.tabularFigures()],
+                color: low ? Colors.white : BaseColors.brightBlue,
+              ),
             ),
           ],
-        ));
+        ),
+      ),
+    );
   }
 }

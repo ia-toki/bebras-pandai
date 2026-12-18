@@ -1,6 +1,7 @@
 import 'answer.dart';
 import 'description.dart';
 import 'questions.dart';
+import 'task_display.dart';
 
 class QuizExerciseBase {
   final String id;
@@ -8,12 +9,11 @@ class QuizExerciseBase {
   final String title;
   final String? status;
 
-  QuizExerciseBase({
-    required this.id,
-    required this.challengeGroup,
-    required this.title,
-    this.status
-  });
+  QuizExerciseBase(
+      {required this.id,
+      required this.challengeGroup,
+      required this.title,
+      this.status});
 
   factory QuizExerciseBase.fromJson(Map<String, dynamic> json) {
     return QuizExerciseBase(
@@ -34,6 +34,7 @@ class QuizExercise extends QuizExerciseBase {
   final Description description;
   final Question question;
   final Answer answer;
+  final TaskDisplay display;
 
   QuizExercise({
     required super.id,
@@ -46,6 +47,7 @@ class QuizExercise extends QuizExerciseBase {
     required this.description,
     required this.question,
     required this.answer,
+    this.display = const TaskDisplay(),
   });
 
   factory QuizExercise.fromJson(Map<String, dynamic> json) {
@@ -61,6 +63,7 @@ class QuizExercise extends QuizExerciseBase {
           Description.fromJson(json['description'] as Map<String, dynamic>),
       question: Question.fromJson(json['question'] as Map<String, dynamic>),
       answer: Answer.fromJson(json['answer'] as Map<String, dynamic>),
+      display: TaskDisplay.fromJson(json['display']),
     );
   }
 }

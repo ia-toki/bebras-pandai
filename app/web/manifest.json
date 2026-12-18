@@ -1,12 +1,13 @@
 {
-    "name": "bebras_pandai",
-    "short_name": "bebras_pandai",
-    "start_url": ".",
+    "name": "Bebras Pandai",
+    "short_name": "Bebras Pandai",
+    "lang": "id",
+    "start_url": "./",
+    "scope": "./",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#FFFFFF",
+    "theme_color": "#1BB8E1",
+    "description": "Belajar Computational Thinking dengan latihan dan materi Bebras.",
     "prefer_related_applications": false,
     "icons": [
         {

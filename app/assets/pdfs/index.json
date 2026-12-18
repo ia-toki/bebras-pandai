@@ -1,0 +1,134 @@
+{
+  "language": "id",
+  "source_page": "https://bebras.or.id/v3/pembahasan-soal/",
+  "books": [
+    {
+      "group": "sikecil",
+      "year": 2020,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+      "pages": 29,
+      "pdf": "sikecil/2020/Bebras-Indonesia-Book-2020-SiKecil-OK-Okt2024.pdf",
+      "sha256": "09e433b94bedae192df96cb786a88cf503d170621454fc65de9c9f13facaa280"
+    },
+    {
+      "group": "siaga",
+      "year": 2016,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2019/10/Bebras-Challenge-2016_Siaga.pdf",
+      "pages": 30,
+      "pdf": "siaga/2016/Bebras-Challenge-2016_Siaga.pdf",
+      "sha256": "c2f6a93f5a9580c98b50507267ab82d38d4fe638a3a0ff1bf3faeed9dc41c67d"
+    },
+    {
+      "group": "siaga",
+      "year": 2017,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SD.pdf",
+      "pages": 36,
+      "pdf": "siaga/2017/BukuBebras2017_SD.pdf",
+      "sha256": "f97a11290974c822636a662d8d707e1d5b71253f60bb5a87df8ea1af9e295267"
+    },
+    {
+      "group": "siaga",
+      "year": 2018,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SD%20v.5%20rev-1.pdf",
+      "pages": 41,
+      "pdf": "siaga/2018/BukuBebras2018 SD v.5 rev-1.pdf",
+      "sha256": "d3baa85b98cb1e11112fd76f0e478fe19486b9ff5f94ccafb5adf70eb0357b53"
+    },
+    {
+      "group": "siaga",
+      "year": 2019,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+      "pages": 47,
+      "pdf": "siaga/2019/Bebras-Indonesia-Book-2019-SD-v.Okt_.2024.pdf",
+      "sha256": "e45c701eec743d0be75b12d16b920d91bb66c89d893d100c082336f5a0e15637"
+    },
+    {
+      "group": "siaga",
+      "year": 2020,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+      "pages": 35,
+      "pdf": "siaga/2020/Bebras-Indonesia-Book-2020-SD-OK-Okt2024.pdf",
+      "sha256": "90c2d2e7372612b0315ede56edf39670743adec5e53c6ea34600475207fc7710"
+    },
+    {
+      "group": "penggalang",
+      "year": 2016,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2019/10/Bebras-Challenge-2016_Penggalang.pdf",
+      "pages": 31,
+      "pdf": "penggalang/2016/Bebras-Challenge-2016_Penggalang.pdf",
+      "sha256": "1c51573d237f40a737456bf84716a391954a891417ae3d8051fd18fd57020305"
+    },
+    {
+      "group": "penggalang",
+      "year": 2017,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMP.pdf",
+      "pages": 41,
+      "pdf": "penggalang/2017/BukuBebras2017_SMP.pdf",
+      "sha256": "f39903c100b5c84e5aa756be8815cd68fce6837891393d804653bf3a069ba976"
+    },
+    {
+      "group": "penggalang",
+      "year": 2018,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMP%20v.5.pdf",
+      "pages": 67,
+      "pdf": "penggalang/2018/BukuBebras2018 SMP v.5.pdf",
+      "sha256": "41066d1927fd12bd5453e64f566207fef34f4b40b93f22e3bb14c6048f047ff2"
+    },
+    {
+      "group": "penggalang",
+      "year": 2019,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+      "pages": 45,
+      "pdf": "penggalang/2019/Bebras-Indonesia-Book-2019-SMP-v.Okt_.2024.pdf",
+      "sha256": "4dcfb565cf31bfa45ea507441dd4a628f5dce90a2f344def21ea76b109884c4b"
+    },
+    {
+      "group": "penggalang",
+      "year": 2020,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+      "pages": 49,
+      "pdf": "penggalang/2020/Bebras-Indonesia-Book-2020-SMP-OK-Okt2024.pdf",
+      "sha256": "1926a122a42f2f79efe90a218ce32dc9a96a84ff7b278688417c4b698fb7887f"
+    },
+    {
+      "group": "penegak",
+      "year": 2016,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2019/10/Bebras-Challenge-2016_Penegak.pdf",
+      "pages": 42,
+      "pdf": "penegak/2016/Bebras-Challenge-2016_Penegak.pdf",
+      "sha256": "738bbb390a115faf4d09c2341265aff1d61c5a60f307e7107168ca22fef26256"
+    },
+    {
+      "group": "penegak",
+      "year": 2017,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2018/07/BukuBebras2017_SMA.pdf",
+      "pages": 43,
+      "pdf": "penegak/2017/BukuBebras2017_SMA.pdf",
+      "sha256": "da8321196eafb9bd10cf56438c574d7ee431baca7c81da86192d54dd5229f59e"
+    },
+    {
+      "group": "penegak",
+      "year": 2018,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2019/09/BukuBebras2018%20SMA%20v.5.pdf",
+      "pages": 54,
+      "pdf": "penegak/2018/BukuBebras2018 SMA v.5.pdf",
+      "sha256": "a458acb21ac5f65dfa25a17701bd25bf3a47903615f730e709055332391d4ea2"
+    },
+    {
+      "group": "penegak",
+      "year": 2019,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+      "pages": 46,
+      "pdf": "penegak/2019/Bebras-Indonesia-Book-2019-SMA-v.Okt_.2024.pdf",
+      "sha256": "5e97a1f78d492b9ec700c8868301024c16c32392ffed5200b002a457b34987b6"
+    },
+    {
+      "group": "penegak",
+      "year": 2020,
+      "url": "https://bebras.or.id/v3/wp-content/uploads/2024/10/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+      "pages": 53,
+      "pdf": "penegak/2020/Bebras-Indonesia-Book-2020-SMA-OK-Okt2024.pdf",
+      "sha256": "33acecba0488465800c9658d57cbf003dc94aa59bced07f125c8bd1c5b58afbc"
+    }
+  ]
+}

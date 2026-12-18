@@ -2,7 +2,6 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:go_router/go_router.dart';
 
 import '../features/authentication/register/presentation/pages/_pages.dart';
-import '../features/authentication/signin/presentation/pages/_pages.dart';
 import '../features/authentication/signin/presentation/pages/v2/_pages.dart';
 import '../features/error/presentation/pages/_pages.dart';
 import '../features/main/presentation/pages/_pages.dart';
@@ -18,8 +17,32 @@ import '../features/quiz_result/presentation/pages/_pages.dart';
 import '../features/quiz_start/presentation/pages/_pages.dart';
 import '../features/task_detail/presentation/pages/_pages.dart';
 import '../features/task_list/presentation/pages/_pages.dart';
+import 'firebase_service.dart';
+
+const _publicRoutes = {
+  '/',
+  '/onboarding',
+  '/login',
+  '/policy',
+  '/construction',
+};
+
+const _guestRoutes = {'/main', '/material', '/setting'};
 
 GoRouter router = GoRouter(
+  redirect: (context, state) async {
+    final uri = Uri.parse(state.location);
+    if (_publicRoutes.contains(uri.path)) return null;
+    if (uri.queryParameters['guest'] == 'true' &&
+        (_guestRoutes.contains(uri.path) ||
+            uri.path.startsWith('/material/'))) {
+      return null;
+    }
+
+    final auth = FirebaseService.auth();
+    final user = auth.currentUser ?? await auth.authStateChanges().first;
+    return user == null || user.isAnonymous ? '/login' : null;
+  },
   routes: [
     GoRoute(
       path: '/',
@@ -35,12 +58,10 @@ GoRouter router = GoRouter(
     GoRoute(
         path: '/onboarding',
         builder: (context, state) {
-          if (dotenv.env['APP_VERSION'] == 'V1') {
-            return const LoginPage();
-          } else if (dotenv.env['APP_VERSION'] == 'V2') {
+        if (dotenv.env['APP_VERSION'] == 'V2') {
             return const OnboardingPageV2();
           }
-          return const LoginPage();
+        return const LoginPageV2();
         }),
     GoRoute(
       path: '/login',
@@ -62,13 +83,17 @@ GoRouter router = GoRouter(
     GoRoute(
       path: '/main',
       builder: (context, state) {
-        return const QuizRegistrationPage();
+        return QuizRegistrationPage(
+          isGuest: state.queryParameters['guest'] == 'true',
+        );
       },
     ),
     GoRoute(
       path: '/setting',
       builder: (context, state) {
-        return const SettingPage();
+        return SettingPage(
+          isGuest: state.queryParameters['guest'] == 'true',
+        );
       },
     ),
     GoRoute(
@@ -177,7 +202,9 @@ GoRouter router = GoRouter(
     GoRoute(
       path: '/material',
       builder: (context, state) {
-        return const MaterialMenu();
+        return MaterialMenu(
+          isGuest: state.queryParameters['guest'] == 'true',
+        );
       },
     ),
     GoRoute(

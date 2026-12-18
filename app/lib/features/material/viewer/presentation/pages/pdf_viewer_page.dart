@@ -21,11 +21,16 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
       '/storage/emulated/0/Android/data/com.toki.bebras_pandai/files/PDF_Download/';
   String localPathPdf = '';
   String remotePathPdf = '';
+  late final Future<String> _webPdfUrl;
 
   @override
   void initState() {
     super.initState();
-    initializePdf();
+    if (kIsWeb) {
+      _webPdfUrl = _getDownloadUrl(widget.pdfUrl.toString());
+    } else {
+      initializePdf();
+    }
   }
 
   Future<void> initializePdf() async {
@@ -47,29 +52,49 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.black54,
+        backgroundColor: kIsWeb ? const Color(0xFF1BB8E1) : Colors.black54,
         title: Text(
           widget.title.toString(), // name
           style: const TextStyle(color: Colors.white),
         ),
         actions: [
-          IconButton(
-            onPressed: () async {
-              await _generatePdf();
-            },
-            icon: const Icon(Icons.print_rounded),
-          ),
+          if (kIsWeb)
+            FutureBuilder<String>(
+              future: _webPdfUrl,
+              builder: (context, snapshot) {
+                if (!snapshot.hasData) return const SizedBox.shrink();
+                return Link(
+                  uri: Uri.parse(snapshot.data!),
+                  target: LinkTarget.blank,
+                  builder: (context, openLink) => IconButton(
+                    tooltip: 'Buka di tab baru',
+                    onPressed: openLink,
+                    icon: const Icon(Icons.open_in_new, color: Colors.white),
+                  ),
+                );
+              },
+            )
+          else
+            IconButton(
+              onPressed: () async {
+                await _generatePdf();
+              },
+              icon: const Icon(Icons.print_rounded),
+            ),
         ],
       ),
       body: Stack(
         children: [
-          FutureBuilder(
-            future: _loadPdf(),
-            builder: (context, snapshot) {
-              if (snapshot.connectionState == ConnectionState.done) {
-                if (snapshot.hasError) {
-                  return const Center(child: Text('Error loading PDF'));
-                } else {
+          if (kIsWeb)
+            _buildWebViewer()
+          else
+            FutureBuilder(
+              future: _loadPdf(),
+              builder: (context, snapshot) {
+                if (snapshot.connectionState == ConnectionState.done) {
+                  if (snapshot.hasError) {
+                    return const Center(child: Text('Error loading PDF'));
+                  }
                   return PDFView(
                     filePath: localPathPdf,
                     onError: (error) {
@@ -80,13 +105,33 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
                     },
                   );
                 }
-              } else {
                 return const Center(child: CircularProgressIndicator());
-              }
-            },
-          ),
+              },
+            ),
         ],
       ),
+    );
+  }
+
+  Widget _buildWebViewer() {
+    return FutureBuilder<String>(
+      future: _webPdfUrl,
+      builder: (context, snapshot) {
+        if (snapshot.hasError) {
+          return const Center(
+            child: Text(
+              'PDF tidak dapat dibuka.',
+              textAlign: TextAlign.center,
+            ),
+          );
+        }
+        if (!snapshot.hasData) {
+          return const Center(child: CircularProgressIndicator());
+        }
+        return SizedBox.expand(
+          child: buildWebPdfFrame(snapshot.data!),
+        );
+      },
     );
   }
 
@@ -144,8 +189,7 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
 
   Future<void> fetchUrlPdfFile(String urlReference) async {
     try {
-      final storageRef = FirebaseStorage.instance.refFromURL(urlReference);
-      final url = await storageRef.getDownloadURL();
+      final url = await _getDownloadUrl(urlReference);
       setState(() {
         remotePathPdf = url;
       });
@@ -153,5 +197,18 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
     } catch (e) {
       debugPrint(e.toString());
     }
+  }
+
+  Future<String> _getDownloadUrl(String urlReference) async {
+    final uri = Uri.tryParse(urlReference);
+    if (uri != null &&
+        (uri.scheme == 'https' || uri.scheme == 'http') &&
+        uri.host.isNotEmpty &&
+        uri.host != 'firebasestorage.googleapis.com' &&
+        uri.host != 'storage.googleapis.com' &&
+        !uri.host.endsWith('.storage.googleapis.com')) {
+      return urlReference;
+    }
+    return FirebaseStorage.instance.refFromURL(urlReference).getDownloadURL();
   }
 }

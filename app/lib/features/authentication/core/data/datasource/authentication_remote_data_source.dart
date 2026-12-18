@@ -7,13 +7,18 @@ abstract class AuthenticationRemoteDataSource {
 @Injectable(as: AuthenticationRemoteDataSource)
 class AuthenticationRemoteDataSourceImpl
     implements AuthenticationRemoteDataSource {
-  final GoogleSignIn _googleSignIn = GoogleSignIn();
+  late final GoogleSignIn _googleSignIn = GoogleSignIn();
   final FirebaseAuth _firebaseAuth = FirebaseAuth.instanceFor(
     app: FirebaseService.app,
   );
 
   @override
   Future<User> signIn() async {
+    if (kIsWeb) {
+      final result = await _firebaseAuth.signInWithPopup(GoogleAuthProvider());
+      return result.user!;
+    }
+
     final googleSignInAccount = await _googleSignIn.signIn();
     if (googleSignInAccount == null) {
       throw Exception('SignIn cancelled');

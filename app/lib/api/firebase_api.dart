@@ -6,10 +6,9 @@ import '../services/router_service.dart';
 
 class FirebaseApi {
   final _firebaseMessaging = FirebaseMessaging.instance;
-  final currentUser = FirebaseService.auth().currentUser;
 
   void handleMessage(RemoteMessage? message) {
-    if (message == null) return;
+    if (message == null || FirebaseService.auth().currentUser == null) return;
 
     router.push('/main');
   }
@@ -28,26 +27,28 @@ class FirebaseApi {
   }
 
   Future<void> initNotifications() async {
-      await _firebaseMessaging.requestPermission();
+    await _firebaseMessaging.requestPermission();
 
-      FirebaseMessaging.instance.onTokenRefresh.listen((fcmToken) {
-        Map<String, dynamic> deviceToken = {
-          'fcm_token': fcmToken,
-          'fcm_timestamp': FieldValue.serverTimestamp(),
-        };
+    FirebaseMessaging.instance.onTokenRefresh.listen((fcmToken) {
+      final currentUser = FirebaseService.auth().currentUser;
+      if (currentUser == null || currentUser.isAnonymous) return;
+      Map<String, dynamic> deviceToken = {
+        'fcm_token': fcmToken,
+        'fcm_timestamp': FieldValue.serverTimestamp(),
+      };
 
-        // Reference to the Firestore collection
-        CollectionReference<Map<String, dynamic>> fcmTokensCollection =
-            FirebaseFirestore.instance.collection('registered_user');
+      // Reference to the Firestore collection
+      CollectionReference<Map<String, dynamic>> fcmTokensCollection =
+          FirebaseFirestore.instance.collection('registered_user');
 
-        // Set the device token in Firestore
-        fcmTokensCollection.doc(currentUser!.uid).update(deviceToken);
-            }).onError((err) {
-        // Error getting token.
-      });
+      // Set the device token in Firestore
+      fcmTokensCollection.doc(currentUser.uid).update(deviceToken);
+    }).onError((err) {
+      // Error getting token.
+    });
 
-      final fCMToken = await _firebaseMessaging.getToken();
-      print('Token: $fCMToken');
-      await initPushNotfications();
+    final fCMToken = await _firebaseMessaging.getToken();
+    print('Token: $fCMToken');
+    await initPushNotfications();
   }
 }

@@ -3,12 +3,58 @@ import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:go_router/go_router.dart';
 
+Future<void> showGuestLoginModal(BuildContext context) {
+  return showModalBottomSheet<void>(
+    context: context,
+    shape: const RoundedRectangleBorder(
+      borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+    ),
+    builder: (context) => SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const Text(
+              'Mode Tamu',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 8),
+            const Text(
+              'Masuk ke akun untuk mengakses latihan mingguan, materi, dan pengaturan.',
+            ),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pop(context);
+                context.go('/login');
+              },
+              child: const Text('Masuk ke akun'),
+            ),
+            TextButton(
+              onPressed: () {
+                Navigator.pop(context);
+                context.push('/policy');
+              },
+              child: const Text('Kebijakan Privasi'),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
 class BottomNavBar extends StatefulWidget {
   const BottomNavBar({
-    required this.currentIndex, super.key,
+    required this.currentIndex,
+    this.isGuest = false,
+    super.key,
   });
 
   final int currentIndex;
+  final bool isGuest;
 
   @override
   State<BottomNavBar> createState() => _BottomNavBarState();
@@ -18,10 +64,10 @@ class _BottomNavBarState extends State<BottomNavBar> {
   void _onTap(int index, BuildContext context) {
     switch (index) {
       case 0:
-        context.go('/material');
+        context.go(widget.isGuest ? '/material?guest=true' : '/material');
         break;
       case 1:
-        context.go('/setting');
+        context.go(widget.isGuest ? '/setting?guest=true' : '/setting');
         break;
     }
   }

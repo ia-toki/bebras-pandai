@@ -1,7 +1,9 @@
 part of '_pages.dart';
 
 class SettingPage extends StatefulWidget {
-  const SettingPage({super.key});
+  const SettingPage({this.isGuest = false, super.key});
+
+  final bool isGuest;
 
   @override
   State<SettingPage> createState() => _SettingPageState();
@@ -12,21 +14,23 @@ const placeholderImage =
     'https://upload.wikimedia.org/wikipedia/commons/c/cd/Portrait_Placeholder_Square.png';
 
 class _SettingPageState extends State<SettingPage> {
-  late User user;
-  late FirebaseAuth auth;
+  User? user;
+  FirebaseAuth? auth;
 
   @override
   void initState() {
-    auth = FirebaseService.auth();
-    user = auth.currentUser!;
+    if (!widget.isGuest) {
+      auth = FirebaseService.auth();
+      user = auth!.currentUser;
 
-    auth.userChanges().listen((event) {
-      if (event != null && mounted) {
-        setState(() {
-          user = event;
-        });
-      }
-    });
+      auth!.userChanges().listen((event) {
+        if (event != null && mounted) {
+          setState(() {
+            user = event;
+          });
+        }
+      });
+    }
 
     super.initState();
   }
@@ -66,7 +70,9 @@ class _SettingPageState extends State<SettingPage> {
                     child: Button(
                       onTap: () async {
                         await FirebaseAuth.instance.signOut();
-                        await GoogleSignIn().signOut();
+                        if (!kIsWeb) {
+                          await GoogleSignIn().signOut();
+                        }
                         context.go('/onboarding');
                       },
                       customButtonColor: const Color(0xFF1BB8E1),
@@ -145,14 +151,14 @@ class _SettingPageState extends State<SettingPage> {
                     CircleAvatar(
                       maxRadius: 60,
                       backgroundImage: NetworkImage(
-                        user.photoURL ?? placeholderImage,
+                        user?.photoURL ?? placeholderImage,
                       ),
                     ),
                     const SizedBox(
                       height: 25,
                     ),
                     Text(
-                      user.displayName ?? '',
+                      widget.isGuest ? 'Mode Tamu' : (user?.displayName ?? ''),
                       textAlign: TextAlign.center,
                       style: const TextStyle(
                         fontSize: 16,
@@ -164,7 +170,62 @@ class _SettingPageState extends State<SettingPage> {
                     ),
                     Column(
                       children: [
-                        InkWell(
+                        if (widget.isGuest)
+                          InkWell(
+                            onTap: () => context.go('/login'),
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(
+                                  horizontal: 8, vertical: 10),
+                              margin: const EdgeInsets.only(bottom: 12),
+                              decoration: BoxDecoration(
+                                color: const Color(0x0A1BB8E1),
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: Row(
+                                children: [
+                                  Container(
+                                    margin: const EdgeInsets.symmetric(
+                                        horizontal: 12),
+                                    height: 50,
+                                    width: 50,
+                                    decoration: const BoxDecoration(
+                                      color: Color(0x1F1BB8E1),
+                                      shape: BoxShape.circle,
+                                    ),
+                                    child: Container(
+                                      alignment: Alignment.center,
+                                      child: SvgPicture.asset(
+                                        'assets/icon/profile.svg',
+                                        height: 24,
+                                        width: 24,
+                                      ),
+                                    ),
+                                  ),
+                                  const Flexible(
+                                    child: SizedBox(
+                                      width: double.infinity,
+                                      child: Text(
+                                        'Masuk ke Akun',
+                                        textAlign: TextAlign.start,
+                                        style: TextStyle(
+                                          fontSize: 12,
+                                          fontWeight: FontWeight.w500,
+                                          color: Colors.black,
+                                        ),
+                                      ),
+                                    ),
+                                  ),
+                                  const Icon(
+                                    Icons.chevron_right,
+                                    size: 28,
+                                    color: Colors.black,
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ),
+                        if (!widget.isGuest)
+                          InkWell(
                           onTap: () async {
                             await context.push(
                               Uri(
@@ -347,8 +408,9 @@ class _SettingPageState extends State<SettingPage> {
                             ),
                           ),
                         ),
-                        InkWell(
-                          onTap: showModal,
+                        if (!widget.isGuest)
+                          InkWell(
+                            onTap: showModal,
                           child: Container(
                             padding: const EdgeInsets.symmetric(
                                 horizontal: 8, vertical: 10),
@@ -401,15 +463,16 @@ class _SettingPageState extends State<SettingPage> {
                             ),
                           ),
                         ),
-                        InkWell(
-                          onTap: () async {
-                            final url = Uri.parse(
-                              'https://docs.google.com/forms/d/1mUpZXTLvNU93C_bD-HeUTSTBVK1tRDE69t117dkE7ks/edit',
-                            );
-                            if (!await launchUrl(url)) {
-                              throw Exception('Could not launch $url');
-                            }
-                          },
+                        if (!widget.isGuest)
+                          InkWell(
+                            onTap: () async {
+                              final url = Uri.parse(
+                                'https://docs.google.com/forms/d/1mUpZXTLvNU93C_bD-HeUTSTBVK1tRDE69t117dkE7ks/edit',
+                              );
+                              if (!await launchUrl(url)) {
+                                throw Exception('Could not launch $url');
+                              }
+                            },
                           child: Container(
                             padding: const EdgeInsets.symmetric(
                                 horizontal: 8, vertical: 10),
@@ -490,12 +553,13 @@ class _SettingPageState extends State<SettingPage> {
       floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          context.go('/quiz_registration');
+          context.go(widget.isGuest ? '/main?guest=true' : '/quiz_registration');
         },
         child: const FaIcon(FontAwesomeIcons.graduationCap),
       ),
-      bottomNavigationBar: const BottomNavBar(
+      bottomNavigationBar: BottomNavBar(
         currentIndex: 1,
+        isGuest: widget.isGuest,
       ),
     );
   }

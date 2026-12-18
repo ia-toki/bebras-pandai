@@ -11,7 +11,7 @@ class SplashScreenV2 extends StatelessWidget {
         if (state is UpdateAvailable) {
           showUpdateDialogV2(context);
         } else if (state is UserUnauthenticated) {
-          context.go('/onboarding');
+          context.go('/login');
         } else if (state is UserUnregistered) {
           context.go('/register');
         } else if (state is UserRegistered) {
