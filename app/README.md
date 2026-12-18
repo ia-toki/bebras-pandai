@@ -64,15 +64,25 @@ buka situs**. Dari halaman aplikasi, pilih **Install app** di Chrome atau
 Edge. Di Safari pada iPhone, pilih **Bagikan** lalu
 **Tambahkan ke Layar Utama**.
 
-Setelah dibuka sekali saat online, PWA dapat dibuka tanpa koneksi.
-`service-worker.js` menyimpan berkas aplikasi dari `precache.json` yang dibuat
-oleh `make build_web`, gambar soal di `data/` saat dibuka, serta Firebase SDK
-dan Google Fonts. Mode Tamu berjalan offline. Masuk, latihan mingguan, dan buku
-PDF memerlukan internet.
+Saat pertama kali membuka aplikasi, pertahankan koneksi internet sampai
+unduhan awal selesai. PWA otomatis menyimpan aplikasi, Firebase SDK, pembaca
+PDF, dan seluruh buku Materi. Buku dan pembaca menambah sekitar 47 MB.
+Setelah itu, buka **Mode Tamu → Materi** untuk membaca buku tanpa internet,
+termasuk buku yang belum pernah dibuka. Gunakan jendela biasa agar data
+tetap tersimpan setelah sesi berakhir. Gambar soal dan Google Fonts disimpan
+saat digunakan. Masuk dan latihan mingguan memerlukan internet.
+
+Saat menjalankan `make build_web`, Python 3 mengunduh PDF.js dari rilis
+Mozilla dan memeriksa SHA-256 sebelum mengekstraknya. Arsip disimpan di
+`app/build/` untuk build berikutnya. Semua buku dalam `assets/pdfs/index.json`
+harus tersedia dengan SHA-256 yang sesuai. Build menyalin buku ke
+`app/data/pdfs/` dan pembaca ke `app/pdfjs/` di direktori keluaran.
+`precache.json` mencantumkan keduanya. Perubahan katalog atau pembaca
+memperbarui cache buku pada pemasangan berikutnya. Tautan Materi lama tetap
+dapat digunakan.
 
 Pada layar masuk, pilih **Masuk dengan Google** untuk latihan mingguan dan
-fitur akun, atau **Mode Tamu** untuk latihan arsip dengan pembahasan dan buku
-Bebras publik. Mode Tamu memuat soal dari `assets/guest/tasks.json`.
+fitur akun, atau **Mode Tamu** untuk mengakses materi buku Bebras publik.
 Latihan mingguan, riwayat nilai, dan pengaturan akun memerlukan
 login.
 

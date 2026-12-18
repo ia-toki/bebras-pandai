@@ -1,15 +1,22 @@
 # Panduan pemasangan Bebras Pandai
 
-Pengunjung masuk melalui halaman panduan. Bagian atas menampilkan tiga
-pilihan: **Langsung buka** (membuka aplikasi web), **Unduh di Google Play**,
-dan **Unduh di App Store**. Bagian bawah berisi langkah pemasangan PWA untuk
-akses offline, sesuai perangkat yang terdeteksi (Android, iPhone/iPad, atau
-komputer).
+Pengunjung masuk melalui halaman panduan. **Langsung buka** mengarah ke
+`/app/#onboard` untuk melihat pengenalan aplikasi. Sebelum Flutter dimuat,
+`app/web/index.html` menerjemahkan tautan ini ke rute `#/onboarding`.
+
+Panduan pemasangan PWA menyesuaikan langkah dengan perangkat pengunjung
+(Android, iPhone/iPad, atau komputer). Tombol **Buka Bebras Pandai** di
+setiap panduan menuju `/app` tanpa membuka pengenalan aplikasi. Tautan
+relatif mengikuti lokasi panduan saat aplikasi dipasang di subdirektori.
 
 Tombol toko masih bertanda **Segera hadir**. Setelah aplikasi terbit, buka
 `index.html`, lalu pada `#play-store` dan `#app-store` tambahkan `href` ke
 halaman toko, hapus `aria-disabled="true"`, dan hapus kelas `option-soon`.
 Ganti juga teks `Segera hadir` dengan keterangan singkat.
+
+Banner di `assets/bebras-banner.png` disalin dari `app/assets/images/bebras-banner.png`.
+Ikon SVG berasal dari [Google Play](https://play.google.com/store/apps)
+dan [App Store di Wikimedia Commons](https://commons.wikimedia.org/wiki/File:App_Store_%28iOS%29.svg).
 
 ## Deploy bersama aplikasi
 
@@ -38,7 +45,7 @@ ikut dipublikasikan. Tautan lama ke `app-onboard/` menuju halaman panduan.
 Untuk baris kedua, jalankan perintah berikut dari root repositori.
 
 ```sh
-make -C app build_web WEB_BASE_HREF=/bebras-pandai/
+make -C app build_web WEB_ORIGIN=https://contoh.id WEB_BASE_HREF=/bebras-pandai/
 ```
 
 Sajikan URL direktori dengan garis miring penutup, misalnya
@@ -53,6 +60,7 @@ Sajikan URL direktori dengan garis miring penutup, misalnya
 Setelah membuat build root, jalankan dari root repositori.
 
 ```sh
+make -C app build_web WEB_ORIGIN=https://bebras-pandai.ia-toki.workers.dev
 npx wrangler deploy --name bebras-pandai --assets app/build/web --compatibility-date 2027-01-01
 ```
 
@@ -69,8 +77,8 @@ python3 -m http.server 8080 --directory app/build/web
 
 Buka `http://localhost:8080/` untuk build root. Untuk build subdirektori,
 sajikan hasil build di bawah jalur yang sama dengan `WEB_BASE_HREF`.
-Uji deteksi di perangkat yang berbeda dan periksa tombol **Langsung buka
-situs**. Lakukan pemasangan dari halaman aplikasi.
+Uji deteksi di perangkat yang berbeda. Pastikan **Langsung buka** menampilkan
+pengenalan dan **Buka Bebras Pandai** membuka aplikasi untuk pemasangan.
 
 ## Referensi menu browser
 

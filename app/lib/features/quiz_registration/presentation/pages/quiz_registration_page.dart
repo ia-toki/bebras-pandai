@@ -381,7 +381,7 @@ class _QuizRegistrationPageState extends State<QuizRegistrationPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            const BebrasBrandHeader(),
+            const BebrasHomeHeader(),
             Center(
               child: Padding(
                 padding: const EdgeInsets.fromLTRB(24, 32, 24, 32),
@@ -398,7 +398,7 @@ class _QuizRegistrationPageState extends State<QuizRegistrationPage> {
                           fontSize: 18,
                         ),
                       ),
-                      const SizedBox(height: 24),
+                      const SizedBox(height: 30),
                       SizedBox(
                         width: 230,
                         child: Button(

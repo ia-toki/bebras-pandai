@@ -213,7 +213,7 @@ GoRouter router = GoRouter(
           return PdfViewerPage(
             pdfUrl: state.queryParameters['pdfUrl'],
             title: state.queryParameters['title'],
-            id: state.queryParameters['id'],
+            id: state.pathParameters['id'] ?? state.queryParameters['id'],
           );
         }),
     GoRoute(

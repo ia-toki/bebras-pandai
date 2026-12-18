@@ -20,26 +20,35 @@ class _MaterialMenuState extends State<MaterialMenu> {
   String basePath =
       '/storage/emulated/0/Android/data/com.toki.bebras_pandai/files/PDF_Download/';
   int filterIndex = 0;
-  String? selectedValue;
-
-  MaterialRepository materialRepository = MaterialRepository();
-  late Stream<QuerySnapshot> materialsStream;
+  final materialRepository = MaterialRepository();
+  late Stream<List<LearningMaterial>> materialsStream;
+  late final _availableBanners = Future.wait(imgList.map((url) async {
+    final image = NetworkImage(url);
+    var loaded = true;
+    await precacheImage(image, context, onError: (_, __) => loaded = false);
+    return loaded ? image : null;
+  }));
 
   @override
   void initState() {
-    if (!widget.isGuest) {
-      context.read<HomeCubit>().fetchUser();
-    }
     super.initState();
     _initializeStream();
   }
 
-  Future<void> _initializeStream() async {
-    try {
-      materialsStream = materialRepository.getListMaterials();
-    } catch (e) {
-      print('Error initializing stream: $e');
+  @override
+  void didUpdateWidget(MaterialMenu oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.isGuest != widget.isGuest) {
+      _initializeStream();
     }
+  }
+
+  void _initializeStream() {
+    if (!widget.isGuest) {
+      context.read<HomeCubit>().fetchUser();
+    }
+    materialsStream =
+        materialRepository.getListMaterials(isGuest: widget.isGuest);
   }
 
   Widget materialTab(String text, int index) {
@@ -154,132 +163,88 @@ class _MaterialMenuState extends State<MaterialMenu> {
     );
   }
 
+  Widget _greeting(String name) {
+    return RichText(
+      maxLines: 2,
+      overflow: TextOverflow.ellipsis,
+      text: TextSpan(
+        text: 'Selamat Datang\n',
+        style: const TextStyle(
+          color: Colors.white,
+          fontSize: 20,
+          fontWeight: FontWeight.w400,
+        ),
+        children: [
+          TextSpan(
+            text: toBeginningOfSentenceCase('$name!'),
+            style: const TextStyle(fontWeight: FontWeight.w600),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return BebrasScaffold(
       fullWidth: true,
-      body: Stack(
+      body: Column(
         children: [
-          ClipPath(
-            clipper: ClipPathClass(),
-            child: Container(
-              height: 250,
-              color: const Color(0xFF1BB8E1),
-            ),
-          ),
-          Align(
+          Stack(
             alignment: Alignment.topCenter,
+            children: [
+              // The original curve ends 30 px above its clip box at the center.
+              Positioned.fill(
+                bottom: -30,
+                child: ClipPath(
+                  clipper: ClipPathClass(),
+                  child: const ColoredBox(color: Color(0xFF1BB8E1)),
+                ),
+              ),
+              SizedBox(
+                height: 168,
+                width: double.infinity,
+                child: Center(
+                  child: ConstrainedBox(
+                    constraints: const BoxConstraints(maxWidth: 720),
+                    child: Padding(
+                      padding: const EdgeInsets.fromLTRB(25, 32, 25, 0),
+                      child: Align(
+                        alignment: Alignment.topLeft,
+                        child: widget.isGuest
+                            ? _greeting('Tamu')
+                            : BlocBuilder<HomeCubit, HomeState>(
+                                builder: (_, state) => state is HomeSuccess
+                                    ? _greeting(state.user.name)
+                                    : const SizedBox.shrink(),
+                              ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+          Expanded(
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 720),
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 25),
                 child: Column(
                   children: [
-                    Padding(
-                      padding: const EdgeInsets.only(top: 32),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          if (widget.isGuest)
-                            RichText(
-                              text: const TextSpan(
-                                text: 'Selamat Datang\n',
-                                style: TextStyle(
-                                  color: Colors.white,
-                                  fontSize: 20,
-                                  fontWeight: FontWeight.w400,
-                                ),
-                                children: <TextSpan>[
-                                  TextSpan(
-                                    text: 'Tamu!',
-                                    style: TextStyle(
-                                      color: Colors.white,
-                                      fontSize: 20,
-                                      fontWeight: FontWeight.w600,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            )
-                          else
-                            BlocBuilder<HomeCubit, HomeState>(
-                                builder: (context, state) {
-                            if (state is HomeSuccess) {
-                              return RichText(
-                                text: TextSpan(
-                                  text: 'Selamat Datang\n',
-                                  style: const TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 20,
-                                    fontWeight: FontWeight.w400,
-                                  ),
-                                  children: <TextSpan>[
-                                    TextSpan(
-                                      text: toBeginningOfSentenceCase(
-                                        '${state.user.name}!',
-                                      ),
-                                      style: const TextStyle(
-                                        color: Colors.white,
-                                        fontSize: 20,
-                                        fontWeight: FontWeight.w600,
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              );
-                            }
-                            return Container();
-                          }),
-                          const SizedBox(height: 30),
-                          CarouselSlider(
-                            items: imgList
-                                .map(
-                                  (item) => InkWell(
-                                    onTap: () async {
-                                      final Uri url = Uri.parse(
-                                          'https://bebras.or.id/v3/bebras-indonesia-challenge-2023/');
-                                      if (!await launchUrl(url)) {
-                                        throw Exception(
-                                            'Could not launch $url');
-                                      }
-                                    },
-                                    child: Container(
-                                      width: double.infinity,
-                                      decoration: BoxDecoration(
-                                        borderRadius: BorderRadius.circular(10),
-                                        color: Colors.transparent,
-                                      ),
-                                      child: ClipRRect(
-                                        borderRadius: BorderRadius.circular(10),
-                                        child: Image.network(
-                                          item,
-                                          fit: BoxFit.cover,
-                                          width: double.infinity,
-                                          errorBuilder: (_, __, ___) =>
-                                              Container(
-                                            color: const Color(0xFFE6F7FC),
-                                            alignment: Alignment.center,
-                                            child: const Icon(
-                                              Icons
-                                                  .image_not_supported_outlined,
-                                              color: Color(0xFF1BB8E1),
-                                            ),
-                                          ),
-                                        ),
-                                      ),
-                                    ),
-                                  ),
-                                )
-                                .toList(),
-                            options: CarouselOptions(
-                              height: 150,
-                              viewportFraction: 1,
-                              autoPlay: true,
-                              autoPlayInterval: const Duration(seconds: 3),
-                            ),
-                          ),
-                        ],
-                      ),
+                    FutureBuilder<List<NetworkImage?>>(
+                      future: _availableBanners,
+                      builder: (_, snapshot) {
+                        final images =
+                            snapshot.data?.whereType<NetworkImage>().toList();
+                        if (images == null || images.isEmpty) {
+                          return const SizedBox.shrink();
+                        }
+                        return Padding(
+                          padding: const EdgeInsets.only(top: 12),
+                          child: _banners(images),
+                        );
+                      },
                     ),
                     buildMaterialCategory(context),
                     Expanded(child: buildMaterialList()),
@@ -293,7 +258,8 @@ class _MaterialMenuState extends State<MaterialMenu> {
       floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          context.go(widget.isGuest ? '/main?guest=true' : '/quiz_registration');
+          context
+              .go(widget.isGuest ? '/main?guest=true' : '/quiz_registration');
         },
         child: const FaIcon(FontAwesomeIcons.graduationCap),
       ),
@@ -330,7 +296,10 @@ class _MaterialMenuState extends State<MaterialMenu> {
             scrollDirection: Axis.horizontal,
             children: <Widget>[
               ...bebrasGroupList.map(
-                (e) => materialTab(e.label, e.index),
+                (e) => materialTab(
+                  widget.isGuest && e.key == 'umum' ? 'Semua' : e.label,
+                  e.index,
+                ),
               ),
             ],
           ),
@@ -339,36 +308,67 @@ class _MaterialMenuState extends State<MaterialMenu> {
     );
   }
 
+  Widget _banners(List<NetworkImage> images) {
+    return CarouselSlider(
+      options: CarouselOptions(
+        height: 150,
+        viewportFraction: 1,
+        autoPlay: images.length > 1,
+        enableInfiniteScroll: images.length > 1,
+        autoPlayInterval: const Duration(seconds: 3),
+      ),
+      items: [
+        for (final image in images)
+          InkWell(
+            onTap: () async {
+              final url = Uri.parse(
+                'https://bebras.or.id/v3/bebras-indonesia-challenge-2023/',
+              );
+              if (!await launchUrl(url)) {
+                throw Exception('Could not launch $url');
+              }
+            },
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(10),
+              child: Image(
+                image: image,
+                fit: BoxFit.cover,
+                width: double.infinity,
+                errorBuilder: (_, __, ___) => const SizedBox.shrink(),
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+
   Widget buildMaterialList() {
     return Padding(
       padding: const EdgeInsets.only(top: 10),
-      child: StreamBuilder<QuerySnapshot>(
+      child: StreamBuilder<List<LearningMaterial>>(
+        key: ValueKey(widget.isGuest),
         stream: materialsStream,
-        builder: (
-          BuildContext context,
-          AsyncSnapshot<QuerySnapshot> snapshot,
-        ) {
+        builder: (context, snapshot) {
           if (snapshot.hasError) {
-            return const Center(child: Text('Something went wrong'));
+            return const Center(child: Text('Materi gagal dimuat.'));
           }
 
-          if (snapshot.connectionState == ConnectionState.waiting) {
+          if (!snapshot.hasData) {
             return const Center(
               child: CircularProgressIndicator(),
             );
           }
 
-          final items = snapshot.data!.docs.where((d) {
-            final materialDoc = d.data()! as Map<String, dynamic>;
-            return materialDoc['challenge_group'] ==
-                bebrasGroupList[filterIndex].key;
-          }).map((d) {
-            final materialDoc = d.data()! as Map<String, dynamic>;
+          final group = bebrasGroupList[filterIndex].key;
+          final showAll = widget.isGuest && group == 'umum';
+          final items = snapshot.data!.where((book) {
+            return showAll || book.group == group;
+          }).map((book) {
             return materialItem(
-              d.id,
-              materialDoc['title'] as String,
-              materialDoc['url'] as String,
-              !kIsWeb && File('$basePath${d.id}.pdf').existsSync(),
+              book.id,
+              book.title,
+              book.url,
+              !kIsWeb && File('$basePath${book.id}.pdf').existsSync(),
             );
           }).toList();
 

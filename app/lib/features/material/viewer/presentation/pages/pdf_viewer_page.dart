@@ -21,16 +21,28 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
       '/storage/emulated/0/Android/data/com.toki.bebras_pandai/files/PDF_Download/';
   String localPathPdf = '';
   String remotePathPdf = '';
-  late final Future<String> _webPdfUrl;
+  late final Future<WebPdfSource> _webPdf;
 
   @override
   void initState() {
     super.initState();
     if (kIsWeb) {
-      _webPdfUrl = _getDownloadUrl(widget.pdfUrl.toString());
+      _webPdf = _resolveWebPdf();
     } else {
       initializePdf();
     }
+  }
+
+  Future<WebPdfSource> _resolveWebPdf() async {
+    final book = await catalogPdfSource(
+      id: widget.id,
+      url: widget.pdfUrl,
+      base: Uri.base,
+      viewerPath: const String.fromEnvironment('BEBRAS_PDF_VIEWER'),
+    );
+    if (book != null) return book;
+    final uri = Uri.parse(await _getDownloadUrl(widget.pdfUrl!));
+    return (viewer: uri, file: uri);
   }
 
   Future<void> initializePdf() async {
@@ -59,12 +71,12 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
         ),
         actions: [
           if (kIsWeb)
-            FutureBuilder<String>(
-              future: _webPdfUrl,
+            FutureBuilder<WebPdfSource>(
+              future: _webPdf,
               builder: (context, snapshot) {
                 if (!snapshot.hasData) return const SizedBox.shrink();
                 return Link(
-                  uri: Uri.parse(snapshot.data!),
+                  uri: snapshot.data!.file,
                   target: LinkTarget.blank,
                   builder: (context, openLink) => IconButton(
                     tooltip: 'Buka di tab baru',
@@ -114,8 +126,8 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
   }
 
   Widget _buildWebViewer() {
-    return FutureBuilder<String>(
-      future: _webPdfUrl,
+    return FutureBuilder<WebPdfSource>(
+      future: _webPdf,
       builder: (context, snapshot) {
         if (snapshot.hasError) {
           return const Center(
@@ -129,7 +141,7 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
           return const Center(child: CircularProgressIndicator());
         }
         return SizedBox.expand(
-          child: buildWebPdfFrame(snapshot.data!),
+          child: buildWebPdfFrame(snapshot.data!.viewer.toString()),
         );
       },
     );

@@ -2,7 +2,7 @@ if (
   window.matchMedia?.("(display-mode: standalone)").matches ||
   window.navigator.standalone === true
 ) {
-  window.location.replace("app/#/onboarding");
+  window.location.replace("app/");
 }
 
 function detectDevice({ userAgent, userAgentData, maxTouchPoints }) {

@@ -40,19 +40,14 @@ a:focus-visible {
   margin-inline: auto;
 }
 .brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 14px;
-  color: var(--paper);
-  font-size: 16px;
-  font-weight: 600;
-  text-decoration: none;
+  display: block;
+  width: min(220px, 80%);
+  margin: 0 auto 14px;
 }
 .brand img {
   display: block;
-  border-radius: 6px;
-  background: var(--paper);
+  width: 100%;
+  height: auto;
 }
 h1, h2, p, figure { margin: 0; }
 .curved-hero h1 {
@@ -118,8 +113,10 @@ h1, h2, p, figure { margin: 0; }
   box-shadow: 0 6px 16px rgba(27, 184, 225, .24);
 }
 .option:hover { background: var(--brand-dark); }
-.option svg {
+.option img, .option svg {
   flex: none;
+}
+.option svg {
   fill: none;
   stroke: currentColor;
   stroke-width: 2;
@@ -149,12 +146,13 @@ h1, h2, p, figure { margin: 0; }
   color: var(--paper);
   font-size: clamp(13px, 3.7vw, 15px);
   font-weight: 600;
-  white-space: nowrap;
+  width: max-content;
+  text-align: center;
   text-decoration: none;
   box-shadow: 0 6px 20px rgba(18, 18, 20, .25);
   transition: opacity .2s ease, visibility .2s;
 }
-.offline-hint span { color: #8FE3F7; }
+.offline-hint span { color: #8FE3F7; white-space: nowrap; }
 .offline-hint.is-hidden { opacity: 0; visibility: hidden; }
 .guide { scroll-margin-top: 16px; }
 
@@ -300,10 +298,11 @@ figcaption { margin-top: 6px; color: var(--copy); font-size: 12px; line-height: 
 .page.intro { padding-bottom: 24px; }
 
 /* Short screens: no room for a floating bar, so it sits under the choices. */
-@media (max-height: 700px) {
+@media (max-height: 735px), (max-width: 340px) {
   .offline-hint {
     position: static;
-    display: table;
+    display: block;
+    max-width: 100%;
     margin: 0 auto;
     transform: none;
   }

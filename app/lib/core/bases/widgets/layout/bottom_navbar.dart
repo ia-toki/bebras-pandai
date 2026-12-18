@@ -22,7 +22,8 @@ Future<void> showGuestLoginModal(BuildContext context) {
             ),
             const SizedBox(height: 8),
             const Text(
-              'Masuk ke akun untuk mengakses latihan mingguan, materi, dan pengaturan.',
+              'Dalam Mode Tamu, kamu bisa mengakses menu Materi. '
+              'Masuk ke akun untuk menggunakan fitur lain.',
             ),
             const SizedBox(height: 16),
             ElevatedButton(

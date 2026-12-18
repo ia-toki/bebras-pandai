@@ -72,13 +72,21 @@ class LoginPageV2 extends StatelessWidget {
                                   ),
                                 ),
                                 const SizedBox(height: 8),
-                                OutlinedButton(
-                                  onPressed:
-                                      busy
-                                          ? null
-                                          : () =>
-                                              context.go('/main?guest=true'),
-                                  child: const Text('Mode Tamu'),
+                                TextButton(
+                                  style: TextButton.styleFrom(
+                                    foregroundColor: const Color(0xFF007795),
+                                    minimumSize: const Size(64, 48),
+                                  ),
+                                  onPressed: busy
+                                      ? null
+                                      : () => context.go('/main?guest=true'),
+                                  child: const Text(
+                                    'Mode Tamu',
+                                    style: TextStyle(
+                                      decoration: TextDecoration.underline,
+                                      fontWeight: FontWeight.w600,
+                                    ),
+                                  ),
                                 ),
                               ],
                             );

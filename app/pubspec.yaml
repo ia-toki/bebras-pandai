@@ -101,7 +101,6 @@ flutter:
     - assets/icon/
     - assets/images/
     - assets/images/flags/
-    - assets/guest/
     - assets/pdfs/index.json
     - .env
     - pubspec.yaml
