@@ -39,13 +39,16 @@ Silahkan menuju [app](app) untuk mengakses direktori utama aplikasi.
 Kita menggunakan arsitektur *monorepo* di repositori ini. Selain `app` sebagai direktori utama, terdapat bagian-bagian lain untuk mempermudah/mengotomatisasi operasional.
 
 #### Kontribusi
-Silahkan menuju [CONTRIBUTING.md](docs/CONTRIBUTING.md) mengenai penjelasan cara berkontribusi.
 
-<!--
-<a href = "https://github.com/ia-toki/bebras-pandai/graphs/contributors">
-    <img src = "https://contrib.rocks/image?repo=ia-toki/bebras-pandai"/>
+Terima kasih kepada seluruh kontributor yang telah ikut membangun **Bebras Pandai**!
+
+<a href="https://github.com/ia-toki/bebras-pandai/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ia-toki/bebras-pandai" alt="Kontributor Bebras Pandai" width="360" />
 </a>
--->
+
+<br>
+
+Ingin ikut berkontribusi? Silakan baca panduan di [CONTRIBUTING.md](docs/CONTRIBUTING.md), [SOP Pengelolaan Data](docs/SOP.md), dan [Dokumentasi Data Soal](data/README.md).
 
 <br>
 
@@ -53,7 +56,7 @@ Silahkan menuju [CONTRIBUTING.md](docs/CONTRIBUTING.md) mengenai penjelasan cara
 
 ### Tantangan Bebras Indonesia
 tautan: https://bebras.or.id/v3/ \
-<img src="https://pandai.bebras.or.id/img/bebrasIndo.039c5a0c.png" alt="alt text" width=170>
+<img src="https://bebras.or.id/v3/wp-content/uploads/2017/10/cropped-logo-bebras-ind-red-maskot-300x54.png" alt="Logo Bebras Indonesia" width="220" />
 
 Tantangan Bebras Indonesia adalah kompetisi yang dilaksanakan secara online dan serentak dengan memberikan soal-soal yang telah dipersiapkan dalam [Workshop Bebras Internasional](https://www.bebras.org/workshops.html), pada <ins>periode bebras week di minggu kedua bulan November</ins>. \
 Tantangan Bebras Indonesia dibagi dalam 4 kategori, yaitu:
@@ -69,29 +72,49 @@ Tantangan Bebras Indonesia dibagi dalam 4 kategori, yaitu:
 <br>
 
 ### Gerakan Pandai
-tautan: https://pandai.bebras.or.id/ \
-<img src="https://pandai.bebras.or.id/img/logogerpan.a2d95a8f.png" alt="alt text" style="margin-top:10px; width:150px">
 
-Kegiatan yang dilaksanakan oleh Bebras Indonesia dengan dukungan [google.org](https://www.google.org/) untuk menebarkan dan mengajarkan penguasaan `Computational Thinking` kepada 2 juta siswa, melalui 22.000 guru berbagai mapel di 22 daerah di Indonesia.
+<a href="https://bebras.or.id/v3/bebras-pandai/">
+  <img src="https://bebras.or.id/v3/wp-content/uploads/2021/02/Bebras-PANDAI.jpg" alt="Logo Gerakan Pandai" width="220" />
+</a>
+
+Kegiatan yang dilaksanakan oleh **Bebras Indonesia** dengan dukungan [Google.org](https://www.google.org/) untuk menebarkan dan mengajarkan penguasaan *Computational Thinking* kepada **2 juta siswa**, melalui **22.000 guru** berbagai mata pelajaran di **22 daerah** di Indonesia. Selengkapnya di [bebras.or.id/v3/bebras-pandai](https://bebras.or.id/v3/bebras-pandai/).
 
 <br>
 
 ## Lisensi
-Karya ini dilisensikan di bawah [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/) \
+Karya ini dilisensikan di bawah [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](LICENSE). \
 [![CC BY-NC-SA 4.0](https://licensebuttons.net/i/l/by-nc-sa/transparent/99/99/99/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/) \
-Hal ini berarti Anda bebas untuk menggunakan dan mendistribusikan karya ini, dengan ketentuan:
-- `Attribution`: Apabila Anda menggunakan materi-materi pada karya ini, Anda harus memberikan kredit dengan mencantumkan sumber dari materi yang Anda gunakan.
-- `NonCommercial`: Anda tidak boleh menggunakan karya ini untuk keperluan komersial, seperti menjual ulang karya ini.
-- `ShareAlike`: Apabila Anda mengubah atau membuat turunan dari materi-materi pada karya ini, Anda harus menyebarluaskan kontribusi Anda di bawah lisensi yang sama dengan karya asli.
+Lihat berkas [LICENSE](LICENSE) untuk ketentuan lengkap.
 
 <br>
 
 ## Didukung Oleh
 
-<img src="https://avatars.githubusercontent.com/u/11017218" alt="IA TOKI" width=60>
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_of_Ministry_of_Education_and_Culture_of_Republic_of_Indonesia.svg/800px-Logo_of_Ministry_of_Education_and_Culture_of_Republic_of_Indonesia.svg.png" alt="Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Republik Indonesia" width=60>
-
-<img src="https://www.bebras.org/sites/all/themes/bebrasorgtheme/img/vu-logo.png" alt="Bebras Internasinal" width=60>
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Google_org_logo.svg/1260px-Google_org_logo.svg.png" alt="Google.org" width=130>
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://alumni.toki.id/">
+        <img src="https://avatars.githubusercontent.com/u/11017218" alt="IA-TOKI" width="64" /><br />
+        <sub><b>IA-TOKI</b></sub>
+      </a>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.kemendikdasmen.go.id/">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9c/Logo_of_Ministry_of_Education_and_Culture_of_Republic_of_Indonesia.svg" alt="Kemendikdasmen RI" width="64" /><br />
+        <sub><b>Kemendikdasmen RI</b></sub>
+      </a>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.bebras.org/">
+        <img src="https://www.bebras.org/logo.png" alt="Bebras International" width="64" /><br />
+        <sub><b>Bebras International</b></sub>
+      </a>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.google.org/">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d2/Google_org_logo.svg" alt="Google.org" width="120" /><br />
+        <sub><b>Google.org</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>

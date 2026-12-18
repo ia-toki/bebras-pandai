@@ -49,7 +49,7 @@ keywords
   [words]        =
   [website]      =
 ```
-Contoh file bisa Anda temukan di [data/bebras_task/penegak/2016/2016-BE-01.json](https://github.com/ia-toki/bebras-pandai/tree/main/data/bebras_task/penegak/2016/2016-BE-01.json) <br>
+Contoh file bisa Anda temukan di [data/bebras_task/penegak/2016/2016-BE-01.json](../data/bebras_task/penegak/2016/2016-BE-01.json) <br>
 
 Persyaratan:
 - Mengerti cara mengoperasikan `git`
@@ -101,7 +101,7 @@ Silahkan membaca penjelasan SOP berikut untuk detail tugas: <br>
     ```
 
 ### D. Mengupdate Data `Bebras Task`
-1. Unggah data ke [data/bebras_task](https://github.com/ia-toki/bebras-pandai/tree/main/data/bebras_task) menggunakan `git`
+1. Unggah data ke [data/bebras_task](../data/bebras_task) menggunakan `git`
 1. Umumkan di group tautan PR yang baru saja dibuat
 
 ### E. Mereview PR Data `Bebras Task`
