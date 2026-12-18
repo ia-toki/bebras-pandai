@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Chrome komputer: ikon Instal di bilah alamat, lalu Instal">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#CDE9F7" stroke-width="2"/></pattern><style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:700;fill:#12264A}</style></defs><rect width="1200" height="800" fill="#EAF7FD"/><rect width="1200" height="800" fill="url(#g)"/>
+<rect x="60" y="80" width="1080" height="660" rx="30" fill="#fff" stroke="#12264A" stroke-width="6"/>
+<path d="M60 110a30 30 0 0 1 30-30h1020a30 30 0 0 1 30 30v50H60z" fill="#12264A"/>
+<g fill="#fff"><circle cx="110" cy="122" r="11"/><circle cx="148" cy="122" r="11"/><circle cx="186" cy="122" r="11"/></g>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M990 122h26"/><rect x="1036" y="110" width="24" height="24"/><path d="M1082 110l24 24m0-24-24 24"/></g>
+<g fill="none" stroke="#12264A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M100 210h36m-16-16-16 16 16 16"/><path d="M200 210h-36m16-16 16 16-16 16"/><path d="M262 198a20 20 0 1 0 6 18m0-26v14h-14"/></g>
+<rect x="310" y="176" width="700" height="68" rx="34" fill="#EEF4F8" stroke="#9AB3C8" stroke-width="3"/>
+<text x="560" y="223" font-size="34" text-anchor="middle">Bebras Pandai</text>
+<rect x="930" y="182" width="56" height="56" rx="10" fill="#fff" stroke="#1BB8E1" stroke-width="5"/>
+<path d="M958 194v26m-12-12 12 12 12-12M944 226h28" fill="none" stroke="#12264A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#12264A"><circle cx="1070" cy="196" r="5"/><circle cx="1070" cy="210" r="5"/><circle cx="1070" cy="224" r="5"/></g>
+<path d="M60 280h1080" stroke="#C9D6E2" stroke-width="3"/>
+<rect x="330" y="330" width="540" height="340" rx="26" fill="#fff" stroke="#12264A" stroke-width="5"/>
+<rect x="555" y="360" width="90" height="90" rx="16" fill="#fff" stroke="#1BB8E1" stroke-width="7"/>
+<path d="M600 378v40m-18-18 18 18 18-18M578 432h44" fill="none" stroke="#12264A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="510" font-size="38" text-anchor="middle">Bebras Pandai</text>
+<rect x="420" y="550" width="360" height="90" rx="22" fill="#A8EEF8" stroke="#1BB8E1" stroke-width="6"/>
+<text x="600" y="610" font-size="40" text-anchor="middle">Instal</text>
+</svg>

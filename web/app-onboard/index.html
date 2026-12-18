@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Belajar Computational Thinking dengan latihan dan materi Bebras.">
+  <meta name="theme-color" content="#1BB8E1">
+  <title>Bebras Pandai</title>
+  <link rel="icon" href="app/favicon.png" type="image/png">
+  <link rel="manifest" href="app/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script src="onboard.js?v=1"></script>
+</head>
+<body>
+  <div class="first-screen">
+  <header class="curved-hero">
+    <div class="curved-inner">
+      <a class="brand" href="./">
+        <img src="assets/b-logo.svg" width="28" height="28" alt="">
+        <span>Bebras Pandai</span>
+      </a>
+      <h1>Selamat datang di Bebras Pandai</h1>
+      <p class="lead">Belajar Computational Thinking dengan latihan dan materi Bebras.</p>
+    </div>
+  </header>
+
+  <div class="page intro">
+    <div class="avatar-badge">
+      <img src="assets/bebras-logo.png" width="120" height="120" alt="Logo berang-berang Bebras">
+    </div>
+
+    <section class="welcome">
+      <h2 class="choose-title">Belajar pakai apa?</h2>
+      <div class="options">
+        <a class="option" href="app/#/onboarding">
+          <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+          <span><strong>Langsung buka</strong><small>Belajar sekarang di browser</small></span>
+        </a>
+        <!-- Saat tautan toko sudah ada: tambahkan href, hapus aria-disabled dan kelas option-soon. -->
+        <a class="option option-soon" id="play-store" aria-disabled="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>
+          <span><strong>Unduh di Google Play</strong><small>Segera hadir</small></span>
+        </a>
+        <a class="option option-soon" id="app-store" aria-disabled="true">
+          <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+          <span><strong>Unduh di App Store</strong><small>Segera hadir</small></span>
+        </a>
+      </div>
+      <p class="grownup">👋 Ajak ayah, ibu, atau guru untuk menemani, ya.</p>
+    </section>
+
+    <a class="offline-hint" href="#panduan">📶 Mau belajar tanpa internet? <span>Lihat caranya ↓</span></a>
+  </div>
+  </div>
+
+  <main class="page">
+    <section class="guide" id="panduan">
+      <h2 class="guide-title">Pasang untuk belajar tanpa internet</h2>
+      <section class="device-guide" id="android" aria-labelledby="android-title">
+        <h2 id="android-title">Pasang di HP Android</h2>
+        <div class="browser-note">
+          <p>⚠️ Buka halaman ini di <strong>Chrome</strong> dulu, ya.</p>
+          <a class="step-button open-in-chrome" href="#">Buka di Chrome</a>
+        </div>
+        <ol class="steps" role="list">
+          <li>Ketuk tombol biru ini.<br><a class="step-button" href="app/#/onboarding">Buka Bebras Pandai</a></li>
+          <li>Ketuk titik tiga <span class="key" aria-label="titik tiga">⋮</span> di pojok kanan atas.</li>
+          <li>Ketuk <span class="key">Instal dan buat pintasan</span></li>
+          <li>Ketuk <span class="key key-blue">Instal</span></li>
+          <li>Cari gambar Bebras di layar HP. Ketuk untuk mulai! 🎉</li>
+        </ol>
+        <figure>
+          <img src="assets/android.svg" width="1200" height="800" loading="lazy" alt="Gambar menu Chrome: Instal dan buat pintasan, lalu tombol Instal.">
+          <figcaption>Begini bentuk langkah 3 dan 4</figcaption>
+        </figure>
+        <div class="help">
+          <p class="help-title">Tidak ketemu? (untuk orang dewasa)</p>
+          <p>Gunakan <strong>Chrome</strong>. Di beberapa versi, tulisannya <strong>Tambahkan ke layar utama</strong> atau <strong>Instal aplikasi</strong>.</p>
+        </div>
+      </section>
+
+      <section class="device-guide" id="ios" aria-labelledby="ios-title">
+        <h2 id="ios-title">Pasang di iPhone atau iPad</h2>
+        <div class="browser-note">
+          <p>⚠️ Buka halaman ini di <strong>Safari</strong> dulu, ya.</p>
+          <p class="browser-note-sub">Orang dewasa: salin alamat halaman ini, lalu tempel di Safari.</p>
+        </div>
+        <ol class="steps" role="list">
+          <li>Ketuk tombol biru ini.<br><a class="step-button" href="app/#/onboarding">Buka Bebras Pandai</a></li>
+          <li>Ketuk tombol Bagikan <span class="key" aria-label="Bagikan"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M8 11H5v10h14V11h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+          <li>Geser ke bawah. Ketuk <span class="key">Tambah ke Layar Utama</span></li>
+          <li>Ketuk <span class="key key-blue">Tambah</span></li>
+          <li>Cari gambar Bebras di layar. Ketuk untuk mulai! 🎉</li>
+        </ol>
+        <figure>
+          <img src="assets/ios.svg" width="1200" height="800" loading="lazy" alt="Gambar Safari: Tambah ke Layar Utama, lalu tombol Tambah.">
+          <figcaption>Begini bentuk langkah 3 dan 4</figcaption>
+        </figure>
+        <div class="help">
+          <p class="help-title">Tidak ketemu? (untuk orang dewasa)</p>
+          <p>Gunakan <strong>Safari</strong>. Jika tombol <strong>Bagikan</strong> tidak terlihat, ketuk <strong>⋯</strong> dulu. Jika ada sakelar <strong>Buka sebagai App Web</strong>, nyalakan sebelum mengetuk <strong>Tambah</strong>.</p>
+        </div>
+      </section>
+
+      <section class="device-guide" id="web" aria-labelledby="web-title">
+        <h2 id="web-title">Pasang di komputer</h2>
+        <div class="browser-note">
+          <p>⚠️ Buka halaman ini di <strong>Chrome</strong> dulu, ya.</p>
+          <p class="browser-note-sub">Orang dewasa: salin alamat halaman ini, lalu tempel di Chrome, Edge, atau Safari.</p>
+        </div>
+        <ol class="steps" role="list">
+          <li>Klik tombol biru ini.<br><a class="step-button" href="app/#/onboarding">Buka Bebras Pandai</a></li>
+          <li>Lihat ke atas, di ujung kanan kotak alamat. Klik ikon <span class="key" aria-label="Instal"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 4h16v16H4zM12 7v8M8.5 11.5 12 15l3.5-3.5M8 18h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></li>
+          <li>Klik <span class="key key-blue">Instal</span></li>
+          <li>Bebras Pandai terbuka sendiri. Selesai! 🎉</li>
+        </ol>
+        <figure>
+          <img src="assets/web.svg" width="1200" height="800" loading="lazy" alt="Gambar ikon Instal di kotak alamat Chrome dan tombol Instal.">
+          <figcaption>Begini bentuk langkah 2 dan 3</figcaption>
+        </figure>
+        <div class="help">
+          <p class="help-title">Tidak ketemu? (untuk orang dewasa)</p>
+          <p>Di <strong>Chrome</strong>, buka <strong>Lainnya (⋮)</strong> → <strong>Transmisikan, simpan, dan bagikan</strong> → <strong>Instal halaman sebagai aplikasi</strong>.</p>
+          <p>Di <strong>Edge</strong>, klik ikon pemasangan di bilah alamat, atau <strong>Pengaturan dan lainnya (⋯)</strong> → <strong>Aplikasi</strong> → <strong>Instal situs ini sebagai aplikasi</strong>.</p>
+          <p>Di <strong>Safari</strong> (macOS Sonoma 14 atau lebih baru), menu <strong>File</strong> → <strong>Tambah ke Dock</strong> → <strong>Tambah</strong>.</p>
+        </div>
+      </section>
+
+      <div class="parents">
+        <p><strong>Untuk orang tua dan guru:</strong> setelah dipasang dan dibuka sekali saat ada internet, Mode Tamu dan latihan arsip bisa dibuka tanpa internet, termasuk gambar soal yang pernah dibuka. Masuk dengan Google, latihan mingguan, dan buku PDF tetap memerlukan internet.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

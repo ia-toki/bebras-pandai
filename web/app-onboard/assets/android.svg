@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Menu Chrome Android: Instal dan buat pintasan, lalu Instal">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#CDE9F7" stroke-width="2"/></pattern><style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:700;fill:#12264A}</style></defs><rect width="1200" height="800" fill="#EAF7FD"/><rect width="1200" height="800" fill="url(#g)"/>
+<rect x="40" y="130" width="640" height="560" rx="36" fill="#fff" stroke="#12264A" stroke-width="6"/>
+<path d="M40 250h640" stroke="#12264A" stroke-width="4"/>
+<path d="M78 205l30-28 30 28v24h-60z" fill="none" stroke="#12264A" stroke-width="7" stroke-linejoin="round"/>
+<rect x="160" y="160" width="400" height="66" rx="33" fill="#EEF4F8" stroke="#9AB3C8" stroke-width="3"/>
+<text x="360" y="206" font-size="34" text-anchor="middle">Bebras Pandai</text>
+<rect x="584" y="160" width="66" height="66" rx="12" fill="#fff" stroke="#1BB8E1" stroke-width="6"/>
+<g fill="#12264A"><circle cx="617" cy="176" r="6"/><circle cx="617" cy="193" r="6"/><circle cx="617" cy="210" r="6"/></g>
+<path d="M90 290h470l30-40 30 40h20a24 24 0 0 1 24 24v170a24 24 0 0 1-24 24H90a24 24 0 0 1-24-24V314a24 24 0 0 1 24-24z" fill="#fff" stroke="#12264A" stroke-width="5"/>
+<rect x="96" y="340" width="540" height="96" rx="22" fill="#fff" stroke="#1BB8E1" stroke-width="8"/>
+<text x="366" y="402" font-size="36" text-anchor="middle">Instal dan buat pintasan</text>
+<path d="M700 400h50m-20-24 24 24-24 24" fill="none" stroke="#1BB8E1" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="790" y="180" width="370" height="440" rx="28" fill="#fff" stroke="#12264A" stroke-width="6"/>
+<rect x="915" y="220" width="120" height="120" rx="24" fill="#1BB8E1"/>
+<path d="M945 255h60v40h-60zM932 310h86" fill="none" stroke="#12264A" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="975" y="410" font-size="36" text-anchor="middle">Bebras Pandai</text>
+<rect x="820" y="460" width="310" height="96" rx="22" fill="#1BB8E1"/>
+<text x="975" y="522" font-size="44" text-anchor="middle" style="fill:#fff">Instal</text>
+</svg>

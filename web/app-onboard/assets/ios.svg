@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Safari iPhone: Bagikan, Tambah ke Layar Utama, lalu Tambah">
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#CDE9F7" stroke-width="2"/></pattern><style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:700;fill:#12264A}</style></defs><rect width="1200" height="800" fill="#EAF7FD"/><rect width="1200" height="800" fill="url(#g)"/>
+<path d="M40 800V150a90 90 0 0 1 90-90h440a90 90 0 0 1 90 90v650" fill="#fff" stroke="#12264A" stroke-width="10"/>
+<path d="M260 64h200v18a26 26 0 0 1-26 26H286a26 26 0 0 1-26-26z" fill="#12264A"/>
+<rect x="70" y="160" width="540" height="84" rx="42" fill="#EEF4F8" stroke="#9AB3C8" stroke-width="3"/>
+<text x="290" y="215" font-size="34" text-anchor="middle">Bebras Pandai</text>
+<g fill="none" stroke="#12264A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M548 182v36m-16-22 16-16 16 16"/><path d="M532 200h-8v30h48v-30h-8"/></g>
+<rect x="70" y="280" width="560" height="520" rx="30" fill="#fff" stroke="#C9D6E2" stroke-width="4"/>
+<rect x="300" y="300" width="80" height="10" rx="5" fill="#C9D6E2"/>
+<rect x="90" y="350" width="520" height="96" rx="22" fill="#A8EEF8" stroke="#1BB8E1" stroke-width="6"/>
+<g fill="none" stroke="#12264A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M135 380v32m-14-18 14-14 14 14"/><path d="M121 396h-6v26h40v-26h-6"/></g>
+<text x="370" y="412" font-size="33" text-anchor="middle">Tambah ke Layar Utama</text>
+<g fill="#E3EAF0"><rect x="100" y="490" width="50" height="50" rx="10"/><rect x="180" y="505" width="260" height="20" rx="10"/><rect x="100" y="590" width="50" height="50" rx="10"/><rect x="180" y="605" width="260" height="20" rx="10"/></g>
+<path d="M700 400h50m-20-24 24 24-24 24" fill="none" stroke="#1BB8E1" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="790" y="210" width="370" height="380" rx="28" fill="#fff" stroke="#12264A" stroke-width="6"/>
+<text x="820" y="290" font-size="32">Buka sebagai</text>
+<text x="820" y="330" font-size="32">App Web</text>
+<rect x="1030" y="270" width="100" height="56" rx="28" fill="#1BB8E1" stroke="#12264A" stroke-width="4"/>
+<circle cx="1102" cy="298" r="22" fill="#fff"/>
+<path d="M815 380h320" stroke="#C9D6E2" stroke-width="4"/>
+<rect x="820" y="430" width="310" height="100" rx="22" fill="#A8EEF8" stroke="#1BB8E1" stroke-width="6"/>
+<text x="975" y="495" font-size="44" text-anchor="middle">Tambah</text>
+</svg>
